@@ -382,8 +382,8 @@ if (serviceSelect && requestedService && [...serviceSelect.options].some((option
 }
 
 // WhatsApp links open a chat with a ready greeting in the visitor's language.
-const WHATSAPP_GREETING = 'Здравствуйте! Хочу получить консультацию OPEN CONSULTING.';
-let whatsappNumber = '77075885577';
+const WHATSAPP_GREETING = 'Здравствуйте! Хочу получить консультацию GYG ACADEMY.';
+let whatsappNumber = '77755371413';
 
 function updateWhatsappLinks() {
   document.querySelectorAll('[data-whatsapp-link]').forEach((link) => {
@@ -406,7 +406,7 @@ function applyWhatsappNumber(value) {
   updateWhatsappLinks();
 }
 
-applyWhatsappNumber(window.OPEN_CONSULTING_WHATSAPP);
+applyWhatsappNumber(window.GYG_ACADEMY_WHATSAPP);
 document.addEventListener('site-language-change', updateWhatsappLinks);
 
 // The admin API exists only on Cloudflare Pages; static hosts (GitHub Pages) skip it.

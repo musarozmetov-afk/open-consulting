@@ -1,6 +1,6 @@
 export const DEFAULT_SITE_CONTENT = Object.freeze({
   heroLead: 'Наводим порядок в цифрах, документах и процессах, чтобы вы могли сосредоточиться на росте.',
-  whatsappNumber: '77075885577'
+  whatsappNumber: '77755371413'
 });
 
 function getRestUrl(env) {

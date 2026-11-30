@@ -1,2 +1,2 @@
 // Публичный номер WhatsApp компании в международном формате без знака +.
-window.OPEN_CONSULTING_WHATSAPP = '77075885577';
+window.GYG_ACADEMY_WHATSAPP = '77755371413';

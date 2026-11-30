@@ -242,9 +242,8 @@ SERVICES = [
     },
 ]
 
-TITLE_SUFFIX = " — OPEN CONSULTING"
-MARK = ('<svg class="brand-mark" viewBox="0 0 633 360" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M0 0H175L361 180V360H186L0 180ZM91 92V269H270V92Z"/>'
-        '<path d="M361 0H633V92H453V269H633V360H546L361 180Z"/></svg><span class="brand-name"><span class="brand-open">OPEN</span><span class="brand-sub">consulting</span></span>')
+TITLE_SUFFIX = " — GYG ACADEMY"
+MARK = ('<img class="brand-logo-icon" src="../assets/gyg-academy-symbol.png" alt=""><span class="brand-name"><span class="brand-open">GYG</span><span class="brand-sub">ACADEMY</span></span>')
 
 
 def e(value):
@@ -304,7 +303,7 @@ def page(service, others, v):
   <meta property="og:type" content="website">
   <meta property="og:image" content="{PHOTO.format(photo, 1200, 630)}">
   <title>{e(name + TITLE_SUFFIX)}</title>
-  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/gyg-academy-symbol.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   {fonts}
@@ -316,7 +315,7 @@ def page(service, others, v):
   <a class="skip-link" href="#main-content">Перейти к содержимому</a>
   <header class="header" id="top">
     <div class="container nav-wrap">
-      <a class="brand" href="../index.html" aria-label="OPEN CONSULTING — на главную">{MARK}</a>
+      <a class="brand" href="../index.html" aria-label="GYG ACADEMY — на главную">{MARK}</a>
       <div class="language-switcher" role="group" aria-label="Язык сайта">
         <button type="button" data-language="ru" aria-label="Русский" aria-pressed="true">RU</button>
         <button type="button" data-language="en" aria-label="Английский" aria-pressed="false">EN</button>
@@ -387,7 +386,7 @@ def page(service, others, v):
         <div><h2>{e(L["cta_title"][0])}</h2><p>{e(L["cta_text"][0])}</p></div>
         <div class="svc-cta-side">
           <a class="button button-primary" href="{request_link}">{e(L["request"][0])} <span>↗</span></a>
-          <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77474274103">+7 747 427 41 03</a><a data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent/firm/70000001036225196" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a></div>
+          <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77755371413">+7 775 537 14 13</a><a data-whatsapp-link href="https://wa.me/77755371413" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent/firm/70000001036225196" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a></div>
         </div>
       </div>
     </section>

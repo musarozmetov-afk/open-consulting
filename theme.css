@@ -1,4 +1,4 @@
-/* OPEN CONSULTING — corporate stylesheet: white, the logo orange, dark grey headings, light grey sections.
+/* GYG ACADEMY — corporate stylesheet: white, the logo orange, dark grey headings, light grey sections.
    Headings in Playfair Display, interface text in Manrope. */
 :root {
   --night: #1C1D22;       /* text colour only — no dark backgrounds */
@@ -59,6 +59,7 @@ h1 em, .image-band-title span { background: linear-gradient(100deg, #FF350D 0%, 
 .header.scrolled { background: rgba(255, 255, 255, .96); box-shadow: 0 10px 30px -12px rgba(28, 29, 34, .25); }
 .nav-wrap { display: flex; height: 100%; align-items: center; gap: 18px; }
 .brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 12px; color: var(--logo-ink); }
+.brand-logo-icon { display: block; width: 38px; height: 38px; object-fit: contain; }
 .brand-mark { display: block; width: auto; height: 34px; fill: var(--logo); }
 .brand-name { display: flex; flex-direction: column; gap: 3px; font-family: "Montserrat", var(--font); line-height: 1; }
 .brand-open { font-size: 22px; font-weight: 700; letter-spacing: .01em; }
@@ -677,6 +678,7 @@ h1 { max-width: 1000px; margin: 26px 0 26px; color: var(--ink); font-size: clamp
   .container { width: calc(100% - 32px); }
   .nav-wrap { gap: 10px; }
   .brand { gap: 9px; }
+  .brand-logo-icon { width: 32px; height: 32px; }
   .brand-mark { height: 28px; }
   .brand-open { font-size: 18px; }
   .brand-sub { font-size: 8.5px; }
