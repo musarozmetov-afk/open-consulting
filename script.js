@@ -107,23 +107,7 @@ if (heroVideo && videoToggle) {
   }).observe(heroVideo);
 }
 
-// ---------- Pointer & scroll effects ----------
 const motionOK = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-// Scroll progress bar along the top edge.
-const progressBar = document.querySelector('.scroll-progress');
-if (progressBar) {
-  let progressQueued = false;
-  const updateProgress = () => {
-    progressQueued = false;
-    const max = document.documentElement.scrollHeight - window.innerHeight;
-    progressBar.style.setProperty('--progress', max > 0 ? Math.min(1, window.scrollY / max) : 0);
-  };
-  window.addEventListener('scroll', () => {
-    if (!progressQueued) { progressQueued = true; requestAnimationFrame(updateProgress); }
-  }, { passive: true });
-  updateProgress();
-}
 
 // ---------- Hero photo background ----------
 // Cross-fades to the next photo every 6 s; each photo is downloaded just before its turn.

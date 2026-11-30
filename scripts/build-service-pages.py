@@ -312,7 +312,6 @@ def page(service, others, v):
   <script>document.documentElement.classList.add("js");</script>
 {head_scripts}</head>
 <body class="service-page">
-  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Перейти к содержимому</a>
   <header class="header" id="top">
     <div class="container nav-wrap">

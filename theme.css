@@ -630,11 +630,6 @@ h1 { max-width: 1000px; margin: 26px 0 26px; color: var(--ink); font-size: clamp
 /* The site's own entrance waits for the intro to finish. */
 .intro-playing .header, .intro-playing .hero *, .intro-playing .hero-visual::before { animation-play-state: paused !important; }
 
-/* ---------- Pointer & scroll effects ---------- */
-/* Scroll progress along the top edge */
-.scroll-progress { position: fixed; z-index: 60; top: 0; left: 0; width: 100%; height: 3px; transform: scaleX(var(--progress, 0)); transform-origin: left; background: var(--grad); pointer-events: none; }
-
-
 /* Floating decorative blobs drift slowly in the hero and contact sections */
 
 @keyframes hue { to { filter: hue-rotate(40deg); } }
