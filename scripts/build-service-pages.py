@@ -243,7 +243,7 @@ SERVICES = [
 ]
 
 TITLE_SUFFIX = " — GYG ACADEMY"
-MARK = ('<img class="brand-logo-icon" src="../assets/gyg-academy-symbol.png" alt=""><span class="brand-name"><span class="brand-open">GYG</span><span class="brand-sub">ACADEMY</span></span>')
+MARK = ('<img class="brand-logo-icon" src="../assets/gyg-academy-symbol.png" alt="" width="38" height="38" style="object-fit:contain"><span class="brand-name"><span class="brand-open">GYG</span><span class="brand-sub">ACADEMY</span></span>')
 
 
 def e(value):
@@ -268,6 +268,7 @@ def shared_chrome():
     # Links that point into the home page need the ../index.html prefix.
     footer = re.sub(r'href="#(contact|about|services|why-us|process|faq)"', r'href="../index.html#\1"', footer)
     footer = footer.replace('href="privacy.html"', 'href="../privacy.html"')
+    footer = footer.replace('src="assets/', 'src="../assets/')
     mobile = mobile.replace('href="#contact"', 'href="../index.html#contact"')
     return fonts, footer, fab, mobile
 
@@ -296,7 +297,7 @@ def page(service, others, v):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#FFFFFF">
+  <meta name="theme-color" content="#F2FAFF">
   <meta name="description" content="{e(lead)}">
   <meta property="og:title" content="{e(name + TITLE_SUFFIX)}">
   <meta property="og:description" content="{e(lead)}">
