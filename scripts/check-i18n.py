@@ -24,19 +24,19 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-WATCHED = ("index.html", "i18n.js", "i18n-more.js", "i18n-services.js", "script.js", "site-content.js", "services", "build-service-pages.py")
+WATCHED = ("index.html", "i18n.js", "i18n-services.js", "script.js", "site-content.js", "services", "build-service-pages.py")
 ATTRIBUTES = {"aria-label", "placeholder", "alt", "content", "value", "title"}
 CYRILLIC = re.compile(r"[А-Яа-яЁё]")
 JS_STRING = r'"((?:[^"\\]|\\.)*)"'
 ENTRY = re.compile(r"^\s*" + JS_STRING + r"\s*:\s*\{(.*)\}\s*,?\s*$")
-LANGS = ("en", "kk", "uz", "ky", "tr", "tg")
-LANG_VALUE = re.compile(r"\b(en|kk|uz|ky|tr|tg)\s*:\s*" + JS_STRING)
+LANGS = ("en", "kk")
+LANG_VALUE = re.compile(r"\b(en|kk)\s*:\s*" + JS_STRING)
 
 
 def load_dictionary():
     entries = {}
     lines = (ROOT / "i18n.js").read_text(encoding="utf-8").splitlines()
-    for extra in (ROOT / "i18n-services.js", ROOT / "i18n-more.js"):  # merged by i18n.js at runtime
+    for extra in (ROOT / "i18n-services.js",):  # merged by i18n.js at runtime
         if extra.exists():
             lines += extra.read_text(encoding="utf-8").splitlines()
     for line in lines:
@@ -143,7 +143,7 @@ def main():
     problems, checked = find_problems()
     if not problems:
         if not hook:
-            print(f"OK: все {checked} русских строк переведены на EN, KZ, UZ, KG, TR и TJ.")
+            print(f"OK: все {checked} русских строк переведены на EN и KZ.")
         return 0
     stream = sys.stderr if hook else sys.stdout
     print(f"Переводы i18n.js: {len(problems)} строк без перевода на EN/KZ "

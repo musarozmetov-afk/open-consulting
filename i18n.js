@@ -358,10 +358,6 @@
 
   // Service pages add their own strings through window.OC_EXTRA_TRANSLATIONS.
   Object.assign(translations, window.OC_EXTRA_TRANSLATIONS || {});
-  // Uzbek, Kyrgyz, Turkish and Tajik come from i18n-more.js and are merged into the same entries.
-  Object.entries(window.OC_MORE_TRANSLATIONS || {}).forEach(([source, values]) => {
-    translations[source] = Object.assign({}, translations[source], values);
-  });
   const sourceTitle = document.title;
 
   const sourceTextNodes = [];
@@ -380,12 +376,9 @@
   });
 
   // Languages in switcher order: code, label shown in the corner, native name.
-  const LANGUAGES = [
-    ['ru', 'RU', 'Русский'], ['kk', 'KZ', 'Қазақша'], ['en', 'EN', 'English'], ['uz', 'UZ', 'Oʻzbekcha'],
-    ['ky', 'KG', 'Кыргызча'], ['tr', 'TR', 'Türkçe'], ['tg', 'TJ', 'Тоҷикӣ']
-  ];
+  const LANGUAGES = [['ru', 'RU', 'Русский'], ['kk', 'KZ', 'Қазақша'], ['en', 'EN', 'English']];
   const CODES = LANGUAGES.map(([code]) => code);
-  const HTML_LANG = { ru: 'ru', kk: 'kk', en: 'en', uz: 'uz', ky: 'ky', tr: 'tr', tg: 'tg' };
+  const HTML_LANG = { ru: 'ru', kk: 'kk', en: 'en' };
 
   // Build the dropdown after the page texts were collected, so native names are never translated.
   const switcher = document.querySelector('[data-lang-switcher]');
@@ -473,18 +466,17 @@
     refreshNode
   };
 
-  // A shared link can pick the language: ?lang=en, kk (kz), uz, ky (kg), tr, tg (tj), ru.
-  const URL_CODES = { ru: 'ru', en: 'en', kk: 'kk', kz: 'kk', uz: 'uz', ky: 'ky', kg: 'ky', tr: 'tr', tg: 'tg', tj: 'tg' };
+  // A shared link can pick the language: ?lang=en, kk (kz), ru.
+  const URL_CODES = { ru: 'ru', en: 'en', kk: 'kk', kz: 'kk' };
   const urlLanguage = URL_CODES[new URLSearchParams(location.search).get('lang')?.toLowerCase()];
   let savedLanguage = null;
   try { savedLanguage = localStorage.getItem(CHOICE_KEY); } catch (_) { /* Storage may be unavailable. */ }
   applyLanguage(urlLanguage || savedLanguage || 'ru');
 
   // First visit without a choice: pick the language by the visitor's country.
-  // Kazakhstan, Russia and other Russian-speaking countries stay on Russian; Uzbekistan -> Uzbek,
-  // Kyrgyzstan -> Kyrgyz, Turkey -> Turkish, Tajikistan -> Tajik; everyone else gets English.
+  // Kazakhstan, Russia, Central Asia and other Russian-speaking countries get Russian; everyone else gets English.
   const BY_COUNTRY = { KZ: 'ru', RU: 'ru', BY: 'ru', UA: 'ru', AM: 'ru', AZ: 'ru', GE: 'ru', MD: 'ru', TM: 'ru',
-                       UZ: 'uz', KG: 'ky', TR: 'tr', CY: 'tr', TJ: 'tg' };
+                       UZ: 'ru', KG: 'ru', TJ: 'ru' };
   function languageForCountry(country) { return BY_COUNTRY[country] || 'en'; }
   if (!urlLanguage && !savedLanguage) {
     let cached = null;

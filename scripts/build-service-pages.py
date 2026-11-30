@@ -339,7 +339,6 @@ def page(service, others, v):
         f'<span><strong>{e(o["name"][0])}</strong><span class="svc-more">{e(L["more"][0])} <span aria-hidden="true">→</span></span></span></a>' for o in others)
     head_scripts = (f'  <script src="../contact-config.js?v={v["contact-config.js"]}" defer></script>\n'
                     f'  <script src="../i18n-services.js?v={v["i18n.js"]}" defer></script>\n'
-                    f'  <script src="../i18n-more.js?v={v["i18n.js"]}" defer></script>\n'
                     f'  <script src="../i18n.js?v={v["i18n.js"]}" defer></script>\n'
                     f'  <script src="../script.js?v={v["script.js"]}" defer></script>\n')
     return f"""<!doctype html>
