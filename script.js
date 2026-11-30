@@ -367,7 +367,7 @@ if (serviceSelect && requestedService && [...serviceSelect.options].some((option
 
 // WhatsApp links open a chat with a ready greeting in the visitor's language.
 const WHATSAPP_GREETING = 'Здравствуйте! Хочу получить консультацию GYG ACADEMY.';
-let whatsappNumber = '77755371413';
+let whatsappNumber = '77075885577';
 
 function updateWhatsappLinks() {
   document.querySelectorAll('[data-whatsapp-link]').forEach((link) => {

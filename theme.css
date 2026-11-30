@@ -1052,3 +1052,29 @@ h2 span, .image-band-title span { color: var(--blue); background: linear-gradien
 .contact-fab.open .fab-toggle { background: var(--blue-900); }
 @media (max-width: 860px) { .fab-item { min-width: 0; } }
 @media (prefers-reduced-motion: reduce) { .fab-menu, .fab-item { animation: none; } }
+
+/* Two offices in the contact block and two maps. */
+.office-list { display: grid; gap: 12px; max-width: 520px; margin-top: 26px; }
+.office-list-title { margin: 0; color: var(--muted); font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.office-list .office-card { margin-top: 0; }
+.contact-maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.contact-maps figure { margin: 0; }
+.contact-maps iframe { height: 340px; }
+.contact-maps figcaption { margin-top: 10px; color: var(--blue-900); font-size: 15px; font-weight: 700; }
+.footer-address + .footer-address { margin-top: -4px; }
+
+/* Why us: six reasons on a light blue band. */
+.advantages { background: var(--blue-soft); }
+.adv-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.adv-card { padding: 30px 28px; border: 1px solid var(--line); border-radius: 20px; background: #fff; box-shadow: 0 14px 34px -26px rgba(10, 31, 68, .35); transition: transform .3s, box-shadow .3s; }
+.adv-card:hover { transform: translateY(-6px); box-shadow: inset 0 4px 0 var(--yellow), var(--shadow); }
+.adv-icon { display: grid; width: 52px; height: 52px; margin-bottom: 20px; place-items: center; border-radius: 16px; background: var(--yellow); color: var(--blue-900); }
+.adv-icon .icon { width: 24px; height: 24px; }
+.adv-card h3 { margin-bottom: 8px; color: var(--blue-900); font-size: 19px; }
+.adv-card p { margin: 0; color: var(--text); font-size: 15px; line-height: 1.65; }
+@media (max-width: 1100px) { .adv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .adv-grid, .contact-maps { grid-template-columns: 1fr; }
+  .contact-maps iframe { height: 280px; }
+  .adv-card { padding: 24px 22px; }
+}

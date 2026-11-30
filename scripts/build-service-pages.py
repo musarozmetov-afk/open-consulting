@@ -42,7 +42,8 @@ L = {
     "more": T("Подробнее", "Learn more", "Толығырақ"),
     "contacts": T("Контакты", "Contact", "Байланыс"),
     "office": T("Наш офис", "Our office", "Біздің кеңсе"),
-    "address": T("Шымкент, площадь Аль-Фараби, 3", "3 Al-Farabi Square, Shymkent", "Шымкент, Әл-Фараби алаңы, 3"),
+    "address": T("Шымкент, ул. Жолдасбекова, 51", "51 Zholdasbekov St., Shymkent", "Шымкент, Жолдасбеков к-сі, 51"),
+    "address2": T("Сарыагаш, ул. Толе би, 25", "25 Tole Bi St., Saryagash", "Сарыағаш, Төле би к-сі, 25"),
     "open2gis": T("Открыть в 2ГИС", "Open in 2GIS", "2ГИС-те ашу"),
     "cost_q": T("Как определяется стоимость?", "How is the price determined?", "Құны қалай анықталады?"),
     "cost_a": T("Стоимость зависит от состава и объёма работ. Условия обсуждаются до начала сотрудничества.",
@@ -240,6 +241,52 @@ SERVICES = [
                "Өзара әрекеттесу форматы жүгінген кезде міндетке және ыңғайлы байланыс тәсіліне қарай нақтыланады.")),
         ],
     },
+    {
+        "slug": "reporting",
+        "photo": "1460925895917-afdab827c52f",
+        "alt": T("Графики и показатели финансовой отчётности на экране ноутбука", "Financial report charts and figures on a laptop screen", "Ноутбук экранындағы қаржылық есептілік графиктері мен көрсеткіштері"),
+        "name": T("Финансовая отчётность", "Financial reporting", "Қаржылық есептілік"),
+        "lead": T("Готовим годовую финансовую отчётность компании и помогаем вовремя её сдать.",
+                  "We prepare your company's annual financial statements and help you file them on time.",
+                  "Компанияның жылдық қаржылық есептілігін дайындаймыз және оны уақытында тапсыруға көмектесеміз."),
+        "about": [
+            T("Финансовая отчётность показывает собственнику, банкам и партнёрам реальное положение компании: активы, обязательства, доходы и движение денег. Мы готовим её на основе данных учёта и проверяем, чтобы цифры сходились между формами.",
+              "Financial statements show owners, banks and partners the real position of the company: assets, liabilities, income and cash flow. We prepare them from your accounting data and check that the figures agree across all forms.",
+              "Қаржылық есептілік иесіне, банктерге және серіктестерге компанияның нақты жағдайын көрсетеді: активтер, міндеттемелер, кірістер және ақша қозғалысы. Оны есеп деректері негізінде дайындаймыз және нысандар арасындағы сандардың сәйкестігін тексереміз."),
+            T("Состав отчётности и сроки зависят от формы и размера компании. Перед началом уточняем, какие формы нужны и в каком состоянии учёт.",
+              "The set of statements and the deadlines depend on the company's legal form and size. Before we start, we clarify which forms are needed and the state of your books.",
+              "Есептілік құрамы мен мерзімдері компанияның нысаны мен көлеміне байланысты. Бастамас бұрын қандай нысандар қажет екенін және есептің жағдайын нақтылаймыз."),
+        ],
+        "tasks": [
+            T("Нужно подготовить годовую финансовую отчётность.", "You need to prepare annual financial statements.", "Жылдық қаржылық есептілікті дайындау керек."),
+            T("Банк или партнёр запросил отчётность компании.", "A bank or partner has asked for your financial statements.", "Банк немесе серіктес компанияның есептілігін сұрады."),
+            T("Цифры в учёте и отчётах не сходятся.", "The figures in your books and reports do not agree.", "Есеп пен есептердегі сандар сәйкес келмейді."),
+            T("Непонятно, какие формы и в какие сроки сдавать.", "It is unclear which forms are due and when.", "Қандай нысандарды және қандай мерзімде тапсыру керектігі түсініксіз."),
+        ],
+        "benefits": [
+            T("Отчётность, подготовленная по данным учёта.", "Statements prepared from your accounting data.", "Есеп деректері бойынша дайындалған есептілік."),
+            T("Сверенные цифры во всех формах.", "Figures reconciled across all forms.", "Барлық нысандарда салыстырылған сандар."),
+            T("Сдача в установленные сроки.", "Filing within the required deadlines.", "Белгіленген мерзімде тапсыру."),
+            T("Понятная картина финансов для собственника.", "A clear financial picture for the owner.", "Иесі үшін қаржының түсінікті көрінісі."),
+        ],
+        "included": [
+            T("Бухгалтерский баланс.", "Balance sheet.", "Бухгалтерлік баланс."),
+            T("Отчёт о прибылях и убытках.", "Income statement.", "Пайда мен залал туралы есеп."),
+            T("Отчёт о движении денежных средств.", "Cash flow statement.", "Ақша қаражатының қозғалысы туралы есеп."),
+            T("Отчёт об изменениях в капитале и пояснительная записка.", "Statement of changes in equity and explanatory notes.", "Капиталдағы өзгерістер туралы есеп және түсіндірме жазба."),
+            T("Консультации по показателям отчётности.", "Advice on the figures in your statements.", "Есептілік көрсеткіштері бойынша кеңестер."),
+        ],
+        "faq": [
+            (T("Можно ли заказать только отчётность без ведения учёта?", "Can I order only the financial statements without bookkeeping?", "Есеп жүргізусіз тек есептілікке тапсырыс беруге бола ма?"),
+             T("Да. Сначала смотрим состояние учёта: если данных достаточно, готовим отчётность на их основе, если нет — предлагаем привести учёт в порядок.",
+               "Yes. First we look at the state of your books: if the data is sufficient, we prepare the statements from it; if not, we suggest putting the books in order first.",
+               "Иә. Алдымен есептің жағдайын қараймыз: деректер жеткілікті болса, солардың негізінде есептілік дайындаймыз, болмаса есепті ретке келтіруді ұсынамыз.")),
+            (T("Что нужно для подготовки отчётности?", "What do you need to prepare the statements?", "Есептілікті дайындау үшін не қажет?"),
+             T("Данные бухгалтерского учёта за период и основные документы. Точный список подскажем после первой консультации.",
+               "Your accounting data for the period and the main documents. We will give you the exact list after the first consultation.",
+               "Кезеңдегі бухгалтерлік есеп деректері және негізгі құжаттар. Нақты тізімін алғашқы кеңестен кейін айтамыз.")),
+        ],
+    },
 ]
 
 TITLE_SUFFIX = " — GYG ACADEMY"
@@ -266,9 +313,11 @@ def shared_chrome():
     fab = re.search(r'<div class="contact-fab">.*?</button></div>', index, re.S).group(0)
     mobile = re.search(r'<nav class="mobile-bar".*?</nav>', index, re.S).group(0)
     # Links that point into the home page need the ../index.html prefix.
-    footer = re.sub(r'href="#(contact|about|services|why-us|process|faq)"', r'href="../index.html#\1"', footer)
+    footer = re.sub(r'href="#(contact|about|services|why-us|advantages|process|faq)"', r'href="../index.html#\1"', footer)
+    footer = footer.replace('href="services/', 'href="')
     footer = footer.replace('href="privacy.html"', 'href="../privacy.html"')
     footer = footer.replace('src="assets/', 'src="../assets/')
+    fab = fab.replace('src="assets/', 'src="../assets/')
     mobile = mobile.replace('href="#contact"', 'href="../index.html#contact"')
     return fonts, footer, fab, mobile
 
@@ -323,7 +372,7 @@ def page(service, others, v):
       </div>
       <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
       <nav class="nav" id="primary-navigation" aria-label="Главная навигация">
-        <a href="../index.html#services" class="active">Услуги</a><a href="../index.html#why-us">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#about">О компании</a><a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#services" class="active">Услуги</a><a href="reporting.html">Финотчётность</a><a href="../index.html#advantages">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#about">О компании</a><a href="../index.html#faq">FAQ</a>
         <a class="nav-contact-link" href="{request_link}">Контакты <span>↗</span></a>
       </nav>
       <a class="nav-cta" href="{request_link}">Оставить заявку <span>↗</span></a>
@@ -386,7 +435,7 @@ def page(service, others, v):
         <div><h2>{e(L["cta_title"][0])}</h2><p>{e(L["cta_text"][0])}</p></div>
         <div class="svc-cta-side">
           <a class="button button-primary" href="{request_link}">{e(L["request"][0])} <span>↗</span></a>
-          <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77755371413">+7 775 537 14 13</a><a href="tel:+77078432117">+7 707 843 21 17</a><a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a><a data-whatsapp-link href="https://wa.me/77755371413" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent?m=69.586777%2C42.314042%2F18" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a></div>
+          <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77075885577">+7 (707) 588-55-77</a><a href="tel:+77778666050">+7 (777) 866-60-50</a><a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a><a data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent/geo/22659371324124782" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a><a href="https://2gis.kz/geo/70030077151365355" target="_blank" rel="noopener noreferrer">{e(L["address2"][0])}</a></div>
         </div>
       </div>
     </section>
