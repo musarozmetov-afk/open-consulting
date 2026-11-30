@@ -1078,3 +1078,16 @@ h2 span, .image-band-title span { color: var(--blue); background: linear-gradien
   .contact-maps iframe { height: 280px; }
   .adv-card { padding: 24px 22px; }
 }
+
+/* Why us: a standout deep blue band with a soft yellow glow and numbered white cards. */
+.advantages { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(135deg, #0A1F44 0%, #0F3C8C 58%, #1565D8 100%); }
+.advantages::before { content: ""; position: absolute; z-index: -1; top: -180px; right: -120px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 194, 14, .35), transparent); }
+.advantages::after { content: ""; position: absolute; z-index: -1; bottom: -220px; left: -160px; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(closest-side, rgba(21, 101, 216, .55), transparent); }
+.advantages h2 { color: #fff; }
+.advantages h2 span { color: var(--yellow); background: none; }
+.advantages .section-heading > p { color: rgba(255, 255, 255, .82); }
+.adv-grid { counter-reset: adv; }
+.adv-card { position: relative; border: 0; box-shadow: 0 24px 50px -30px rgba(0, 0, 0, .55); counter-increment: adv; }
+.adv-card::after { content: "0" counter(adv); position: absolute; top: 24px; right: 26px; color: #C9D6EC; font-size: 28px; font-weight: 800; letter-spacing: -.02em; line-height: 1; }
+.adv-card:hover { transform: translateY(-6px); box-shadow: inset 0 5px 0 var(--yellow), 0 30px 60px -30px rgba(0, 0, 0, .6); }
+.adv-card:hover::after { color: var(--yellow); }
