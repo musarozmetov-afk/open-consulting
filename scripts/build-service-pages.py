@@ -372,7 +372,7 @@ def page(service, others, v):
       </div>
       <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
       <nav class="nav" id="primary-navigation" aria-label="Главная навигация">
-        <a href="../index.html#services" class="active">Услуги</a><a href="reporting.html">Финотчётность</a><a href="../index.html#advantages">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#about">О компании</a><a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#about">О компании</a><a href="../index.html#services" class="active">Услуги</a><a href="../index.html#advantages">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#faq">FAQ</a><a href="reporting.html">Финотчётность</a>
         <a class="nav-contact-link" href="{request_link}">Контакты <span>↗</span></a>
       </nav>
       <a class="nav-cta" href="{request_link}">Оставить заявку <span>↗</span></a>

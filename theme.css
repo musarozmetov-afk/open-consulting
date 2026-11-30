@@ -1091,3 +1091,6 @@ h2 span, .image-band-title span { color: var(--blue); background: linear-gradien
 .adv-card::after { content: "0" counter(adv); position: absolute; top: 24px; right: 26px; color: #C9D6EC; font-size: 28px; font-weight: 800; letter-spacing: -.02em; line-height: 1; }
 .adv-card:hover { transform: translateY(-6px); box-shadow: inset 0 5px 0 var(--yellow), 0 30px 60px -30px rgba(0, 0, 0, .6); }
 .adv-card:hover::after { color: var(--yellow); }
+
+/* Section order: hero, about, services, why us, trust, process, formats, examples, FAQ — keep the bands alternating. */
+.cases { background: var(--blue-soft); }
