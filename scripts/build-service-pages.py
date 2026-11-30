@@ -313,7 +313,6 @@ def page(service, others, v):
 {head_scripts}</head>
 <body class="service-page">
   <div class="scroll-progress" aria-hidden="true"></div>
-  <div class="cursor-ring" aria-hidden="true"></div><div class="cursor-dot" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Перейти к содержимому</a>
   <header class="header" id="top">
     <div class="container nav-wrap">

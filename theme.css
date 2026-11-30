@@ -633,27 +633,6 @@ h1 { max-width: 1000px; margin: 26px 0 26px; color: var(--ink); font-size: clamp
 /* Scroll progress along the top edge */
 .scroll-progress { position: fixed; z-index: 60; top: 0; left: 0; width: 100%; height: 3px; transform: scaleX(var(--progress, 0)); transform-origin: left; background: var(--grad); pointer-events: none; }
 
-/* Custom cursor: a dot that tracks the pointer and a ring that trails it.
-   Only on devices with a precise pointer; the system cursor stays visible. */
-.cursor-dot, .cursor-ring { position: fixed; z-index: 300; top: 0; left: 0; display: none; border-radius: 50%; pointer-events: none; }
-.has-cursor .cursor-dot, .has-cursor .cursor-ring { display: block; }
-.cursor-dot { width: 8px; height: 8px; margin: -4px 0 0 -4px; background: var(--orange); }
-.cursor-ring { width: 38px; height: 38px; margin: -19px 0 0 -19px; border: 2px solid rgba(255, 53, 13, .55); transition: width .25s, height .25s, margin .25s, background .25s, border-color .25s, opacity .25s; }
-.cursor-ring.is-link { width: 64px; height: 64px; margin: -32px 0 0 -32px; border-color: transparent; background: radial-gradient(circle, rgba(255, 106, 43, .22), rgba(255, 106, 43, .14)); }
-.cursor-ring.is-down { width: 26px; height: 26px; margin: -13px 0 0 -13px; }
-.cursor-ring.is-hidden, .cursor-dot.is-hidden { opacity: 0; }
-/* Click burst */
-.cursor-burst { position: fixed; z-index: 299; width: 12px; height: 12px; margin: -6px 0 0 -6px; border: 2px solid var(--orange); border-radius: 50%; pointer-events: none; animation: burst .6s ease-out forwards; }
-@keyframes burst { to { opacity: 0; transform: scale(5); } }
-
-/* Spotlight that follows the pointer across the first screen */
-.hero-spot { position: absolute; z-index: -1; top: 0; left: 0; width: 520px; height: 520px; margin: -260px 0 0 -260px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 176, 32, .28), rgba(255, 106, 43, .10) 60%, transparent); opacity: 0; transform: translate(var(--mx, 50vw), var(--my, 30vh)); transition: opacity .4s; pointer-events: none; }
-.hero:hover .hero-spot { opacity: 1; }
-
-/* Cards lean gently toward the pointer */
-.tilt { transform-style: preserve-3d; will-change: transform; }
-.tilt.is-tilting { transition: transform .12s ease-out, box-shadow .3s, border-color .3s !important; }
-
 
 /* Floating decorative blobs drift slowly in the hero and contact sections */
 
@@ -855,7 +834,6 @@ h1 { max-width: 1000px; margin: 26px 0 26px; color: var(--ink); font-size: clamp
   h1 em, .image-band-title span { animation: none; }
   .hero .hero-grid, .hero-slides { transform: none; opacity: 1; }
   .hero-progress { display: none; }
-  .has-cursor .cursor-dot, .has-cursor .cursor-ring, .hero-spot { display: none; }
   .steps::before { transform: scaleX(1); }
   .js .svc-photo img, .js .svc-hero .eyebrow, .js .svc-hero .hero-actions,
   .js .hero-progress, .js .scroll-cue, .scroll-cue-mouse::after, .hero-progress span.is-active::after,
