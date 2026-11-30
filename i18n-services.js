@@ -20,7 +20,7 @@ window.OC_EXTRA_TRANSLATIONS = {
     "Подробнее": { en: "Learn more", kk: "Толығырақ" },
     "Контакты": { en: "Contact", kk: "Байланыс" },
     "Наш офис": { en: "Our office", kk: "Біздің кеңсе" },
-    "Шымкент, ул. Жолдасбекова, 51, 1 этаж": { en: "Shymkent, 51 Zholdasbekov St., ground floor", kk: "Шымкент, Жолдасбеков к-сі, 51, 1-қабат" },
+    "Шымкент, площадь Аль-Фараби, 3": { en: "3 Al-Farabi Square, Shymkent", kk: "Шымкент, Әл-Фараби алаңы, 3" },
     "Открыть в 2ГИС": { en: "Open in 2GIS", kk: "2ГИС-те ашу" },
     "Как определяется стоимость?": { en: "How is the price determined?", kk: "Құны қалай анықталады?" },
     "Стоимость зависит от состава и объёма работ. Условия обсуждаются до начала сотрудничества.": { en: "The price depends on the scope and volume of work. Terms are discussed before we start working together.", kk: "Құны жұмыстардың құрамы мен көлеміне байланысты. Шарттар ынтымақтастық басталғанға дейін талқыланады." },

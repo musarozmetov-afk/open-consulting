@@ -42,7 +42,7 @@ L = {
     "more": T("Подробнее", "Learn more", "Толығырақ"),
     "contacts": T("Контакты", "Contact", "Байланыс"),
     "office": T("Наш офис", "Our office", "Біздің кеңсе"),
-    "address": T("Шымкент, ул. Жолдасбекова, 51, 1 этаж", "Shymkent, 51 Zholdasbekov St., ground floor", "Шымкент, Жолдасбеков к-сі, 51, 1-қабат"),
+    "address": T("Шымкент, площадь Аль-Фараби, 3", "3 Al-Farabi Square, Shymkent", "Шымкент, Әл-Фараби алаңы, 3"),
     "open2gis": T("Открыть в 2ГИС", "Open in 2GIS", "2ГИС-те ашу"),
     "cost_q": T("Как определяется стоимость?", "How is the price determined?", "Құны қалай анықталады?"),
     "cost_a": T("Стоимость зависит от состава и объёма работ. Условия обсуждаются до начала сотрудничества.",
@@ -386,7 +386,7 @@ def page(service, others, v):
         <div><h2>{e(L["cta_title"][0])}</h2><p>{e(L["cta_text"][0])}</p></div>
         <div class="svc-cta-side">
           <a class="button button-primary" href="{request_link}">{e(L["request"][0])} <span>↗</span></a>
-          <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77755371413">+7 775 537 14 13</a><a data-whatsapp-link href="https://wa.me/77755371413" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent/firm/70000001036225196" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a></div>
+          <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77755371413">+7 775 537 14 13</a><a href="tel:+77078432117">+7 707 843 21 17</a><a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a><a data-whatsapp-link href="https://wa.me/77755371413" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent?m=69.586777%2C42.314042%2F18" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a></div>
         </div>
       </div>
     </section>
