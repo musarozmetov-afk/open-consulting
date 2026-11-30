@@ -323,6 +323,8 @@
     "Зарплата до 20 сотрудников": { en: "Payroll for up to 20 employees", kk: "20 қызметкерге дейін жалақы" },
     "Зарплата до 50 сотрудников": { en: "Payroll for up to 50 employees", kk: "50 қызметкерге дейін жалақы" },
     "Зарплата до 80 сотрудников": { en: "Payroll for up to 80 employees", kk: "80 қызметкерге дейін жалақы" },
+    "Свяжитесь с нами": { en: "Contact us", kk: "Бізбен байланысыңыз" },
+    "Выберите удобный способ связи": { en: "Choose how you would like to reach us", kk: "Ыңғайлы байланыс тәсілін таңдаңыз" },
     "Отправляем заявку…": { en: "Sending your inquiry…", kk: "Өтінім жіберілуде…" },
     "Спасибо! Заявка отправлена. Мы свяжемся с вами.": { en: "Thank you! Your inquiry has been sent. We will be in touch.", kk: "Рақмет! Өтінім жіберілді. Сізбен хабарласамыз." },
     "Форма пока не подключена. Добавьте endpoint Formspree в form-config.js.": { en: "The form is not connected yet. Add the Formspree endpoint in form-config.js.", kk: "Форма әлі қосылмаған. form-config.js файлына Formspree endpoint мекенжайын қосыңыз." },

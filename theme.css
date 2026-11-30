@@ -1027,3 +1027,28 @@ h2 span, .image-band-title span { color: var(--blue); background: linear-gradien
 }
 .section-label { align-self: start; justify-self: start; width: max-content; height: auto; }
 @media (max-width: 860px) { .svc-h1 { font-size: clamp(28px, 8vw, 40px); overflow-wrap: break-word; hyphens: auto; } }
+
+/* Contact popup: a card with a deep blue header and one row per way to reach us. */
+.fab-menu { width: min(340px, calc(100vw - 28px)); overflow: hidden; gap: 0; border-radius: 22px; background: #fff; box-shadow: 0 30px 70px -24px rgba(10, 31, 68, .55), 0 0 0 1px rgba(10, 31, 68, .06); transform-origin: bottom right; animation: fab-card-in .32s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes fab-card-in { from { opacity: 0; transform: translateY(14px) scale(.94); } to { opacity: 1; transform: none; } }
+.fab-head { position: relative; display: flex; align-items: center; gap: 12px; padding: 18px 20px 16px; background: var(--blue-900); color: #fff; }
+.fab-head::after { content: ""; position: absolute; right: 0; bottom: 0; left: 0; height: 4px; background: var(--yellow); }
+.fab-logo { flex: 0 0 auto; width: 40px; height: 40px; padding: 5px; border-radius: 12px; background: #fff; object-fit: contain; }
+.fab-title { margin: 0; color: #fff; font-size: 17px; font-weight: 700; line-height: 1.25; }
+.fab-sub { margin: 2px 0 0; color: rgba(255, 255, 255, .75); font-size: 13px; line-height: 1.35; }
+.fab-list { display: flex; flex-direction: column; gap: 4px; padding: 10px; }
+.fab-item { min-width: 0; padding: 10px 12px 10px 10px; border: 0; border-radius: 14px; background: transparent; box-shadow: none; animation: fab-item-in .35s cubic-bezier(.2, .7, .2, 1) both; transition: background .2s; }
+.fab-item:nth-child(4) { animation-delay: .15s; }
+.fab-item:hover, .fab-item:focus-visible { transform: none; background: var(--blue-soft); }
+.fab-icon { width: 44px; height: 44px; border-radius: 14px; }
+.fab-icon svg { width: 22px; height: 22px; }
+.fab-call .fab-icon { background: var(--blue); }
+.fab-mail .fab-icon { background: var(--yellow); color: var(--blue-900); }
+.fab-text { flex: 1; min-width: 0; }
+.fab-text strong { color: var(--blue-900); font-size: 15px; }
+.fab-text small { overflow: hidden; color: var(--muted); font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+.fab-go { display: grid; flex: 0 0 auto; width: 30px; height: 30px; place-items: center; border-radius: 50%; color: var(--blue); font-size: 15px; transition: background .2s, color .2s, transform .2s; }
+.fab-item:hover .fab-go, .fab-item:focus-visible .fab-go { background: var(--yellow); color: var(--blue-900); transform: translate(2px, -2px); }
+.contact-fab.open .fab-toggle { background: var(--blue-900); }
+@media (max-width: 860px) { .fab-item { min-width: 0; } }
+@media (prefers-reduced-motion: reduce) { .fab-menu, .fab-item { animation: none; } }
