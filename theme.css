@@ -1094,3 +1094,25 @@ h2 span, .image-band-title span { color: var(--blue); background: linear-gradien
 
 /* Section order: hero, about, services, why us, trust, process, formats, examples, FAQ — keep the bands alternating. */
 .cases { background: var(--blue-soft); }
+
+/* Language switcher: a compact dropdown in the right corner of the header. */
+.language-switcher { position: relative; order: 10; padding: 0; border: 0; background: none; }
+.nav-wrap .nav-cta { order: 9; }
+.lang-current { display: inline-flex; height: 44px; align-items: center; gap: 6px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--blue-900); cursor: pointer; font-size: 13px; font-weight: 800; letter-spacing: .06em; transition: border-color .2s, background .2s; }
+.lang-current:hover, .language-switcher.open .lang-current { border-color: var(--yellow); background: var(--yellow-soft); }
+.lang-globe { width: 18px; height: 18px; color: var(--blue); }
+.lang-chevron { width: 14px; height: 14px; transition: transform .2s; }
+.language-switcher.open .lang-chevron { transform: rotate(180deg); }
+.lang-menu { position: absolute; z-index: 30; top: calc(100% + 8px); right: 0; display: grid; min-width: 210px; padding: 8px; border: 1px solid var(--line); border-radius: 16px; background: #fff; box-shadow: 0 24px 50px -20px rgba(10, 31, 68, .4); }
+.lang-menu[hidden] { display: none; }
+.lang-menu button { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 12px; border: 0; border-radius: 10px; background: transparent; color: var(--blue-900); cursor: pointer; font: 600 15px/1.2 var(--font); text-align: left; }
+.lang-menu button:hover { background: var(--blue-soft); }
+.lang-menu button[aria-pressed="true"] { background: var(--yellow); }
+.lang-item-code { display: inline-grid; min-width: 30px; padding: 3px 0; border-radius: 6px; background: var(--blue-soft); color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: .06em; place-items: center; }
+.lang-menu button[aria-pressed="true"] .lang-item-code { background: #fff; color: var(--blue-900); }
+@media (max-width: 860px) {
+  .language-switcher { order: 0; margin-left: auto; }
+  .menu-toggle { order: 11; }
+  .lang-current { height: 44px; padding: 0 10px; }
+  .lang-menu { top: calc(100% + 10px); right: -54px; }
+}

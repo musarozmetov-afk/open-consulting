@@ -358,6 +358,10 @@
 
   // Service pages add their own strings through window.OC_EXTRA_TRANSLATIONS.
   Object.assign(translations, window.OC_EXTRA_TRANSLATIONS || {});
+  // Uzbek, Kyrgyz, Turkish and Tajik come from i18n-more.js and are merged into the same entries.
+  Object.entries(window.OC_MORE_TRANSLATIONS || {}).forEach(([source, values]) => {
+    translations[source] = Object.assign({}, translations[source], values);
+  });
   const sourceTitle = document.title;
 
   const sourceTextNodes = [];
@@ -375,6 +379,34 @@
     });
   });
 
+  // Languages in switcher order: code, label shown in the corner, native name.
+  const LANGUAGES = [
+    ['ru', 'RU', 'Русский'], ['kk', 'KZ', 'Қазақша'], ['en', 'EN', 'English'], ['uz', 'UZ', 'Oʻzbekcha'],
+    ['ky', 'KG', 'Кыргызча'], ['tr', 'TR', 'Türkçe'], ['tg', 'TJ', 'Тоҷикӣ']
+  ];
+  const CODES = LANGUAGES.map(([code]) => code);
+  const HTML_LANG = { ru: 'ru', kk: 'kk', en: 'en', uz: 'uz', ky: 'ky', tr: 'tr', tg: 'tg' };
+
+  // Build the dropdown after the page texts were collected, so native names are never translated.
+  const switcher = document.querySelector('[data-lang-switcher]');
+  const switcherButton = switcher?.querySelector('.lang-current');
+  const switcherMenu = switcher?.querySelector('.lang-menu');
+  if (switcherMenu) {
+    switcherMenu.innerHTML = LANGUAGES.map(([code, label, name]) =>
+      `<button type="button" data-language="${code}" lang="${HTML_LANG[code]}" aria-pressed="false"><span class="lang-item-code">${label}</span><span class="lang-item-name">${name}</span></button>`).join('');
+    const setOpen = (open) => {
+      switcherMenu.hidden = !open;
+      switcherButton.setAttribute('aria-expanded', String(open));
+      switcher.classList.toggle('open', open);
+    };
+    switcherButton.addEventListener('click', (event) => { event.stopPropagation(); setOpen(switcherMenu.hidden); });
+    document.addEventListener('click', (event) => { if (!switcher.contains(event.target)) setOpen(false); });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !switcherMenu.hidden) { setOpen(false); switcherButton.focus(); }
+    });
+    switcherMenu.addEventListener('click', (event) => { if (event.target.closest('[data-language]')) setOpen(false); });
+  }
+
   let currentLanguage = 'ru';
   const buttons = [...document.querySelectorAll('[data-language]')];
 
@@ -391,20 +423,26 @@
   }
 
   function applyLanguage(language) {
-    if (!['ru', 'en', 'kk'].includes(language)) language = 'ru';
+    if (!CODES.includes(language)) language = 'ru';
     currentLanguage = language;
-    document.documentElement.lang = language;
+    document.documentElement.lang = HTML_LANG[language];
     document.title = translated(sourceTitle, language);
     sourceTextNodes.forEach((binding) => { binding.node.nodeValue = replaceText(sourceFor(binding, language), language, binding.node); });
     sourceAttributes.forEach(({ element, attribute, source }) => {
       element.setAttribute(attribute, translated(source, language));
     });
     buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
-    try { localStorage.setItem('open-consulting-language', language); } catch (_) { /* Storage may be unavailable. */ }
+    const code = switcher?.querySelector('.lang-code');
+    if (code) code.textContent = LANGUAGES.find(([c]) => c === language)[1];
     document.dispatchEvent(new CustomEvent('site-language-change', { detail: { language } }));
   }
 
-  buttons.forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.language)));
+  // A language the visitor picks by hand is remembered and always wins over the country guess.
+  const CHOICE_KEY = 'gyg-language-choice';
+  buttons.forEach((button) => button.addEventListener('click', () => {
+    try { localStorage.setItem(CHOICE_KEY, button.dataset.language); } catch (_) { /* Storage may be unavailable. */ }
+    applyLanguage(button.dataset.language);
+  }));
   document.querySelectorAll('#contact-form .form-status').forEach((status) => {
     document.addEventListener('site-language-change', () => {
       if (status.dataset.sourceMessage) status.textContent = translated(status.dataset.sourceMessage);
@@ -435,11 +473,43 @@
     refreshNode
   };
 
-  // A shared link can pick the language: ?lang=en, ?lang=kk (or kz), ?lang=ru.
-  const urlLanguage = { ru: 'ru', en: 'en', kk: 'kk', kz: 'kk' }[new URLSearchParams(location.search).get('lang')?.toLowerCase()];
-  let savedLanguage = 'ru';
-  try { savedLanguage = localStorage.getItem('open-consulting-language') || 'ru'; } catch (_) { /* Storage may be unavailable. */ }
-  applyLanguage(urlLanguage || savedLanguage);
+  // A shared link can pick the language: ?lang=en, kk (kz), uz, ky (kg), tr, tg (tj), ru.
+  const URL_CODES = { ru: 'ru', en: 'en', kk: 'kk', kz: 'kk', uz: 'uz', ky: 'ky', kg: 'ky', tr: 'tr', tg: 'tg', tj: 'tg' };
+  const urlLanguage = URL_CODES[new URLSearchParams(location.search).get('lang')?.toLowerCase()];
+  let savedLanguage = null;
+  try { savedLanguage = localStorage.getItem(CHOICE_KEY); } catch (_) { /* Storage may be unavailable. */ }
+  applyLanguage(urlLanguage || savedLanguage || 'ru');
+
+  // First visit without a choice: pick the language by the visitor's country.
+  // Kazakhstan, Russia and other Russian-speaking countries stay on Russian; Uzbekistan -> Uzbek,
+  // Kyrgyzstan -> Kyrgyz, Turkey -> Turkish, Tajikistan -> Tajik; everyone else gets English.
+  const BY_COUNTRY = { KZ: 'ru', RU: 'ru', BY: 'ru', UA: 'ru', AM: 'ru', AZ: 'ru', GE: 'ru', MD: 'ru', TM: 'ru',
+                       UZ: 'uz', KG: 'ky', TR: 'tr', CY: 'tr', TJ: 'tg' };
+  function languageForCountry(country) { return BY_COUNTRY[country] || 'en'; }
+  if (!urlLanguage && !savedLanguage) {
+    let cached = null;
+    try { cached = sessionStorage.getItem('gyg-country'); } catch (_) { /* Storage may be unavailable. */ }
+    const useCountry = (country) => {
+      if (!country) return;
+      try { localStorage.getItem(CHOICE_KEY) || applyLanguage(languageForCountry(country)); } catch (_) { applyLanguage(languageForCountry(country)); }
+    };
+    if (cached) {
+      useCountry(cached);
+    } else if (window.fetch) {
+      const controller = window.AbortController ? new AbortController() : null;
+      const timer = setTimeout(() => controller?.abort(), 3500);
+      fetch('https://get.geojs.io/v1/ip/country.json', { signal: controller?.signal, credentials: 'omit', referrerPolicy: 'no-referrer' })
+        .then((response) => (response.ok ? response.json() : null))
+        .then((data) => {
+          const country = String(data?.country || '').toUpperCase();
+          if (!/^[A-Z]{2}$/.test(country)) return;
+          try { sessionStorage.setItem('gyg-country', country); } catch (_) { /* Storage may be unavailable. */ }
+          useCountry(country);
+        })
+        .catch(() => { /* No network or blocked: stay on Russian. */ })
+        .finally(() => clearTimeout(timer));
+    }
+  }
 
   // Keep ?lang= in the address in step with the switcher, so a copied link opens in the same language.
   document.addEventListener('site-language-change', ({ detail }) => {

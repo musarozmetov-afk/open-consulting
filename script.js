@@ -193,6 +193,13 @@ function initCarousel(root) {
     track.prepend(...makeClones());
     track.append(...makeClones());
   }
+  // Clones copy the cards once; refresh their text when the language changes (they sit in original order).
+  document.addEventListener('site-language-change', () => {
+    [...track.querySelectorAll('.is-clone')].forEach((clone, i) => {
+      clone.innerHTML = originals[i % count].innerHTML;
+      clone.querySelectorAll('a, button').forEach((control) => control.setAttribute('tabindex', '-1'));
+    });
+  });
 
   const gap = () => parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap) || 0;
   const step = () => originals[0].getBoundingClientRect().width + gap();

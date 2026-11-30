@@ -339,6 +339,7 @@ def page(service, others, v):
         f'<span><strong>{e(o["name"][0])}</strong><span class="svc-more">{e(L["more"][0])} <span aria-hidden="true">→</span></span></span></a>' for o in others)
     head_scripts = (f'  <script src="../contact-config.js?v={v["contact-config.js"]}" defer></script>\n'
                     f'  <script src="../i18n-services.js?v={v["i18n.js"]}" defer></script>\n'
+                    f'  <script src="../i18n-more.js?v={v["i18n.js"]}" defer></script>\n'
                     f'  <script src="../i18n.js?v={v["i18n.js"]}" defer></script>\n'
                     f'  <script src="../script.js?v={v["script.js"]}" defer></script>\n')
     return f"""<!doctype html>
@@ -365,17 +366,16 @@ def page(service, others, v):
   <header class="header" id="top">
     <div class="container nav-wrap">
       <a class="brand" href="../index.html" aria-label="GYG ACADEMY — на главную">{MARK}</a>
-      <div class="language-switcher" role="group" aria-label="Язык сайта">
-        <button type="button" data-language="ru" aria-label="Русский" aria-pressed="true">RU</button>
-        <button type="button" data-language="en" aria-label="Английский" aria-pressed="false">EN</button>
-        <button type="button" data-language="kk" aria-label="Казахский" aria-pressed="false">KZ</button>
-      </div>
       <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
       <nav class="nav" id="primary-navigation" aria-label="Главная навигация">
         <a href="../index.html#about">О компании</a><a href="../index.html#services" class="active">Услуги</a><a href="../index.html#advantages">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#faq">FAQ</a><a href="reporting.html">Финотчётность</a>
         <a class="nav-contact-link" href="{request_link}">Контакты <span>↗</span></a>
       </nav>
       <a class="nav-cta" href="{request_link}">Оставить заявку <span>↗</span></a>
+      <div class="language-switcher" data-lang-switcher>
+        <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Язык сайта"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang-code">RU</span><svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="lang-menu" id="lang-menu" hidden></div>
+      </div>
     </div>
   </header>
 
