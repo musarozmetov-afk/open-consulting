@@ -506,3 +506,13 @@ form.addEventListener('submit', async (event) => {
   }
 });
 }
+
+// "Наверх" and the logo: always scroll to the very top (the sticky header is never a useful anchor).
+document.querySelectorAll('a[href="#top"]').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+    if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
+  });
+});

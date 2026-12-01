@@ -419,9 +419,9 @@ def page(service, others, v):
   <link rel="stylesheet" href="../theme.css?v={v["theme.css"]}">
   <script>document.documentElement.classList.add("js");</script>
 {head_scripts}</head>
-<body class="service-page">
+<body class="service-page" id="top">
   <a class="skip-link" href="#main-content">Перейти к содержимому</a>
-  <header class="header" id="top">
+  <header class="header">
     <div class="container nav-wrap">
       <a class="brand" href="../index.html" aria-label="GYG ACADEMY — на главную">{MARK}</a>
       <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
