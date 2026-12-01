@@ -244,6 +244,108 @@ SERVICES = [
                "Кезеңдегі бухгалтерлік есеп деректері және негізгі құжаттар. Нақты тізімін алғашқы кеңестен кейін айтамыз.")),
         ],
     },
+    {
+        "slug": "mfo-license",
+        "photo": "1450101499163-c8848c66ca85",
+        "alt": T("Подписание документов для лицензирования", "Signing documents for licensing", "Лицензиялауға арналған құжаттарға қол қою"),
+        "name": T("Лицензия МФО", "MFO licence", "МҚҰ лицензиясы"),
+        "lead": T("Сопровождаем получение лицензии на микрофинансовую деятельность — от подготовки документов до выдачи лицензии.", "We guide you through obtaining a microfinance licence — from preparing documents to receiving the licence.", "Микроқаржылық қызметке лицензия алуды сүйемелдейміз — құжаттарды дайындаудан лицензия берілгенге дейін."),
+        "about": [
+            T("Микрофинансовая деятельность в Казахстане лицензируется, а требования к заявителю, капиталу, внутренним документам и руководителям строго регламентированы. Ошибка в пакете документов означает отказ и потерю времени.", "Microfinance activity in Kazakhstan requires a licence, and the requirements for the applicant, capital, internal documents and managers are strictly regulated. A mistake in the application package means refusal and lost time.", "Қазақстанда микроқаржылық қызмет лицензияланады, ал өтініш берушіге, капиталға, ішкі құжаттарға және басшыларға қойылатын талаптар қатаң реттелген. Құжаттар топтамасындағы қате бас тартуға және уақыт жоғалтуға әкеледі."),
+            T("Мы проверяем соответствие компании требованиям регулятора, готовим полный пакет документов и сопровождаем заявку до получения лицензии.", "We check the company against the regulator's requirements, prepare the full set of documents and support the application until the licence is issued.", "Компанияның реттеуші талаптарына сәйкестігін тексереміз, құжаттардың толық топтамасын дайындаймыз және өтінімді лицензия алынғанға дейін сүйемелдейміз."),
+        ],
+        "tasks": [
+            T("Нужно получить лицензию для новой микрофинансовой организации.", "You need a licence for a new microfinance organisation.", "Жаңа микроқаржы ұйымына лицензия алу керек."),
+            T("Действующей компании нужно привести документы в соответствие требованиям.", "An existing company needs to bring its documents in line with the requirements.", "Жұмыс істеп тұрған компанияның құжаттарын талаптарға сәйкестендіру керек."),
+            T("Заявку уже вернули с замечаниями.", "Your application has been returned with comments.", "Өтінім ескертулермен қайтарылды."),
+            T("Непонятно, какие внутренние документы и политики нужны.", "It is unclear which internal documents and policies are required.", "Қандай ішкі құжаттар мен саясаттар қажет екені түсініксіз."),
+        ],
+        "benefits": [
+            T("Полный пакет документов для подачи.", "A complete application package.", "Тапсыруға арналған құжаттардың толық топтамасы."),
+            T("Проверка соответствия требованиям до подачи заявки.", "A compliance check before the application is filed.", "Өтінім берілгенге дейін талаптарға сәйкестікті тексеру."),
+            T("Меньше риска отказа и повторной подачи.", "Less risk of refusal and resubmission.", "Бас тарту мен қайта тапсыру тәуекелі азаяды."),
+            T("Сопровождение до получения лицензии.", "Support until the licence is issued.", "Лицензия алынғанға дейін сүйемелдеу."),
+        ],
+        "included": [
+            T("Анализ требований к заявителю, капиталу и руководителям.", "Review of the requirements for the applicant, capital and managers.", "Өтініш берушіге, капиталға және басшыларға қойылатын талаптарды талдау."),
+            T("Подготовка учредительных и внутренних документов, правил и политик.", "Preparing founding and internal documents, rules and policies.", "Құрылтай және ішкі құжаттарды, қағидалар мен саясаттарды дайындау."),
+            T("Формирование и подача пакета документов на лицензию.", "Compiling and filing the licence application package.", "Лицензияға арналған құжаттар топтамасын қалыптастыру және тапсыру."),
+            T("Ответы на замечания и доработка документов.", "Responding to comments and revising documents.", "Ескертулерге жауап беру және құжаттарды пысықтау."),
+            T("Постановка учёта и отчётности после получения лицензии.", "Setting up accounting and reporting once the licence is granted.", "Лицензия алынғаннан кейін есеп пен есептілікті жолға қою."),
+        ],
+        "faq": [
+            (T("Сколько времени занимает получение лицензии?", "How long does it take to get the licence?", "Лицензия алу қанша уақыт алады?"), T("Срок зависит от готовности компании и рассмотрения заявки регулятором. Реалистичный план мы составляем после проверки ваших документов.", "It depends on how ready the company is and on the regulator's review. We draw up a realistic plan after checking your documents.", "Мерзім компанияның дайындығына және реттеушінің өтінімді қарауына байланысты. Құжаттарыңызды тексергеннен кейін нақты жоспар құрамыз.")),
+            (T("Можно ли получить лицензию на уже созданную компанию?", "Can an existing company get the licence?", "Құрылып қойған компанияға лицензия алуға бола ма?"), T("Да, если компания соответствует требованиям. Мы проверим учредительные документы и подскажем, что нужно изменить.", "Yes, if the company meets the requirements. We will check the founding documents and tell you what needs to change.", "Иә, егер компания талаптарға сай болса. Құрылтай құжаттарын тексеріп, нені өзгерту керектігін айтамыз.")),
+        ],
+    },
+    {
+        "slug": "company-registration",
+        "photo": "1497366216548-37526070297c",
+        "alt": T("Офис новой компании", "Office of a new company", "Жаңа компанияның кеңсесі"),
+        "name": T("Открытие и закрытие компаний", "Company registration and closure", "Компанияларды ашу және жабу"),
+        "lead": T("Регистрируем ТОО и ИП, вносим изменения и проводим ликвидацию компаний — быстро и без лишних визитов.", "We register LLPs and sole proprietorships, make changes and wind up companies — quickly and without unnecessary visits.", "ЖШС мен ЖК-ны тіркейміз, өзгерістер енгіземіз және компанияларды таратамыз — жылдам әрі артық барусыз."),
+        "about": [
+            T("Правильный старт определяет налоговую нагрузку и учёт на годы вперёд: от выбора формы и видов деятельности до налогового режима. Мы помогаем принять эти решения осознанно.", "The right start shapes your tax burden and accounting for years ahead: from the legal form and activity codes to the tax regime. We help you make these decisions with a clear view.", "Дұрыс бастау салық жүктемесі мен есепті жылдар бойы айқындайды: ұйымдық нысан мен қызмет түрлерінен бастап салық режиміне дейін. Осы шешімдерді саналы қабылдауға көмектесеміз."),
+            T("Закрытие компании требует не меньшей аккуратности: нужно рассчитаться с бюджетом, закрыть отчётность и пройти все процедуры ликвидации. Мы ведём этот процесс до исключения компании из реестра.", "Closing a company needs just as much care: settling with the budget, closing the reporting and completing every liquidation procedure. We manage the process until the company is removed from the register.", "Компанияны жабу да мұқияттылықты талап етеді: бюджетпен есеп айырысу, есептілікті жабу және тарату рәсімдерінің барлығынан өту қажет. Бұл процесті компания тізілімнен шығарылғанға дейін жүргіземіз."),
+        ],
+        "tasks": [
+            T("Нужно открыть ТОО или ИП и сразу выбрать правильный налоговый режим.", "You need to set up an LLP or sole proprietorship and choose the right tax regime from day one.", "ЖШС немесе ЖК ашып, бірден дұрыс салық режимін таңдау керек."),
+            T("Нужно сменить участников, директора, адрес или виды деятельности.", "You need to change members, the director, the address or activity codes.", "Қатысушыларды, директорды, мекенжайды немесе қызмет түрлерін ауыстыру керек."),
+            T("Бизнес больше не ведётся, и компанию нужно закрыть.", "The business has stopped and the company needs to be closed.", "Бизнес жүргізілмейді, компанияны жабу керек."),
+            T("Компания долго не сдавала отчётность, и её сложно закрыть.", "The company has not filed reports for a long time and is hard to close.", "Компания ұзақ уақыт есептілік тапсырмаған, оны жабу қиын."),
+        ],
+        "benefits": [
+            T("Регистрация с продуманной структурой и налоговым режимом.", "Registration with a well-considered structure and tax regime.", "Ойластырылған құрылым мен салық режимі бар тіркеу."),
+            T("Корректно оформленные изменения.", "Correctly processed changes.", "Дұрыс рәсімделген өзгерістер."),
+            T("Ликвидация без долгов и незакрытых обязательств.", "Liquidation with no debts or open obligations left behind.", "Қарыздар мен жабылмаған міндеттемелерсіз тарату."),
+            T("Экономия времени на визитах и процедурах.", "Time saved on visits and procedures.", "Барулар мен рәсімдерге кететін уақытты үнемдеу."),
+        ],
+        "included": [
+            T("Консультация по выбору формы, видов деятельности и налогового режима.", "Advice on the legal form, activity codes and tax regime.", "Ұйымдық нысанды, қызмет түрлерін және салық режимін таңдау бойынша кеңес."),
+            T("Подготовка учредительных документов и регистрация ТОО или ИП.", "Preparing founding documents and registering an LLP or sole proprietorship.", "Құрылтай құжаттарын дайындау және ЖШС немесе ЖК тіркеу."),
+            T("Постановка на учёт по НДС и открытие банковского счёта.", "VAT registration and opening a bank account.", "ҚҚС бойынша есепке қою және банк шотын ашу."),
+            T("Регистрация изменений: участники, директор, адрес, виды деятельности.", "Registering changes: members, director, address, activity codes.", "Өзгерістерді тіркеу: қатысушылар, директор, мекенжай, қызмет түрлері."),
+            T("Ликвидация ТОО и закрытие ИП с ликвидационной отчётностью.", "Winding up LLPs and closing sole proprietorships, including final reporting.", "ЖШС-ны тарату және ЖК-ны тарату есептілігімен жабу."),
+        ],
+        "faq": [
+            (T("Нужно ли приходить в офис?", "Do I need to come to the office?", "Кеңсеге келу керек пе?"), T("Большинство процедур проходит онлайн с ЭЦП. Если понадобится личное присутствие, мы предупредим заранее.", "Most procedures are done online with an electronic signature. If you need to be present in person, we will let you know in advance.", "Рәсімдердің көбі ЭЦҚ арқылы онлайн өтеді. Жеке қатысу қажет болса, алдын ала ескертеміз.")),
+            (T("Можно ли закрыть компанию с долгами по отчётности?", "Can a company with overdue reports be closed?", "Есептілік бойынша берешегі бар компанияны жабуға бола ма?"), T("Да. Сначала восстанавливаем учёт и сдаём недостающую отчётность, затем проводим ликвидацию.", "Yes. First we restore the books and file the missing reports, then carry out the liquidation.", "Иә. Алдымен есепті қалпына келтіріп, жетіспейтін есептілікті тапсырамыз, содан кейін таратамыз.")),
+        ],
+    },
+    {
+        "slug": "foreign-investor",
+        "photo": "1556761175-5973dc0f32e7",
+        "alt": T("Деловая встреча с иностранным партнёром", "Business meeting with a foreign partner", "Шетелдік серіктеспен іскерлік кездесу"),
+        "name": T("Компания для иностранного инвестора", "Company for a foreign investor", "Шетелдік инвесторға арналған компания"),
+        "lead": T("Готовим компанию для иностранного инвестора под ключ — от регистрации и счёта в банке до учёта и налогов.", "We set up a turnkey company for foreign investors — from registration and a bank account to accounting and tax.", "Шетелдік инвесторға компанияны толық дайындаймыз — тіркеу мен банк шотынан бастап есеп пен салыққа дейін."),
+        "about": [
+            T("Иностранному инвестору важно быстро и без ошибок начать работу в Казахстане: зарегистрировать компанию, получить идентификационные номера, открыть счёт и правильно встать на налоговый учёт.", "A foreign investor needs to start operating in Kazakhstan quickly and without mistakes: register a company, obtain identification numbers, open an account and register for tax correctly.", "Шетелдік инвесторға Қазақстанда жұмысты тез әрі қатесіз бастау маңызды: компанияны тіркеу, сәйкестендіру нөмірлерін алу, шот ашу және салық есебіне дұрыс тұру."),
+            T("Мы берём на себя весь путь: готовим документы, координируем процедуры и с первого дня ведём бухгалтерию и налоги новой компании.", "We handle the whole journey: preparing documents, coordinating procedures and keeping the new company's books and taxes from day one.", "Барлық жолды өзімізге аламыз: құжаттарды дайындаймыз, рәсімдерді үйлестіреміз және жаңа компанияның бухгалтериясы мен салығын алғашқы күннен жүргіземіз."),
+        ],
+        "tasks": [
+            T("Иностранная компания или гражданин хочет открыть бизнес в Казахстане.", "A foreign company or individual wants to start a business in Kazakhstan.", "Шетелдік компания немесе азамат Қазақстанда бизнес ашқысы келеді."),
+            T("Нужно получить БИН или ИИН для нерезидента.", "A non-resident needs a BIN or IIN.", "Резидент емеске БСН немесе ЖСН алу керек."),
+            T("Документы учредителя выданы за рубежом.", "The founder's documents were issued abroad.", "Құрылтайшының құжаттары шетелде берілген."),
+            T("Нужен партнёр, который возьмёт на себя учёт и налоги с первого дня.", "You need a partner to handle accounting and tax from day one.", "Есеп пен салықты алғашқы күннен өз мойнына алатын серіктес керек."),
+        ],
+        "benefits": [
+            T("Компания, готовая к работе в Казахстане.", "A company ready to operate in Kazakhstan.", "Қазақстанда жұмыс істеуге дайын компания."),
+            T("Один исполнитель на всех этапах.", "One provider at every stage.", "Барлық кезеңде бір орындаушы."),
+            T("Правильный налоговый режим с самого начала.", "The right tax regime from the start.", "Басынан бастап дұрыс салық режимі."),
+            T("Учёт и отчётность без пауз после регистрации.", "Accounting and reporting with no gap after registration.", "Тіркеуден кейін үзіліссіз есеп пен есептілік."),
+        ],
+        "included": [
+            T("Консультация по структуре бизнеса и налоговому режиму.", "Advice on the business structure and tax regime.", "Бизнес құрылымы мен салық режимі бойынша кеңес."),
+            T("Проверка и подготовка документов учредителя, перевод и легализация.", "Checking and preparing the founder's documents, translation and legalisation.", "Құрылтайшының құжаттарын тексеру және дайындау, аудару және заңдастыру."),
+            T("Регистрация ТОО и получение БИН и ИИН для нерезидентов.", "Registering an LLP and obtaining a BIN and IIN for non-residents.", "ЖШС тіркеу және резидент еместерге БСН мен ЖСН алу."),
+            T("Открытие банковского счёта и постановка на налоговый учёт.", "Opening a bank account and tax registration.", "Банк шотын ашу және салық есебіне қою."),
+            T("Ведение бухгалтерии, налогов и кадров после запуска.", "Accounting, tax and HR after the launch.", "Іске қосылғаннан кейін бухгалтерияны, салықты және кадрларды жүргізу."),
+        ],
+        "faq": [
+            (T("Обязательно ли инвестору приезжать в Казахстан?", "Does the investor have to come to Kazakhstan?", "Инвесторға Қазақстанға келу міндетті ме?"), T("Часть процедур можно пройти по доверенности. Какие шаги потребуют личного присутствия, зависит от ситуации — мы скажем об этом заранее.", "Some procedures can be done under a power of attorney. Which steps need you in person depends on the situation — we will tell you in advance.", "Рәсімдердің бір бөлігін сенімхат арқылы өтуге болады. Қандай қадамдар жеке қатысуды талап ететіні жағдайға байланысты — бұл туралы алдын ала айтамыз.")),
+            (T("Можно ли открыть компанию со 100% иностранным участием?", "Can a company be 100% foreign-owned?", "100% шетелдік қатысуы бар компания ашуға бола ма?"), T("В большинстве сфер — да. Ограничения есть в отдельных отраслях, их мы проверяем на первой консультации.", "In most sectors, yes. Some industries have restrictions, which we check at the first consultation.", "Көптеген салаларда — иә. Кейбір салаларда шектеулер бар, оларды алғашқы кеңесте тексереміз.")),
+        ],
+    },
 ]
 
 TITLE_SUFFIX = " — GYG ACADEMY"
@@ -443,7 +545,9 @@ def main():
     v = versions()
     OUT.mkdir(exist_ok=True)
     for service in SERVICES:
-        others = [o for o in SERVICES if o is not service]
+        # Three neighbouring services, so the grid of three stays full.
+        i = SERVICES.index(service)
+        others = [SERVICES[(i + k) % len(SERVICES)] for k in (1, 2, 3)]
         (OUT / f"{service['slug']}.html").write_text(page(service, others, v), encoding="utf-8")
     (ROOT / "i18n-services.js").write_text(translations(), encoding="utf-8")
     print(f"Built {len(SERVICES)} service pages in services/ and i18n-services.js")

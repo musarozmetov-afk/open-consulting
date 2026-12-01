@@ -1120,3 +1120,6 @@ h2 span, .image-band-title span { color: var(--blue); background: linear-gradien
 /* Even text: balanced headings and no lonely last words in paragraphs. */
 h1, h2, h3, .svc-title, .intro-title, .image-band-title, .faq-list summary, .case-item h3, .offer-card h3, .adv-card h3, .step h3 { text-wrap: balance; }
 p, li, .svc-text, .hero-lead, figcaption, .photo-caption { text-wrap: pretty; }
+
+/* FAQ takes the light blue band after the Typical tasks section was removed. */
+.faq { background: var(--blue-soft); }
