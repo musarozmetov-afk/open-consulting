@@ -2,6 +2,7 @@ document.documentElement.classList.add('js');
 
 // Intro screen: shown once per visit (flag set in <head>), ends by itself or on click / key press.
 const introSplash = document.querySelector('#intro-splash');
+if (!introSplash) document.documentElement.classList.remove('intro-playing', 'intro-leaving');
 if (introSplash && document.documentElement.classList.contains('intro-playing')) {
   const root = document.documentElement;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
