@@ -483,6 +483,9 @@
     "КАЗАХСТАН": { en: "KAZAKHSTAN", kk: "ҚАЗАҚСТАН" },
     "г. Шымкент, ул. Жолдасбекова, 51": { en: "51 Zholdasbekov St., Shymkent", kk: "Шымкент қ., Жолдасбеков к-сі, 51" },
     "г. Сарыагаш, ул. Толе би, 25": { en: "25 Tole Bi St., Saryagash", kk: "Сарыағаш қ., Төле би к-сі, 25" },
+    "направлений услуг": { en: "service areas", kk: "қызмет бағыты" },
+    "офиса: Шымкент и Сарыагаш": { en: "offices: Shymkent and Saryagash", kk: "кеңсе: Шымкент және Сарыағаш" },
+    "работаем по всему Казахстану": { en: "we work across Kazakhstan", kk: "бүкіл Қазақстан бойынша жұмыс істейміз" },
     "Отправляем заявку…": { en: "Sending your inquiry…", kk: "Өтінім жіберілуде…" },
     "Спасибо! Заявка отправлена. Мы свяжемся с вами.": { en: "Thank you! Your inquiry has been sent. We will be in touch.", kk: "Рақмет! Өтінім жіберілді. Сізбен хабарласамыз." },
     "Форма пока не подключена. Добавьте endpoint Formspree в form-config.js.": { en: "The form is not connected yet. Add the Formspree endpoint in form-config.js.", kk: "Форма әлі қосылмаған. form-config.js файлына Formspree endpoint мекенжайын қосыңыз." },
@@ -520,19 +523,36 @@
   const switcherButton = switcher?.querySelector('.lang-current');
   const switcherMenu = switcher?.querySelector('.lang-menu');
   if (switcherMenu) {
+    const CHECK = '<svg class="lang-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    switcherMenu.setAttribute('role', 'menu');
     switcherMenu.innerHTML = LANGUAGES.map(([code, label, name]) =>
-      `<button type="button" data-language="${code}" lang="${HTML_LANG[code]}" aria-pressed="false"><span class="lang-item-code">${label}</span><span class="lang-item-name">${name}</span></button>`).join('');
-    const setOpen = (open) => {
+      `<button type="button" role="menuitemradio" data-language="${code}" lang="${HTML_LANG[code]}" aria-pressed="false" tabindex="-1"><span class="lang-item-name">${name}</span><span class="lang-item-code">${label}</span>${CHECK}</button>`).join('');
+    const items = [...switcherMenu.querySelectorAll('[data-language]')];
+    const setOpen = (open, focusItem = false) => {
       switcherMenu.hidden = !open;
       switcherButton.setAttribute('aria-expanded', String(open));
       switcher.classList.toggle('open', open);
+      if (open && focusItem) (items.find((item) => item.getAttribute('aria-pressed') === 'true') || items[0]).focus();
     };
-    switcherButton.addEventListener('click', (event) => { event.stopPropagation(); setOpen(switcherMenu.hidden); });
+    switcherButton.addEventListener('click', (event) => { event.stopPropagation(); setOpen(switcherMenu.hidden, event.detail === 0); });
+    switcherButton.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); setOpen(true, true); }
+    });
+    switcherMenu.addEventListener('keydown', (event) => {
+      const i = items.indexOf(document.activeElement);
+      if (event.key === 'ArrowDown') { event.preventDefault(); items[(i + 1) % items.length].focus(); }
+      if (event.key === 'ArrowUp') { event.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+      if (event.key === 'Home') { event.preventDefault(); items[0].focus(); }
+      if (event.key === 'End') { event.preventDefault(); items[items.length - 1].focus(); }
+      if (event.key === 'Tab') setOpen(false);
+    });
     document.addEventListener('click', (event) => { if (!switcher.contains(event.target)) setOpen(false); });
     document.addEventListener('keydown', (event) => {
       if (event.key === 'Escape' && !switcherMenu.hidden) { setOpen(false); switcherButton.focus(); }
     });
-    switcherMenu.addEventListener('click', (event) => { if (event.target.closest('[data-language]')) setOpen(false); });
+    switcherMenu.addEventListener('click', (event) => {
+      if (event.target.closest('[data-language]')) { setOpen(false); switcherButton.focus({ preventScroll: true }); }
+    });
   }
 
   let currentLanguage = 'ru';
@@ -559,7 +579,10 @@
     sourceAttributes.forEach(({ element, attribute, source }) => {
       element.setAttribute(attribute, translated(source, language));
     });
-    buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.language === language));
+      if (button.getAttribute('role') === 'menuitemradio') button.setAttribute('aria-checked', String(button.dataset.language === language));
+    });
     const code = switcher?.querySelector('.lang-code');
     if (code) code.textContent = LANGUAGES.find(([c]) => c === language)[1];
     document.dispatchEvent(new CustomEvent('site-language-change', { detail: { language } }));
