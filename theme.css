@@ -1220,3 +1220,7 @@ strong, b { font-weight: 600; }
 .language-switcher .lang-menu button[aria-pressed="true"] .lang-check { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .language-switcher.open .lang-menu { animation: none; } }
 @media (max-width: 860px) { .tile-text strong { overflow: visible; font-size: 16px; white-space: normal; overflow-wrap: anywhere; } }
+
+/* Footer phones look like the other footer links. */
+.footer-col a[href^="tel:"] { color: inherit; font: inherit; font-weight: 400; }
+.footer-col a[href^="tel:"]:hover { color: var(--yellow); }
