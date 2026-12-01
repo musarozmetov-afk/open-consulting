@@ -427,9 +427,9 @@ def page(service, others, v):
       <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
       <nav class="nav" id="primary-navigation" aria-label="Главная навигация">
         <a href="../index.html#about">О компании</a><a href="../index.html#services" class="active">Услуги</a><a href="../index.html#advantages">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#faq">FAQ</a><a href="reporting.html">Финотчётность</a>
-        <a class="nav-contact-link" href="{request_link}">Контакты <span>↗</span></a>
+        <a class="nav-contact-link" href="../index.html#contact">Контакты <span>↗</span></a>
       </nav>
-      <a class="nav-cta" href="{request_link}">Оставить заявку <span>↗</span></a>
+      <a class="nav-cta" data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer" data-wa-text="Здравствуйте! Хочу получить консультацию по услуге:" data-wa-topic="{e(name)}">Оставить заявку <span>↗</span></a>
       <div class="language-switcher" data-lang-switcher>
         <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Язык сайта"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang-code">RU</span><svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="lang-menu" id="lang-menu" hidden></div>
@@ -446,7 +446,7 @@ def page(service, others, v):
             <div class="eyebrow"><span class="eyebrow-dot"></span> {e(L["eyebrow"][0])}</div>
             <h1 class="svc-h1"><span class="h1-line"><span>{e(name)}</span></span></h1>
             <p class="hero-lead svc-lead">{e(lead)}</p>
-            <div class="hero-actions"><a class="button button-primary" href="{request_link}" data-service="{slug}">{e(L["request"][0])} <span>↗</span></a><a class="button button-outline" href="../index.html#services">{e(L["all"][0])} <span>←</span></a></div>
+            <div class="hero-actions"><a class="button button-primary" data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer" data-wa-text="Здравствуйте! Хочу получить консультацию по услуге:" data-wa-topic="{e(name)}">{e(L["request"][0])} <span>↗</span></a><a class="button button-outline" href="../index.html#services">{e(L["all"][0])} <span>←</span></a></div>
           </div>
         </div>
         <div class="svc-photo">{img}</div>
@@ -492,7 +492,7 @@ def page(service, others, v):
       <div class="container svc-cta-inner reveal">
         <div><h2>{e(L["cta_title"][0])}</h2><p>{e(L["cta_text"][0])}</p></div>
         <div class="svc-cta-side">
-          <a class="button button-primary" href="{request_link}">{e(L["request"][0])} <span>↗</span></a>
+          <a class="button button-primary" data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer" data-wa-text="Здравствуйте! Хочу получить консультацию по услуге:" data-wa-topic="{e(name)}">{e(L["request"][0])} <span>↗</span></a>
           <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77075885577">+7 (707) 588-55-77</a><a href="tel:+77778666050">+7 (777) 866-60-50</a><a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a><a data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent/geo/22659371324124782" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a><a href="https://2gis.kz/geo/70030077151365355" target="_blank" rel="noopener noreferrer">{e(L["address2"][0])}</a></div>
         </div>
       </div>

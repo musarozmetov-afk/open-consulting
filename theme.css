@@ -1128,3 +1128,10 @@ p, li, .svc-text, .hero-lead, figcaption, .photo-caption { text-wrap: pretty; }
 .image-band > img { object-position: 50% 28%; }
 .image-band::after { background: linear-gradient(90deg, rgba(10, 31, 68, .92) 0%, rgba(10, 31, 68, .7) 30%, rgba(15, 46, 102, .25) 55%, rgba(21, 101, 216, .05) 80%); }
 @media (max-width: 860px) { .image-band::after { background: linear-gradient(180deg, rgba(10, 31, 68, .55) 0%, rgba(10, 31, 68, .85) 100%); } }
+
+/* Contact block without the form: full width, offices side by side. */
+.contact-grid { grid-template-columns: 1fr; }
+.contact-copy > p { max-width: 720px; }
+.office-list { max-width: none; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.office-list-title { grid-column: 1 / -1; }
+@media (max-width: 860px) { .office-list { grid-template-columns: 1fr; } }

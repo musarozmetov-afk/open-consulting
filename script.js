@@ -392,7 +392,7 @@ function applyWhatsappNumber(value) {
   whatsappNumber = digits;
   const phone = document.querySelector('#contact-phone');
   if (phone?.firstChild) {
-    phone.firstChild.nodeValue = `+7 ${digits.slice(1, 4)} ${digits.slice(4, 7)} ${digits.slice(7, 9)} ${digits.slice(9)}`;
+    phone.firstChild.nodeValue = `+7 (${digits.slice(1, 4)}) ${digits.slice(4, 7)}-${digits.slice(7, 9)}-${digits.slice(9)}`;
   }
   updateWhatsappLinks();
 }
