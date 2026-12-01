@@ -1343,3 +1343,22 @@ strong, b { font-weight: 600; }
 .header.nav-compact .nav a { padding: 15px 4px; border-bottom: 1px solid var(--line); font-size: 17px; }
 .header.nav-compact .nav a::after { display: none; }
 .header.nav-compact .language-switcher { margin-left: auto; }
+
+/* ===== Header and first screen without motion; menu buttons stay in one row ===== */
+.js .header, .js .hero .hero-copy, .js .hero .hero-copy *, .js .svc-hero .eyebrow, .js .svc-hero .hero-actions { animation: none !important; }
+.header, .header *, .header *::after { transition: none !important; }
+.header .nav-cta:hover span, .hero-actions .button:hover span { transform: none; }
+.header .nav { gap: 2px; }
+.header .nav a { padding: 10px 11px; }
+.header .nav-cta { white-space: nowrap; }
+@media (min-width: 861px) and (max-width: 1240px) {
+  .nav-wrap { gap: 12px; }
+  .header .nav a { padding: 8px 8px; font-size: 13px; }
+  .header .nav a::after { right: 8px; left: 8px; }
+  .header .nav-cta { display: inline-flex; padding: 10px 14px; font-size: 13px; }
+  .header .nav .nav-contact-link { display: none; }
+  .brand-logo-icon { width: 34px; height: 34px; }
+  .brand-open { font-size: 19px; }
+}
+/* Narrow laptops: the menu links come first; WhatsApp stays one tap away in the round button. */
+@media (min-width: 861px) and (max-width: 1060px) { .header .nav-cta { display: none; } .header .nav a { padding: 8px 6px; } }
