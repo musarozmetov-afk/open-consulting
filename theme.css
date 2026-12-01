@@ -1226,14 +1226,40 @@ strong, b { font-weight: 600; }
 .footer-col a[href^="tel:"]:hover { color: var(--yellow); }
 
 
-/* Contact layout with clear hierarchy. */
-.brand-open{font-size:21px;white-space:nowrap;letter-spacing:-.04em}
-.contact{background:#f3f6f8;color:#142438}
-.contact-head{max-width:900px;border-bottom:1px solid #ccd6df;padding-bottom:30px}
-.contact-head h2,.contact-head h2 span{color:#142438}
-.contact-tile,.office-panel{border-radius:4px;box-shadow:none;background:white;border:1px solid #ccd6df}
-.contact-tile-wa{background:#c51d3d;color:white;border-color:#c51d3d}
-.contact-tile-wa .tile-text strong,.contact-tile-wa .tile-text small,.contact-tile-wa .tile-go{color:white}
-.tile-text strong{font-size:clamp(18px,2vw,24px);overflow-wrap:anywhere}
-.hero-shapes,.eyebrow-dot,.label-line,.fab-toggle::before{display:none}
-@media(max-width:600px){.brand-open{font-size:18px}}
+/* Brand and reduced decoration. */
+.brand-open { font-size:21px; white-space:nowrap; letter-spacing:-.04em; }
+.hero-shapes,.eyebrow-dot,.label-line,.fab-toggle::before { display:none; }
+
+/* Contact desk with a separate office directory. */
+.contact-redesign { background:#fff; padding-block:100px; }
+.contact-desk { display:grid; grid-template-columns:1fr 1.15fr; border:1px solid #dbe3ec; border-radius:24px; overflow:hidden; }
+.contact-redesign .contact-head { display:flex; flex-direction:column; justify-content:center; margin:0; padding:clamp(28px,4vw,58px); background:#0b2346; }
+.contact-redesign .contact-head .section-label { align-self:flex-start; }
+.contact-redesign .contact-head h2 { color:#fff; font-size:clamp(30px,3.1vw,46px); line-height:1.15; margin:30px 0 24px; }
+.contact-redesign .contact-head h2 span { color:#a8d9fa; }
+.contact-redesign .contact-head h2 span::after { display:none; }
+.contact-redesign .contact-head p,.contact-redesign .contact-head strong { color:#d4e3f3; font-size:17px; line-height:1.7; }
+.contact-redesign .contact-tiles { display:flex; flex-direction:column; gap:0; padding:20px 38px; background:#fff; }
+.contact-redesign .contact-tile { flex:1; min-height:115px; padding:24px 0; border:0; border-bottom:1px solid #dbe3ec; border-radius:0; box-shadow:none; background:transparent; color:#0b2346; transform:none; }
+.contact-redesign .contact-tile:last-child { border-bottom:0; }
+.contact-redesign .tile-icon { width:42px; height:42px; border-radius:50%; background:#edf5fb; color:#205e95; }
+.contact-redesign .tile-text small { color:#657489; font-size:11px; letter-spacing:.08em; }
+.contact-redesign .tile-text strong { color:#0b2346; font-size:clamp(18px,1.8vw,25px); white-space:normal; overflow-wrap:anywhere; overflow:visible; }
+.contact-redesign .tile-go { background:transparent; color:#205e95; font-size:23px; }
+.contact-redesign .contact-tile:hover .tile-text strong { color:#176bb1; }
+.contact-redesign .office-grid { margin-top:64px; gap:24px; }
+.contact-redesign .office-list-title { color:#0b2346; font-size:28px; font-weight:700; margin-bottom:4px; }
+.contact-redesign .office-panel { display:flex; flex-direction:column-reverse; border:0; border-radius:0; box-shadow:none; background:transparent; }
+.contact-redesign .office-body { padding:0 0 24px; gap:10px; }
+.contact-redesign .office-body address { font-size:21px; }
+.contact-redesign .office-panel iframe { height:260px; border:1px solid #dbe3ec; border-radius:12px; }
+@media(max-width:860px) {
+ .contact-redesign { padding-block:56px; }
+ .contact-desk { grid-template-columns:1fr; border-radius:18px; }
+ .contact-redesign .contact-head { padding:30px 24px; }
+ .contact-redesign .contact-tiles { padding:8px 22px; }
+ .contact-redesign .contact-tile { min-height:100px; gap:12px; }
+ .contact-redesign .office-grid { margin-top:40px; gap:28px; }
+ .contact-redesign .office-panel iframe { height:220px; }
+ .brand-open { font-size:18px; }
+}
