@@ -1,30 +1,5 @@
 document.documentElement.classList.add('js');
 
-// Intro screen: shown once per visit (flag set in <head>), ends by itself or on click / key press.
-const introSplash = document.querySelector('#intro-splash');
-if (introSplash && document.documentElement.classList.contains('intro-playing')) {
-  const root = document.documentElement;
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let introDone = false;
-  const endIntro = () => {
-    if (introDone) return;
-    introDone = true;
-    try { sessionStorage.setItem('oc-intro-seen', '1'); } catch (_) { /* Storage may be unavailable. */ }
-    root.classList.add('intro-leaving');
-    root.classList.remove('intro-playing'); // lets the first screen start its own entrance
-    setTimeout(() => {
-      root.classList.remove('intro-leaving');
-      introSplash.remove();
-    }, reduced ? 50 : 1000);
-  };
-  // The intro stays until the visitor presses the "continue" button (click, Enter or Space).
-  const introButton = introSplash.querySelector('.intro-skip');
-  introButton.addEventListener('click', endIntro);
-  setTimeout(() => introButton.focus({ preventScroll: true }), reduced ? 0 : 2200);
-} else if (introSplash) {
-  introSplash.remove();
-}
-
 // Lift the header with a soft shadow once the page is scrolled.
 const header = document.querySelector('.header');
 const updateHeaderShadow = () => header.classList.toggle('scrolled', window.scrollY > 8);
@@ -76,97 +51,9 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
   });
 }, { threshold: 0.12 });
 
-// Hero video: a pause control, no autoplay for reduced-motion or data-saver visitors,
-// and no playback while it is off screen.
-const heroVideo = document.querySelector('.hero-video');
-const videoToggle = document.querySelector('.video-toggle');
-if (heroVideo && videoToggle) {
-  const setPaused = (paused) => {
-    videoToggle.setAttribute('aria-pressed', String(paused));
-    videoToggle.setAttribute('aria-label', localize(paused ? 'Воспроизвести видео' : 'Остановить видео'));
-  };
-  let pausedByVisitor = false;
-  const prefersStill = window.matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData;
-  if (prefersStill) {
-    heroVideo.removeAttribute('autoplay');
-    heroVideo.pause();
-    pausedByVisitor = true;
-  }
-  setPaused(heroVideo.paused || pausedByVisitor);
-  videoToggle.addEventListener('click', () => {
-    pausedByVisitor = !heroVideo.paused;
-    if (pausedByVisitor) heroVideo.pause(); else heroVideo.play().catch(() => {});
-    setPaused(pausedByVisitor);
-  });
-  heroVideo.addEventListener('play', () => setPaused(false));
-  heroVideo.addEventListener('pause', () => setPaused(true));
-  document.addEventListener('site-language-change', () => setPaused(heroVideo.paused));
-  new IntersectionObserver(([entry]) => {
-    if (pausedByVisitor) return;
-    if (entry.isIntersecting) heroVideo.play().catch(() => {}); else heroVideo.pause();
-  }).observe(heroVideo);
-}
-
 const motionOK = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// ---------- Hero photo background ----------
-// Cross-fades to the next photo every 6 s; each photo is downloaded just before its turn.
-// Stays on the first photo for reduced-motion visitors and pauses while the tab is hidden.
-const heroSlides = [...document.querySelectorAll('.hero-slide')];
-if (heroSlides.length > 1 && motionOK) {
-  const load = (slide) => {
-    if (slide.dataset.src) {
-      slide.srcset = slide.dataset.srcset;
-      slide.src = slide.dataset.src;
-      delete slide.dataset.src;
-      delete slide.dataset.srcset;
-    }
-  };
-  let current = 0;
-  // Progress bars under the hero: earlier photos full, the current one filling.
-  const bars = [...document.querySelectorAll('.hero-progress span')];
-  const markBars = (index) => bars.forEach((bar, i) => {
-    bar.classList.toggle('is-done', i < index);
-    bar.classList.remove('is-active');
-    if (i === index) { void bar.offsetWidth; bar.classList.add('is-active'); } // restart the fill
-  });
-  markBars(0);
-  const observer = new MutationObserver(() => {
-    const index = heroSlides.findIndex((slide) => slide.classList.contains('is-active'));
-    if (index >= 0) markBars(index);
-  });
-  heroSlides.forEach((slide) => observer.observe(slide, { attributes: true, attributeFilter: ['class'] }));
-  load(heroSlides[1]);
-  setInterval(() => {
-    if (document.hidden) return;
-    const next = (current + 1) % heroSlides.length;
-    const show = () => {
-      heroSlides[current].classList.remove('is-active');
-      heroSlides[next].classList.add('is-active');
-      current = next;
-      load(heroSlides[(next + 1) % heroSlides.length]);
-    };
-    if (heroSlides[next].complete) show(); else heroSlides[next].addEventListener('load', show, { once: true });
-  }, 6000);
-}
-
-// Hero parallax: as the page scrolls past the first screen, the text drifts down and fades
-// while the photos move a little slower. One CSS variable, updated once per frame.
-const heroForParallax = document.querySelector('.hero');
-if (heroForParallax && motionOK) {
-  let parallaxQueued = false;
-  const updateParallax = () => {
-    parallaxQueued = false;
-    const progress = Math.min(1, Math.max(0, window.scrollY / heroForParallax.offsetHeight));
-    heroForParallax.style.setProperty('--hero-scroll', progress.toFixed(3));
-  };
-  window.addEventListener('scroll', () => {
-    if (!parallaxQueued) { parallaxQueued = true; requestAnimationFrame(updateParallax); }
-  }, { passive: true });
-  updateParallax();
-}
-
-// ---------- Service carousel ----------
+// ---------- Pricing carousel ----------
 // Native horizontal scrolling (so touch swipe, trackpads and keyboards just work) plus:
 // cloned sets on both sides for a seamless loop, autoplay that pauses on hover/focus/touch,
 // prev/next buttons, dots with a counter, arrow keys and mouse dragging.

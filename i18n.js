@@ -1,5 +1,9 @@
 (() => {
   const translations = {
+    "Шымкент, Казахстан": { en: "Shymkent, Kazakhstan", kk: "Шымкент, Қазақстан" },
+    "Помогаем": { en: "We help", kk: "Бизнеске" },
+    "бизнесу расти.": { en: "businesses grow.", kk: "өсуге көмектесеміз." },
+    "От заявки к решению": { en: "From inquiry to solution", kk: "Өтінімнен шешімге дейін" },
     "GYG ACADEMY — решения для бизнеса в Казахстане": { en: "GYG ACADEMY — business solutions in Kazakhstan", kk: "GYG ACADEMY — Қазақстандағы бизнес шешімдері" },
     "GYG ACADEMY — профессиональные решения для бизнеса": { en: "GYG ACADEMY — professional business solutions", kk: "GYG ACADEMY — бизнеске арналған кәсіби шешімдер" },
     "Профессиональные решения для бизнеса": { en: "Professional business solutions", kk: "Бизнеске арналған кәсіби шешімдер" },
@@ -275,7 +279,7 @@
     "КОНТАКТЫ": { en: "CONTACT", kk: "БАЙЛАНЫС" },
     "Помогаем бизнесу расти.": { en: "We help businesses grow.", kk: "Бизнестің өсуіне көмектесеміз." },
     "Создаём решения для будущего.": { en: "We build solutions for the future.", kk: "Болашаққа арналған шешімдер жасаймыз." },
-    "GYG Academy — профессиональные консалтинговые решения для компаний, которые стремятся развиваться, оптимизировать процессы и достигать новых результатов.": { en: "GYG Academy provides professional consulting for companies that want to grow, streamline their processes and reach new results.", kk: "GYG Academy — дамуға, процестерді оңтайландыруға және жаңа нәтижелерге жетуге ұмтылатын компанияларға арналған кәсіби консалтингтік шешімдер." },
+    "Бухгалтерский учёт, налоги и кадровые документы для бизнеса в Казахстане. Выберите услугу или расскажите нам о своей задаче.": { en: "GYG Academy provides professional consulting for companies that want to grow, streamline their processes and reach new results.", kk: "GYG Academy — дамуға, процестерді оңтайландыруға және жаңа нәтижелерге жетуге ұмтылатын компанияларға арналған кәсіби консалтингтік шешімдер." },
     "Помогаем находить эффективные решения для развития и управления вашим бизнесом.": { en: "We help you find effective solutions for growing and managing your business.", kk: "Бизнесіңізді дамыту мен басқарудың тиімді шешімдерін табуға көмектесеміз." },
     "Консультируем по налоговым вопросам и помогаем разобраться в налоговых обязательствах компании.": { en: "We advise on tax matters and help you understand your company's tax obligations.", kk: "Салық мәселелері бойынша кеңес береміз және компанияның салықтық міндеттемелерін түсінуге көмектесеміз." },
     "Бизнес-консалтинг": { en: "Business consulting", kk: "Бизнес-консалтинг" },

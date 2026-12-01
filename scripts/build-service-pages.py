@@ -243,7 +243,7 @@ SERVICES = [
 ]
 
 TITLE_SUFFIX = " — GYG ACADEMY"
-MARK = ('<img class="brand-logo-icon" src="../assets/gyg-academy-symbol.png" alt="" width="38" height="38" style="object-fit:contain"><span class="brand-name"><span class="brand-open">GYG</span><span class="brand-sub">ACADEMY</span></span>')
+MARK = ('<img class="brand-logo-icon" src="../assets/gyg-academy-symbol.png" alt="" width="38" height="38" style="object-fit:contain"><span class="brand-name"><span class="brand-open">GYG Academy</span></span>')
 
 
 def e(value):
@@ -266,7 +266,7 @@ def shared_chrome():
     fab = re.search(r'<div class="contact-fab">.*?</button></div>', index, re.S).group(0)
     mobile = re.search(r'<nav class="mobile-bar".*?</nav>', index, re.S).group(0)
     # Links that point into the home page need the ../index.html prefix.
-    footer = re.sub(r'href="#(contact|about|services|why-us|process|faq)"', r'href="../index.html#\1"', footer)
+    footer = re.sub(r'href="#(contact|about|services|pricing|why-us|process|faq)"', r'href="../index.html#\1"', footer)
     footer = footer.replace('href="privacy.html"', 'href="../privacy.html"')
     footer = footer.replace('src="assets/', 'src="../assets/')
     mobile = mobile.replace('href="#contact"', 'href="../index.html#contact"')
@@ -297,7 +297,7 @@ def page(service, others, v):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F2FAFF">
+  <meta name="theme-color" content="#08182F">
   <meta name="description" content="{e(lead)}">
   <meta property="og:title" content="{e(name + TITLE_SUFFIX)}">
   <meta property="og:description" content="{e(lead)}">
@@ -308,7 +308,7 @@ def page(service, others, v):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   {fonts}
-  <link rel="stylesheet" href="../theme.css?v={v["theme.css"]}">
+  <link rel="stylesheet" href="../theme.css?v=20261201-contact"theme.css"]}">
   <script>document.documentElement.classList.add("js");</script>
 {head_scripts}</head>
 <body class="service-page">
@@ -316,16 +316,16 @@ def page(service, others, v):
   <header class="header" id="top">
     <div class="container nav-wrap">
       <a class="brand" href="../index.html" aria-label="GYG ACADEMY — на главную">{MARK}</a>
+      <nav class="nav" id="primary-navigation" aria-label="Главная навигация">
+        <a href="../index.html#services" class="active">Услуги</a><a href="../index.html#why-us">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#about">О компании</a><a href="../index.html#faq">FAQ</a>
+        <a class="nav-contact-link" href="{request_link}">Контакты <span>↗</span></a>
+      </nav>
       <div class="language-switcher" role="group" aria-label="Язык сайта">
         <button type="button" data-language="ru" aria-label="Русский" aria-pressed="true">RU</button>
         <button type="button" data-language="en" aria-label="Английский" aria-pressed="false">EN</button>
         <button type="button" data-language="kk" aria-label="Казахский" aria-pressed="false">KZ</button>
       </div>
       <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
-      <nav class="nav" id="primary-navigation" aria-label="Главная навигация">
-        <a href="../index.html#services" class="active">Услуги</a><a href="../index.html#why-us">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#about">О компании</a><a href="../index.html#faq">FAQ</a>
-        <a class="nav-contact-link" href="{request_link}">Контакты <span>↗</span></a>
-      </nav>
       <a class="nav-cta" href="{request_link}">Оставить заявку <span>↗</span></a>
     </div>
   </header>
