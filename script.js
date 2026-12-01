@@ -517,3 +517,24 @@ document.querySelectorAll('a[href="#top"]').forEach((link) => {
     if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
   });
 });
+
+// Contacts: switch between the two offices (tabs with arrow-key support).
+const officeTabs = [...document.querySelectorAll('.office-tab')];
+const selectOffice = (tab) => {
+  officeTabs.forEach((item) => {
+    const active = item === tab;
+    item.setAttribute('aria-selected', String(active));
+    item.tabIndex = active ? 0 : -1;
+    document.getElementById(item.getAttribute('aria-controls')).hidden = !active;
+  });
+};
+officeTabs.forEach((tab, i) => {
+  tab.addEventListener('click', () => selectOffice(tab));
+  tab.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+    event.preventDefault();
+    const next = officeTabs[(i + (event.key === 'ArrowRight' ? 1 : -1) + officeTabs.length) % officeTabs.length];
+    selectOffice(next);
+    next.focus();
+  });
+});
