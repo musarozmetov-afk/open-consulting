@@ -29,22 +29,23 @@ ATTRIBUTES = {"aria-label", "placeholder", "alt", "content", "value", "title"}
 CYRILLIC = re.compile(r"[А-Яа-яЁё]")
 JS_STRING = r'"((?:[^"\\]|\\.)*)"'
 ENTRY = re.compile(r"^\s*" + JS_STRING + r"\s*:\s*\{(.*)\}\s*,?\s*$")
+LANGS = ("en", "kk")
 LANG_VALUE = re.compile(r"\b(en|kk)\s*:\s*" + JS_STRING)
 
 
 def load_dictionary():
     entries = {}
     lines = (ROOT / "i18n.js").read_text(encoding="utf-8").splitlines()
-    extra = ROOT / "i18n-services.js"  # service-page strings, merged by i18n.js at runtime
-    if extra.exists():
-        lines += extra.read_text(encoding="utf-8").splitlines()
+    for extra in (ROOT / "i18n-services.js",):  # merged by i18n.js at runtime
+        if extra.exists():
+            lines += extra.read_text(encoding="utf-8").splitlines()
     for line in lines:
         match = ENTRY.match(line)
         if not match:
             continue
         key = json.loads(f'"{match.group(1)}"')
         values = {lang: json.loads(f'"{text}"') for lang, text in LANG_VALUE.findall(match.group(2))}
-        entries[key] = values
+        entries.setdefault(key, {}).update(values)
     return entries
 
 
@@ -119,7 +120,7 @@ def find_problems():
         if entry is None:
             problems.append(f"нет перевода: «{text}» ({where})")
             continue
-        missing = [lang for lang in ("en", "kk") if not entry.get(lang, "").strip()]
+        missing = [lang for lang in LANGS if not entry.get(lang, "").strip()]
         if missing:
             problems.append(f"нет {'/'.join(missing)}: «{text}» ({where})")
     return problems, len(seen)

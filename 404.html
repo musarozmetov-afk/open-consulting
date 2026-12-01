@@ -6,20 +6,20 @@
   <meta name="robots" content="noindex">
   <title>Страница не найдена — GYG ACADEMY</title>
   <style>
-    :root { --ink: #28282A; --muted: #6A6F76; --accent: #176DA7; --accent-btn: #146698; }
+    :root { --ink: #0A1F44; --muted: #56667F; --accent: #1565D8; --accent-btn: #0A1F44; --yellow: #FFC20E; }
     * { box-sizing: border-box; }
-    body { display: grid; min-height: 100vh; margin: 0; padding: 24px 16px; place-items: center; background: #EEF8FE; color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-    main { width: min(520px, 100%); padding: 36px 28px; border: 1px solid #D6E7F2; border-radius: 16px; background: #fff; text-align: center; }
-    .mark { display: block; width: 92px; height: auto; margin: 0 auto; fill: var(--accent); }
+    body { display: grid; min-height: 100vh; margin: 0; padding: 24px 16px; place-items: center; background: #EEF4FF; color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(520px, 100%); padding: 36px 28px; border: 1px solid #DCE5F3; border-top: 4px solid var(--yellow); border-radius: 16px; background: #fff; text-align: center; }
+    .mark { display: block; width: 72px; height: 72px; margin: 0 auto; object-fit: contain; }
     h1 { margin: 18px 0 8px; font-size: 26px; line-height: 1.25; }
     p { margin: 0 0 6px; color: var(--muted); }
-    a.button { display: inline-block; margin-top: 22px; padding: 14px 22px; border-radius: 10px; background: var(--accent-btn); color: #fff; font-weight: 700; text-decoration: none; }
-    a.button:hover { background: #0F527F; }
+    a.button { display: inline-block; margin-top: 22px; padding: 14px 22px; border-radius: 999px; background: var(--yellow); color: var(--ink); font-weight: 700; text-decoration: none; }
+    a.button:hover { background: #FFD54F; }
   </style>
 </head>
 <body>
   <main>
-    <svg class="mark" viewBox="0 0 633 360" aria-hidden="true"><path fill-rule="evenodd" d="M0 0H175L361 180V360H186L0 180ZM91 92V269H270V92Z"/><path d="M361 0H633V92H453V269H633V360H546L361 180Z"/></svg>
+    <img class="mark" id="mark" src="/assets/gyg-academy-symbol.png" alt="GYG ACADEMY" width="92" height="92">
     <h1>Страница не найдена</h1>
     <p>Такой страницы нет или она была перемещена.</p>
     <p lang="en">Page not found.</p>
@@ -28,7 +28,10 @@
   </main>
   <script>
     // GitHub Pages serves the site from /open-consulting/; Cloudflare Pages from the root.
-    if (location.hostname.endsWith('github.io')) document.getElementById('home').href = '/open-consulting/';
+    if (location.hostname.endsWith('github.io')) {
+      document.getElementById('home').href = '/open-consulting/';
+      document.getElementById('mark').src = '/open-consulting/assets/gyg-academy-symbol.png';
+    }
   </script>
 </body>
 </html>

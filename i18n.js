@@ -1,9 +1,5 @@
 (() => {
   const translations = {
-    "Шымкент, Казахстан": { en: "Shymkent, Kazakhstan", kk: "Шымкент, Қазақстан" },
-    "Помогаем": { en: "We help", kk: "Бизнеске" },
-    "бизнесу расти.": { en: "businesses grow.", kk: "өсуге көмектесеміз." },
-    "От заявки к решению": { en: "From inquiry to solution", kk: "Өтінімнен шешімге дейін" },
     "GYG ACADEMY — решения для бизнеса в Казахстане": { en: "GYG ACADEMY — business solutions in Kazakhstan", kk: "GYG ACADEMY — Қазақстандағы бизнес шешімдері" },
     "GYG ACADEMY — профессиональные решения для бизнеса": { en: "GYG ACADEMY — professional business solutions", kk: "GYG ACADEMY — бизнеске арналған кәсіби шешімдер" },
     "Профессиональные решения для бизнеса": { en: "Professional business solutions", kk: "Бизнеске арналған кәсіби шешімдер" },
@@ -240,7 +236,7 @@
     "НАВЕРХ": { en: "BACK TO TOP", kk: "ЖОҒАРЫҒА" },
     "КАЗАХСТАН · БИЗНЕС-СОПРОВОЖДЕНИЕ": { en: "KAZAKHSTAN · BUSINESS SUPPORT", kk: "ҚАЗАҚСТАН · БИЗНЕСТІ СҮЙЕМЕЛДЕУ" },
     "СВЯЗАТЬСЯ С НАМИ ↗": { en: "CONTACT US ↗", kk: "БІЗБЕН БАЙЛАНЫСУ ↗" },
-    "Написать в WhatsApp GYG ACADEMY по номеру +7 775 537 14 13": { en: "Message GYG ACADEMY on WhatsApp at +7 775 537 14 13", kk: "+7 775 537 14 13 нөмірі бойынша GYG ACADEMY-ке WhatsApp арқылы жазу" },
+    "Написать в WhatsApp GYG ACADEMY по номеру +7 (707) 588-55-77": { en: "Message GYG ACADEMY on WhatsApp at +7 (707) 588-55-77", kk: "+7 (707) 588-55-77 нөмірі бойынша GYG ACADEMY-ке WhatsApp арқылы жазу" },
     "Наводим порядок в цифрах, документах и процессах, чтобы вы могли сосредоточиться на росте.": { en: "We bring order to your numbers, documents and processes so you can focus on growth.", kk: "Сіз өсуге назар аудара алуыңыз үшін сандарды, құжаттар мен процестерді ретке келтіреміз." },
     "Здравствуйте! Хочу получить консультацию GYG ACADEMY.": { en: "Hello! I would like a consultation with GYG ACADEMY.", kk: "Сәлеметсіз бе! GYG ACADEMY-тен кеңес алғым келеді." },
     "Отправляя форму, вы соглашаетесь на": { en: "By sending the form, you agree to the", kk: "Форманы жібере отырып, сіз" },
@@ -258,7 +254,8 @@
     "в Казахстане.": { en: "in Kazakhstan.", kk: "Қазақстанда." },
     "рейтинг в 2ГИС · 88 оценок": { en: "2GIS rating · 88 ratings", kk: "2ГИС рейтингі · 88 баға" },
     "Наш офис": { en: "Our office", kk: "Біздің кеңсе" },
-    "Шымкент, ул. Жолдасбекова, 51, 1 этаж": { en: "Shymkent, 51 Zholdasbekov St., ground floor", kk: "Шымкент, Жолдасбеков к-сі, 51, 1-қабат" },
+    "Карта: офис GYG ACADEMY в Шымкенте": { en: "Map: GYG ACADEMY office in Shymkent", kk: "Карта: GYG ACADEMY-тің Шымкенттегі кеңсесі" },
+    "ИП «GYG ACADEMY»": { en: "Sole proprietor GYG ACADEMY", kk: "ЖК «GYG ACADEMY»" },
     "Открыть в 2ГИС": { en: "Open in 2GIS", kk: "2ГИС-те ашу" },
     "Карта 2ГИС: офис GYG ACADEMY в Шымкенте": { en: "2GIS map: GYG ACADEMY office in Shymkent", kk: "2ГИС картасы: GYG ACADEMY-тің Шымкенттегі кеңсесі" },
     "Написать нам": { en: "Message us", kk: "Бізге жазыңыз" },
@@ -279,7 +276,7 @@
     "КОНТАКТЫ": { en: "CONTACT", kk: "БАЙЛАНЫС" },
     "Помогаем бизнесу расти.": { en: "We help businesses grow.", kk: "Бизнестің өсуіне көмектесеміз." },
     "Создаём решения для будущего.": { en: "We build solutions for the future.", kk: "Болашаққа арналған шешімдер жасаймыз." },
-    "Бухгалтерский учёт, налоги и кадровые документы для бизнеса в Казахстане. Выберите услугу или расскажите нам о своей задаче.": { en: "GYG Academy provides professional consulting for companies that want to grow, streamline their processes and reach new results.", kk: "GYG Academy — дамуға, процестерді оңтайландыруға және жаңа нәтижелерге жетуге ұмтылатын компанияларға арналған кәсіби консалтингтік шешімдер." },
+    "GYG Academy — профессиональные консалтинговые решения для компаний, которые стремятся развиваться, оптимизировать процессы и достигать новых результатов.": { en: "GYG Academy provides professional consulting for companies that want to grow, streamline their processes and reach new results.", kk: "GYG Academy — дамуға, процестерді оңтайландыруға және жаңа нәтижелерге жетуге ұмтылатын компанияларға арналған кәсіби консалтингтік шешімдер." },
     "Помогаем находить эффективные решения для развития и управления вашим бизнесом.": { en: "We help you find effective solutions for growing and managing your business.", kk: "Бизнесіңізді дамыту мен басқарудың тиімді шешімдерін табуға көмектесеміз." },
     "Консультируем по налоговым вопросам и помогаем разобраться в налоговых обязательствах компании.": { en: "We advise on tax matters and help you understand your company's tax obligations.", kk: "Салық мәселелері бойынша кеңес береміз және компанияның салықтық міндеттемелерін түсінуге көмектесеміз." },
     "Бизнес-консалтинг": { en: "Business consulting", kk: "Бизнес-консалтинг" },
@@ -325,6 +322,170 @@
     "Зарплата до 20 сотрудников": { en: "Payroll for up to 20 employees", kk: "20 қызметкерге дейін жалақы" },
     "Зарплата до 50 сотрудников": { en: "Payroll for up to 50 employees", kk: "50 қызметкерге дейін жалақы" },
     "Зарплата до 80 сотрудников": { en: "Payroll for up to 80 employees", kk: "80 қызметкерге дейін жалақы" },
+    "Свяжитесь с нами": { en: "Contact us", kk: "Бізбен байланысыңыз" },
+    "Выберите удобный способ связи": { en: "Choose how you would like to reach us", kk: "Ыңғайлы байланыс тәсілін таңдаңыз" },
+    "Шымкент, ул. Жолдасбекова, 51": { en: "51 Zholdasbekov St., Shymkent", kk: "Шымкент, Жолдасбеков к-сі, 51" },
+    "Сарыагаш, ул. Толе би, 25": { en: "25 Tole Bi St., Saryagash", kk: "Сарыағаш, Төле би к-сі, 25" },
+    "Наши офисы": { en: "Our offices", kk: "Біздің кеңселеріміз" },
+    "Главный офис": { en: "Head office", kk: "Бас кеңсе" },
+    "Филиал": { en: "Branch", kk: "Филиал" },
+    "Карта: офис GYG ACADEMY в Сарыагаше": { en: "Map: GYG ACADEMY office in Saryagash", kk: "Карта: GYG ACADEMY-тің Сарыағаштағы кеңсесі" },
+    "Финотчётность": { en: "Financial reporting", kk: "Қаржылық есептілік" },
+    "Финансовая отчётность": { en: "Financial reporting", kk: "Қаржылық есептілік" },
+    "Готовим годовую финансовую отчётность компании и помогаем вовремя её сдать.": { en: "We prepare your company's annual financial statements and help you file them on time.", kk: "Компанияның жылдық қаржылық есептілігін дайындаймыз және оны уақытында тапсыруға көмектесеміз." },
+    "Графики и показатели финансовой отчётности на экране ноутбука": { en: "Financial report charts and figures on a laptop screen", kk: "Ноутбук экранындағы қаржылық есептілік графиктері мен көрсеткіштері" },
+    "ПОЧЕМУ ИМЕННО МЫ": { en: "WHY US", kk: "НЕГЕ ДӘЛ БІЗ" },
+    "Почему выбирают": { en: "Why clients choose", kk: "Неліктен таңдайды" },
+    "Берём на себя учёт и отчётность, чтобы вы занимались развитием бизнеса.": { en: "We take care of accounting and reporting so you can focus on growing your business.", kk: "Бизнесті дамытумен айналысуыңыз үшін есеп пен есептілікті өз мойнымызға аламыз." },
+    "Два офиса": { en: "Two offices", kk: "Екі кеңсе" },
+    "Встречаемся лично в Шымкенте и Сарыагаше, остальные вопросы решаем онлайн.": { en: "We meet in person in Shymkent and Saryagash and handle everything else online.", kk: "Шымкент пен Сарыағашта жеке кездесеміз, қалған мәселелерді онлайн шешеміз." },
+    "Всё в одном месте": { en: "Everything in one place", kk: "Барлығы бір жерде" },
+    "Бухгалтерия, налоги, кадры, финансовая отчётность и консалтинг — без поиска разных подрядчиков.": { en: "Accounting, tax, HR, financial reporting and consulting — no need to look for different contractors.", kk: "Бухгалтерия, салықтар, кадрлар, қаржылық есептілік және консалтинг — әртүрлі мердігер іздеудің қажеті жоқ." },
+    "По законодательству РК": { en: "In line with Kazakh law", kk: "ҚР заңнамасы бойынша" },
+    "Работаем по действующим требованиям и следим за изменениями в налоговом и трудовом законодательстве.": { en: "We work to current requirements and follow changes in tax and labour law.", kk: "Қолданыстағы талаптар бойынша жұмыс істейміз және салық пен еңбек заңнамасындағы өзгерістерді қадағалаймыз." },
+    "Сроки под контролем": { en: "Deadlines under control", kk: "Мерзімдер бақылауда" },
+    "Ведём календарь отчётности и платежей, чтобы ничего не сдавалось в последний день.": { en: "We keep a calendar of filings and payments so nothing is left to the last day.", kk: "Ештеңе соңғы күнге қалмауы үшін есептілік пен төлемдер күнтізбесін жүргіземіз." },
+    "Объём работ и стоимость согласуем до начала сотрудничества — без скрытых платежей.": { en: "We agree the scope and price before we start — no hidden fees.", kk: "Жұмыс көлемі мен құнын ынтымақтастық басталғанға дейін келісеміз — жасырын төлемсіз." },
+    "Всегда на связи": { en: "Always in touch", kk: "Әрқашан байланыста" },
+    "WhatsApp, телефон и почта. Общаемся на русском и казахском языках.": { en: "WhatsApp, phone and e-mail. We speak Russian and Kazakh.", kk: "WhatsApp, телефон және пошта. Орыс және қазақ тілдерінде сөйлесеміз." },
+    "GYG ACADEMY — бухгалтерский и налоговый учёт, кадровое делопроизводство, финансовая отчётность и бизнес-консалтинг для компаний и ИП в Казахстане.": { en: "GYG ACADEMY — accounting and tax, HR administration, financial reporting and business consulting for companies and sole proprietors in Kazakhstan.", kk: "GYG ACADEMY — Қазақстандағы компаниялар мен ЖК үшін бухгалтерлік және салықтық есеп, кадрлық іс жүргізу, қаржылық есептілік және бизнес-консалтинг." },
+    "GYG ACADEMY — учёт, налоги и отчётность для бизнеса": { en: "GYG ACADEMY — accounting, tax and reporting for business", kk: "GYG ACADEMY — бизнеске арналған есеп, салық және есептілік" },
+    "Ведём учёт, налоги, кадры и финансовую отчётность компаний и ИП в Казахстане — точно и в срок.": { en: "We handle accounting, tax, HR and financial reporting for companies and sole proprietors in Kazakhstan — accurately and on time.", kk: "Қазақстандағы компаниялар мен ЖК-ның есебін, салығын, кадрларын және қаржылық есептілігін жүргіземіз — нақты әрі уақытында." },
+    "GYG ACADEMY — бухгалтерия и налоги для бизнеса в Казахстане": { en: "GYG ACADEMY — accounting and tax for business in Kazakhstan", kk: "GYG ACADEMY — Қазақстандағы бизнеске арналған бухгалтерия және салық" },
+    "Финансовый порядок": { en: "Financial clarity", kk: "Қаржылық тәртіп —" },
+    "Войти на сайт": { en: "Enter the site", kk: "Сайтқа кіру" },
+    "Порядок в учёте.": { en: "Order in your accounts.", kk: "Есепте — тәртіп." },
+    "Уверенность в каждом решении.": { en: "Confidence in every decision.", kk: "Әр шешімде — сенімділік." },
+    "GYG ACADEMY ведёт бухгалтерский и налоговый учёт, кадровое делопроизводство и финансовую отчётность компаний и ИП Казахстана — точно, в срок и в соответствии с законодательством РК.": { en: "GYG ACADEMY handles accounting and tax, HR administration and financial reporting for companies and sole proprietors in Kazakhstan — accurately, on time and in line with Kazakh law.", kk: "GYG ACADEMY Қазақстандағы компаниялар мен ЖК-ның бухгалтерлік және салықтық есебін, кадрлық іс жүргізуін және қаржылық есептілігін жүргізеді — нақты, уақытында және ҚР заңнамасына сәйкес." },
+    "Мы берём учёт на себя —": { en: "We take care of the books —", kk: "Есепті біз жүргіземіз —" },
+    "вы растёте.": { en: "you grow.", kk: "сіз өсесіз." },
+    "GYG ACADEMY — бухгалтерская и консалтинговая компания из Шымкента.": { en: "GYG ACADEMY is an accounting and consulting firm based in Shymkent.", kk: "GYG ACADEMY — Шымкенттегі бухгалтерлік және консалтингтік компания." },
+    "Сопровождаем компании и индивидуальных предпринимателей по всему Казахстану: ведём учёт, рассчитываем налоги, оформляем кадровые документы и готовим отчётность.": { en: "We support companies and sole proprietors across Kazakhstan: we keep the books, calculate taxes, handle HR documents and prepare reports.", kk: "Қазақстан бойынша компаниялар мен жеке кәсіпкерлерді сүйемелдейміз: есеп жүргіземіз, салықтарды есептейміз, кадрлық құжаттарды рәсімдейміз және есептілік дайындаймыз." },
+    "Работа начинается с короткой диагностики: изучаем состояние учёта, фиксируем задачи и закрепляем ответственность в договоре. Вы точно знаете, что, когда и кем будет сделано.": { en: "Work starts with a short review: we assess your books, list the tasks and set responsibilities in the contract. You know exactly what will be done, when and by whom.", kk: "Жұмыс қысқа диагностикадан басталады: есептің жағдайын зерделеп, міндеттерді белгілейміз және жауапкершілікті шартта бекітеміз. Не, қашан және кім орындайтынын нақты білесіз." },
+    "Учёт, налоги и кадры": { en: "Accounting, tax and HR", kk: "Есеп, салық және кадрлар" },
+    "в одних надёжных руках": { en: "in one pair of reliable hands", kk: "бір сенімді қолда" },
+    "НАША МИССИЯ": { en: "OUR MISSION", kk: "БІЗДІҢ МИССИЯ" },
+    "Освободить вас от рутины и дать уверенность в цифрах.": { en: "To free you from routine and give you confidence in your numbers.", kk: "Сізді күнделікті жұмыстан босатып, сандарға сенімділік беру." },
+    "Берём на себя учёт, отчётность и документы, объясняем каждый шаг простым языком и заранее предупреждаем о рисках.": { en: "We take over the books, reporting and paperwork, explain every step in plain language and flag risks in advance.", kk: "Есепті, есептілікті және құжаттарды өз мойнымызға аламыз, әр қадамды қарапайым тілмен түсіндіріп, тәуекелдер туралы алдын ала ескертеміз." },
+    "Начать сотрудничество": { en: "Start working together", kk: "Ынтымақтастықты бастау" },
+    "Проверяем каждую цифру и документ.": { en: "We check every figure and document.", kk: "Әр сан мен құжатты тексереміз." },
+    "Понятные условия и отчёт о проделанной работе.": { en: "Clear terms and reports on the work done.", kk: "Түсінікті шарттар және атқарылған жұмыс туралы есеп." },
+    "Работаем на результат вашего бизнеса.": { en: "We work for your business results.", kk: "Бизнесіңіздің нәтижесі үшін жұмыс істейміз." },
+    "УСЛУГИ": { en: "SERVICES", kk: "ҚЫЗМЕТТЕР" },
+    "Полный цикл финансового сопровождения — от первичных документов до годовой отчётности.": { en: "Full-cycle financial support — from source documents to annual reports.", kk: "Толық циклді қаржылық сүйемелдеу — бастапқы құжаттардан жылдық есептілікке дейін." },
+    "Ведём учёт по первичным документам, закрываем периоды и сдаём отчётность без опозданий.": { en: "We keep the books from source documents, close periods and file reports on time.", kk: "Бастапқы құжаттар бойынша есеп жүргізіп, кезеңдерді жабамыз және есептілікті кешіктірмей тапсырамыз." },
+    "Рассчитываем налоги, готовим декларации и сопровождаем компанию во взаимодействии с налоговыми органами.": { en: "We calculate taxes, prepare returns and support your company in dealings with the tax authorities.", kk: "Салықтарды есептеп, декларациялар дайындаймыз және компанияны салық органдарымен қарым-қатынаста сүйемелдейміз." },
+    "Оформляем приём, перевод и увольнение сотрудников и ведём кадровые документы по Трудовому кодексу РК.": { en: "We handle hiring, transfers and dismissals and keep HR records in line with the Labour Code of Kazakhstan.", kk: "Қызметкерлерді қабылдауды, ауыстыруды және жұмыстан босатуды рәсімдеп, кадрлық құжаттарды ҚР Еңбек кодексіне сәйкес жүргіземіз." },
+    "Анализируем процессы и финансы, находим точки роста и помогаем принимать взвешенные управленческие решения.": { en: "We analyse processes and finances, find growth points and help you make sound management decisions.", kk: "Процестер мен қаржыны талдап, өсу нүктелерін табамыз және салмақты басқару шешімдерін қабылдауға көмектесеміз." },
+    "Готовим годовую финансовую отчётность, сверяем показатели и сдаём её в установленные сроки.": { en: "We prepare annual financial statements, reconcile the figures and file them within the deadlines.", kk: "Жылдық қаржылық есептілікті дайындап, көрсеткіштерді салыстырамыз және белгіленген мерзімде тапсырамыз." },
+    "Мы отвечаем за точность учёта, а вы — за развитие бизнеса.": { en: "We are responsible for accurate books, you focus on growing the business.", kk: "Есептің нақтылығына біз жауап береміз, ал сіз бизнесті дамытасыз." },
+    "Принимаем клиентов в Шымкенте и Сарыагаше, а работаем со всем Казахстаном онлайн.": { en: "We meet clients in Shymkent and Saryagash and work with all of Kazakhstan online.", kk: "Клиенттерді Шымкент пен Сарыағашта қабылдаймыз, ал бүкіл Қазақстанмен онлайн жұмыс істейміз." },
+    "Бухгалтерия, налоги, кадры, отчётность и консалтинг — один подрядчик и одна зона ответственности.": { en: "Accounting, tax, HR, reporting and consulting — one provider, one point of responsibility.", kk: "Бухгалтерия, салық, кадрлар, есептілік және консалтинг — бір мердігер, бір жауапкершілік." },
+    "Работаем строго по действующему законодательству и отслеживаем изменения налоговых и трудовых норм.": { en: "We work strictly to current law and track changes in tax and labour rules.", kk: "Қолданыстағы заңнамаға қатаң сәйкес жұмыс істеп, салық және еңбек нормаларындағы өзгерістерді қадағалаймыз." },
+    "Держим календарь отчётности и платежей под контролем, чтобы вы не рисковали штрафами.": { en: "We keep the filing and payment calendar under control so you are not exposed to penalties.", kk: "Айыппұл тәуекеліне бармауыңыз үшін есептілік пен төлемдер күнтізбесін бақылауда ұстаймыз." },
+    "Фиксируем объём работ и стоимость в договоре до начала сотрудничества — без скрытых платежей.": { en: "We fix the scope and price in the contract before we start — no hidden fees.", kk: "Жұмыс көлемі мен құнын ынтымақтастық басталғанға дейін шартта бекітеміз — жасырын төлемсіз." },
+    "Отвечаем в WhatsApp, по телефону и почте — на русском и казахском языках.": { en: "We reply on WhatsApp, by phone and e-mail — in Russian and Kazakh.", kk: "WhatsApp, телефон және пошта арқылы жауап береміз — орыс және қазақ тілдерінде." },
+    "Глубоко в деталях.": { en: "Deep in the details.", kk: "Егжей-тегжейге терең." },
+    "Ясно в выводах.": { en: "Clear in conclusions.", kk: "Қорытындыда айқын." },
+    "НАШ ПОДХОД": { en: "OUR APPROACH", kk: "БІЗДІҢ ТӘСІЛ" },
+    "Как мы работаем": { en: "How we work", kk: "Әр клиентпен" },
+    "с каждым клиентом.": { en: "with every client.", kk: "қалай жұмыс істейміз." },
+    "Надёжное сотрудничество строится на ясных договорённостях.": { en: "Reliable partnership is built on clear agreements.", kk: "Сенімді ынтымақтастық айқын келісімдерге негізделеді." },
+    "Мы детально изучаем ваш бизнес, заранее фиксируем условия и регулярно сообщаем о ходе работ.": { en: "We study your business in detail, agree terms in advance and keep you regularly updated on progress.", kk: "Бизнесіңізді егжей-тегжейлі зерделеп, шарттарды алдын ала бекітеміз және жұмыс барысы туралы тұрақты хабардар етеміз." },
+    "Подбираем решения под отрасль, масштаб и налоговый режим вашей компании.": { en: "We tailor solutions to your industry, scale and tax regime.", kk: "Шешімдерді компанияңыздың саласына, ауқымына және салық режиміне қарай таңдаймыз." },
+    "Стоимость, этапы и сроки согласуем до начала работ и закрепляем в договоре.": { en: "Price, stages and deadlines are agreed before work starts and set in the contract.", kk: "Құнын, кезеңдері мен мерзімдерін жұмыс басталғанға дейін келісіп, шартта бекітеміз." },
+    "Видим связь учёта, налогов и кадров, поэтому решения работают на бизнес целиком.": { en: "We see how accounting, tax and HR connect, so our solutions work for the whole business.", kk: "Есеп, салық және кадрлар арасындағы байланысты көреміз, сондықтан шешімдеріміз бүкіл бизнеске тиімді." },
+    "Оперативно отвечаем через форму на сайте, по телефону или в WhatsApp.": { en: "We reply promptly via the website form, by phone or on WhatsApp.", kk: "Сайттағы форма, телефон немесе WhatsApp арқылы жедел жауап береміз." },
+    "Пять шагов": { en: "Five steps", kk: "Қаржыдағы тәртіпке" },
+    "к порядку в финансах.": { en: "to order in your finances.", kk: "бес қадам." },
+    "Прозрачный процесс без сюрпризов: каждый этап согласуем с вами заранее.": { en: "A transparent process with no surprises: every stage is agreed with you in advance.", kk: "Тосын жағдайсыз ашық процесс: әр кезеңді сізбен алдын ала келісеміз." },
+    "Оставляете заявку на сайте или пишете нам в WhatsApp.": { en: "You send an inquiry on the website or message us on WhatsApp.", kk: "Сайтта өтінім қалдырасыз немесе бізге WhatsApp-қа жазасыз." },
+    "Изучаем вашу деятельность, состояние учёта и задачи.": { en: "We review your business, the state of your books and your needs.", kk: "Қызметіңізді, есептің жағдайын және міндеттеріңізді зерделейміз." },
+    "Предлагаем формат работы, состав услуг и стоимость.": { en: "We propose a working format, the set of services and the price.", kk: "Жұмыс форматын, қызметтер құрамын және құнын ұсынамыз." },
+    "Договор": { en: "Contract", kk: "Шарт" },
+    "Подписываем договор и закрепляем сроки и ответственность.": { en: "We sign a contract that sets deadlines and responsibilities.", kk: "Шартқа қол қойып, мерзімдер мен жауапкершілікті бекітеміз." },
+    "Ведём учёт и отчётность и регулярно сообщаем о результатах.": { en: "We keep your books and reports and update you regularly on results.", kk: "Есеп пен есептілікті жүргізіп, нәтижелер туралы тұрақты хабардар етеміз." },
+    "Формат работы": { en: "A working format", kk: "Міндеттеріңізге сай" },
+    "Выберите удобный формат — состав работ и стоимость согласуем индивидуально.": { en: "Choose the format that suits you — we agree the scope and price individually.", kk: "Ыңғайлы форматты таңдаңыз — жұмыс құрамы мен құнын жеке келісеміз." },
+    "Разбираем ситуацию, отвечаем на вопросы и предлагаем план действий.": { en: "We review your situation, answer questions and propose an action plan.", kk: "Жағдайды талдап, сұрақтарға жауап береміз және іс-қимыл жоспарын ұсынамыз." },
+    "Берём на себя учёт, налоги и кадры на постоянной основе по единому договору.": { en: "We take over accounting, tax and HR on an ongoing basis under a single contract.", kk: "Есепті, салықты және кадрларды бір шарт бойынша тұрақты негізде өз мойнымызға аламыз." },
+    "Формируем набор услуг под масштаб, процессы и приоритеты вашей компании.": { en: "We build a set of services around your company's scale, processes and priorities.", kk: "Қызметтер жиынтығын компанияңыздың ауқымына, процестеріне және басымдықтарына қарай құрамыз." },
+    "Объединяем нужные направления, когда задача затрагивает несколько процессов.": { en: "We combine the services you need when a task spans several processes.", kk: "Міндет бірнеше процесті қамтыса, қажетті бағыттарды біріктіреміз." },
+    "Даём точный ответ на конкретный вопрос — тему согласуем заранее.": { en: "We give a precise answer to a specific question — the topic is agreed in advance.", kk: "Нақты сұраққа нақты жауап береміз — тақырыпты алдын ала келісеміз." },
+    "Определяем приоритеты и подбираем объём поддержки в рамках вашего бюджета.": { en: "We set priorities and match the level of support to your budget.", kk: "Басымдықтарды анықтап, қолдау көлемін бюджетіңізге сай таңдаймыз." },
+    "ТИПОВЫЕ ЗАДАЧИ": { en: "TYPICAL TASKS", kk: "ТИПТІК МІНДЕТТЕР" },
+    "Задачи, которые": { en: "Tasks", kk: "Біз шешетін" },
+    "мы решаем.": { en: "we solve.", kk: "міндеттер." },
+    "Типовые ситуации по каждому направлению. Объём работ определяем после знакомства с вашим учётом.": { en: "Typical situations in each area. We define the scope after reviewing your books.", kk: "Әр бағыт бойынша типтік жағдайлар. Жұмыс көлемін есебіңізбен танысқаннан кейін анықтаймыз." },
+    "УЧЁТ И ОТЧЁТНОСТЬ": { en: "ACCOUNTING & REPORTING", kk: "ЕСЕП ЖӘНЕ ЕСЕПТІЛІК" },
+    "Навести порядок в текущем учёте": { en: "Put your current books in order", kk: "Ағымдағы есепті ретке келтіру" },
+    "Систематизируем документы, восстанавливаем пропуски и настраиваем удобный обмен данными.": { en: "We organise documents, fill gaps and set up convenient data exchange.", kk: "Құжаттарды жүйелеп, олқылықтарды қалпына келтіреміз және ыңғайлы деректер алмасуын реттейміз." },
+    "НАЛОГИ": { en: "TAX", kk: "САЛЫҚТАР" },
+    "Решить вопрос с налоговой": { en: "Resolve a tax matter", kk: "Салық мәселесін шешу" },
+    "Изучаем уведомление или запрос, готовим пояснения и сопровождаем до закрытия вопроса.": { en: "We review the notice or request, prepare explanations and support you until the matter is closed.", kk: "Хабарламаны немесе сұрауды зерделеп, түсініктемелер дайындаймыз және мәселе жабылғанша сүйемелдейміз." },
+    "КАДРЫ": { en: "HR", kk: "КАДРЛАР" },
+    "Выстроить кадровое делопроизводство": { en: "Set up HR administration", kk: "Кадрлық іс жүргізуді жолға қою" },
+    "Проверяем документы сотрудников, готовим недостающие приказы и договоры и вводим единый порядок.": { en: "We check employee files, prepare missing orders and contracts and introduce one consistent procedure.", kk: "Қызметкерлер құжаттарын тексеріп, жетіспейтін бұйрықтар мен шарттарды дайындаймыз және бірыңғай тәртіп енгіземіз." },
+    "Не нашли ответ? Напишите нам — проконсультируем по вашей ситуации.": { en: "Didn't find the answer? Message us and we will advise on your situation.", kk: "Жауап таппадыңыз ба? Бізге жазыңыз — жағдайыңыз бойынша кеңес береміз." },
+    "Бухгалтерский и налоговый учёт, кадровое делопроизводство, финансовая отчётность и бизнес-консалтинг для компаний и ИП.": { en: "Accounting and tax, HR administration, financial reporting and business consulting for companies and sole proprietors.", kk: "Компаниялар мен ЖК үшін бухгалтерлік және салықтық есеп, кадрлық іс жүргізу, қаржылық есептілік және бизнес-консалтинг." },
+    "Да. Разовая консультация — удобный способ познакомиться с нами и решить срочный вопрос.": { en: "Yes. A one-off consultation is a convenient way to get to know us and solve an urgent question.", kk: "Иә. Бір реттік кеңес — бізбен танысып, шұғыл мәселені шешудің ыңғайлы жолы." },
+    "Стоимость зависит от объёма операций, количества сотрудников и налогового режима. Точную цену называем после короткой консультации.": { en: "The price depends on the volume of transactions, the number of employees and the tax regime. We give an exact price after a short consultation.", kk: "Құны операциялар көлеміне, қызметкерлер санына және салық режиміне байланысты. Нақты бағаны қысқа кеңестен кейін айтамыз." },
+    "Достаточно описать вашу деятельность и вопрос. Если понадобятся документы, пришлём их список.": { en: "Just describe your business and your question. If documents are needed, we will send you the list.", kk: "Қызметіңіз бен сұрағыңызды сипаттау жеткілікті. Құжаттар қажет болса, тізімін жібереміз." },
+    "Да. Учёт, налоги и кадры можно объединить в одном договоре — так проще контролировать работу.": { en: "Yes. Accounting, tax and HR can be combined in one contract — it is easier to manage.", kk: "Иә. Есепті, салықты және кадрларды бір шартқа біріктіруге болады — бақылау оңайырақ." },
+    "Да. Документы принимаем онлайн, а при необходимости встречаемся в офисе в Шымкенте или Сарыагаше.": { en: "Yes. We accept documents online and, if needed, meet at our office in Shymkent or Saryagash.", kk: "Иә. Құжаттарды онлайн қабылдаймыз, қажет болса Шымкент немесе Сарыағаштағы кеңседе кездесеміз." },
+    "Ваши финансы —": { en: "Your finances —", kk: "Қаржыңыз —" },
+    "в надёжных руках.": { en: "in safe hands.", kk: "сенімді қолда." },
+    "Готовы навести порядок": { en: "Ready to bring order", kk: "Қаржыңызды" },
+    "в финансах?": { en: "to your finances?", kk: "ретке келтіруге дайынсыз ба?" },
+    "Расскажите о своей задаче.": { en: "Tell us about your task.", kk: "Міндетіңіз туралы айтып беріңіз." },
+    "Мы свяжемся с вами, уточним детали и предложим оптимальное решение.": { en: "We will contact you, clarify the details and propose the best solution.", kk: "Сізбен байланысып, мәліметтерді нақтылап, оңтайлы шешім ұсынамыз." },
+    "Заполните форму — специалист свяжется с вами и ответит на вопросы.": { en: "Fill in the form and a specialist will contact you and answer your questions.", kk: "Форманы толтырыңыз — маман сізбен байланысып, сұрақтарыңызға жауап береді." },
+    "Об услуге": { en: "About the service", kk: "Қызмет туралы" },
+    "Точный перечень работ фиксируем в договоре.": { en: "The exact scope of work is set out in the contract.", kk: "Жұмыстардың нақты тізімін шартта бекітеміз." },
+    "Оставьте заявку — специалист свяжется с вами и предложит оптимальный формат работы.": { en: "Send an inquiry and a specialist will contact you with the best working format.", kk: "Өтінім қалдырыңыз — маман сізбен байланысып, оңтайлы жұмыс форматын ұсынады." },
+    "Бухгалтерский учёт — фундамент налоговой отчётности, расчётов с персоналом и управленческих решений. Мы ведём его так, чтобы данные всегда были актуальны, а отчётность сдавалась вовремя.": { en: "Accounting is the foundation of tax reporting, payroll and management decisions. We keep it so your data is always up to date and reports are filed on time.", kk: "Бухгалтерлік есеп — салықтық есептіліктің, персоналмен есеп айырысудың және басқару шешімдерінің іргетасы. Біз оны деректер әрдайым өзекті, ал есептілік уақытында тапсырылатындай жүргіземіз." },
+    "Начинаем с диагностики: оцениваем состояние учёта, согласуем перечень работ и порядок обмена документами.": { en: "We start with a review: we assess your books and agree the list of work and the way documents are exchanged.", kk: "Диагностикадан бастаймыз: есептің жағдайын бағалап, жұмыстар тізімі мен құжат алмасу тәртібін келісеміз." },
+    "Работаем с ИП, ТОО и другими формами бизнеса. Подходящий формат определяем на первой консультации.": { en: "We work with sole proprietors, LLPs and other business forms. The right format is defined at the first consultation.", kk: "ЖК, ЖШС және бизнестің басқа нысандарымен жұмыс істейміз. Қолайлы форматты алғашқы кеңесте анықтаймыз." },
+    "Достаточно описать деятельность и текущее состояние учёта — список документов пришлём после обсуждения.": { en: "Just describe your business and the current state of your books — we will send the list of documents after we talk.", kk: "Қызметіңізді және есептің қазіргі жағдайын сипаттау жеткілікті — құжаттар тізімін талқылаудан кейін жібереміз." },
+    "Консалтинг даёт взгляд со стороны: мы структурируем информацию, оцениваем варианты и предлагаем конкретный план действий.": { en: "Consulting gives you an outside view: we structure the information, weigh the options and propose a concrete action plan.", kk: "Консалтинг сырттан қарауға мүмкіндік береді: ақпаратты жүйелеп, нұсқаларды бағалаймыз және нақты іс-қимыл жоспарын ұсынамыз." },
+    "Вы описываете задачу — мы согласуем тему, формат и ожидаемый результат консультации.": { en: "You describe the task, and we agree the topic, format and expected outcome of the consultation.", kk: "Сіз міндетті сипаттайсыз — біз кеңестің тақырыбын, форматын және күтілетін нәтижесін келісеміз." },
+    "Кадровые документы требуются при приёме, переводе и увольнении сотрудников и при проверках. Мы ведём их точно и в соответствии с Трудовым кодексом РК.": { en: "HR documents are required for hiring, transfers, dismissals and inspections. We keep them accurately and in line with the Labour Code of Kazakhstan.", kk: "Кадрлық құжаттар қызметкерлерді қабылдау, ауыстыру, жұмыстан босату кезінде және тексерулерде талап етіледі. Біз оларды нақты әрі ҚР Еңбек кодексіне сәйкес жүргіземіз." },
+    "Сначала проверяем текущие документы, затем согласуем, какие задачи и процессы вы передаёте нам.": { en: "First we review your current documents, then agree which tasks and processes you hand over to us.", kk: "Алдымен ағымдағы құжаттарды тексеріп, содан кейін бізге қандай міндеттер мен процестерді беретініңізді келісеміз." },
+    "Финансовая отчётность показывает собственнику, банкам и партнёрам реальное положение компании: активы, обязательства, доходы и денежные потоки. Мы готовим её по данным учёта и сверяем показатели между всеми формами.": { en: "Financial statements show owners, banks and partners the company's real position: assets, liabilities, income and cash flows. We prepare them from your accounting data and reconcile the figures across all forms.", kk: "Қаржылық есептілік иесіне, банктерге және серіктестерге компанияның нақты жағдайын көрсетеді: активтер, міндеттемелер, кірістер және ақша ағындары. Біз оны есеп деректері бойынша дайындап, көрсеткіштерді барлық нысандар арасында салыстырамыз." },
+    "Состав и сроки отчётности зависят от формы и размера компании — их мы определяем на первой консультации.": { en: "The set of statements and deadlines depend on the company's legal form and size — we define them at the first consultation.", kk: "Есептіліктің құрамы мен мерзімдері компанияның нысаны мен көлеміне байланысты — оларды алғашқы кеңесте анықтаймыз." },
+    "Налоговые требования регулярно меняются, а ошибка в расчётах или сроках обходится дорого. Мы контролируем обязательства вашего бизнеса, чтобы налоги рассчитывались верно и вовремя.": { en: "Tax rules change regularly, and a mistake in calculations or deadlines is costly. We keep track of your business's obligations so taxes are calculated correctly and on time.", kk: "Салық талаптары жиі өзгереді, ал есептеулердегі немесе мерзімдердегі қате қымбатқа түседі. Салықтар дұрыс әрі уақытында есептелуі үшін бизнесіңіздің міндеттемелерін бақылаймыз." },
+    "Начинаем с анализа вашей ситуации и документов, затем согласуем объём сопровождения.": { en: "We start by analysing your situation and documents, then agree the scope of support.", kk: "Жағдайыңыз бен құжаттарыңызды талдаудан бастап, содан кейін сүйемелдеу көлемін келісеміз." },
+    "под ваши задачи.": { en: "for your needs.", kk: "жұмыс форматы." },
+    "Профессионалы в учёте —": { en: "Professionals in accounting —", kk: "Есептегі кәсіпқойлар —" },
+    "уверенность в результате.": { en: "confidence in the result.", kk: "нәтижеге сенімділік." },
+    "GYG ACADEMY — консалтинговая компания, в которой работают профессиональные специалисты в сфере бухгалтерского учёта и налогообложения.": { en: "GYG ACADEMY is a consulting firm staffed by professional specialists in accounting and taxation.", kk: "GYG ACADEMY — бухгалтерлік есеп және салық салу саласындағы кәсіби мамандар жұмыс істейтін консалтингтік компания." },
+    "Сопровождаем компании и индивидуальных предпринимателей по всему Казахстану: ведём учёт, законно оптимизируем налоговую нагрузку, проверяем обоснованность расходов и внедряем кадровый учёт «под ключ».": { en: "We support companies and sole proprietors across Kazakhstan: we keep the books, legally optimise the tax burden, check that expenses are justified and set up HR record-keeping from the ground up.", kk: "Қазақстан бойынша компаниялар мен жеке кәсіпкерлерді сүйемелдейміз: есеп жүргіземіз, салық жүктемесін заңды түрде оңтайландырамыз, шығыстардың негізділігін тексереміз және кадрлық есепті толық енгіземіз." },
+    "Каждого клиента ведёт опытный специалист. Работа начинается с диагностики: изучаем состояние учёта, находим риски и резервы экономии, закрепляем задачи и ответственность в договоре.": { en: "Every client is handled by an experienced specialist. Work starts with a review: we assess your books, identify risks and possible savings, and set tasks and responsibilities in the contract.", kk: "Әр клиентпен тәжірибелі маман жұмыс істейді. Жұмыс диагностикадан басталады: есептің жағдайын зерделеп, тәуекелдер мен үнемдеу мүмкіндіктерін табамыз, міндеттер мен жауапкершілікті шартта бекітеміз." },
+    "Бухгалтерский и налоговый учёт, кадровое делопроизводство, финансовая отчётность, бизнес-консалтинг, открытие и закрытие компаний, лицензия МФО и регистрация компаний для иностранных инвесторов.": { en: "Accounting and tax, HR administration, financial reporting, business consulting, company registration and closure, MFO licensing and company set-up for foreign investors.", kk: "Бухгалтерлік және салықтық есеп, кадрлық іс жүргізу, қаржылық есептілік, бизнес-консалтинг, компанияларды ашу және жабу, МҚҰ лицензиясы және шетелдік инвесторларға компания тіркеу." },
+    "Подписание документов для лицензирования": { en: "Signing documents for licensing", kk: "Лицензиялауға арналған құжаттарға қол қою" },
+    "Лицензия МФО": { en: "MFO licence", kk: "МҚҰ лицензиясы" },
+    "Сопровождаем получение лицензии на микрофинансовую деятельность — от подготовки документов до выдачи лицензии.": { en: "We guide you through obtaining a microfinance licence — from preparing documents to receiving the licence.", kk: "Микроқаржылық қызметке лицензия алуды сүйемелдейміз — құжаттарды дайындаудан лицензия берілгенге дейін." },
+    "Офис новой компании": { en: "Office of a new company", kk: "Жаңа компанияның кеңсесі" },
+    "Открытие и закрытие компаний": { en: "Company registration and closure", kk: "Компанияларды ашу және жабу" },
+    "Регистрируем ТОО и ИП, вносим изменения и проводим ликвидацию компаний — быстро и без лишних визитов.": { en: "We register LLPs and sole proprietorships, make changes and wind up companies — quickly and without unnecessary visits.", kk: "ЖШС мен ЖК-ны тіркейміз, өзгерістер енгіземіз және компанияларды таратамыз — жылдам әрі артық барусыз." },
+    "Деловая встреча с иностранным партнёром": { en: "Business meeting with a foreign partner", kk: "Шетелдік серіктеспен іскерлік кездесу" },
+    "Компания для иностранного инвестора": { en: "Company for a foreign investor", kk: "Шетелдік инвесторға арналған компания" },
+    "Готовим компанию для иностранного инвестора под ключ — от регистрации и счёта в банке до учёта и налогов.": { en: "We set up a turnkey company for foreign investors — from registration and a bank account to accounting and tax.", kk: "Шетелдік инвесторға компанияны толық дайындаймыз — тіркеу мен банк шотынан бастап есеп пен салыққа дейін." },
+    "Да. Документы принимаем онлайн, а при необходимости встречаемся в наших офисах: г. Шымкент и г. Сарыагаш.": { en: "Yes. We accept documents online and, if needed, meet at our offices in Shymkent and Saryagash.", kk: "Иә. Құжаттарды онлайн қабылдаймыз, қажет болса кеңселерімізде кездесеміз: Шымкент қ. және Сарыағаш қ." },
+    "Площадь Ордабасы в Шымкенте": { en: "Ordabasy Square in Shymkent", kk: "Шымкенттегі Ордабасы алаңы" },
+    "Здравствуйте! Хочу получить консультацию по услуге:": { en: "Hello! I would like a consultation on:", kk: "Сәлеметсіз бе! Мына қызмет бойынша кеңес алғым келеді:" },
+    "Здравствуйте! Хочу обсудить формат работы:": { en: "Hello! I would like to discuss the working format:", kk: "Сәлеметсіз бе! Жұмыс форматын талқылағым келеді:" },
+    "Быстро отвечаем в WhatsApp и по телефону, документы принимаем онлайн.": { en: "We reply quickly on WhatsApp and by phone, and accept documents online.", kk: "WhatsApp және телефон арқылы жедел жауап береміз, құжаттарды онлайн қабылдаймыз." },
+    "Пишете нам в WhatsApp или звоните по телефону.": { en: "You message us on WhatsApp or give us a call.", kk: "Бізге WhatsApp-қа жазасыз немесе телефон арқылы хабарласасыз." },
+    "Ведём учёт и отчётность, регулярно сообщаем о результатах.": { en: "We keep your books and reports and update you regularly on results.", kk: "Есеп пен есептілікті жүргізіп, нәтижелер туралы тұрақты хабардар етеміз." },
+    "под единым контролем": { en: "under one point of control", kk: "бір бақылауда" },
+    "Напишите нам в WhatsApp — уточним детали и предложим оптимальное решение.": { en: "Message us on WhatsApp — we will clarify the details and propose the best solution.", kk: "Бізге WhatsApp-қа жазыңыз — мәліметтерді нақтылап, оңтайлы шешім ұсынамыз." },
+    "КАЗАХСТАН": { en: "KAZAKHSTAN", kk: "ҚАЗАҚСТАН" },
+    "г. Шымкент, ул. Жолдасбекова, 51": { en: "51 Zholdasbekov St., Shymkent", kk: "Шымкент қ., Жолдасбеков к-сі, 51" },
+    "г. Сарыагаш, ул. Толе би, 25": { en: "25 Tole Bi St., Saryagash", kk: "Сарыағаш қ., Төле би к-сі, 25" },
+    "направлений услуг": { en: "service areas", kk: "қызмет бағыты" },
+    "офиса: Шымкент и Сарыагаш": { en: "offices: Shymkent and Saryagash", kk: "кеңсе: Шымкент және Сарыағаш" },
+    "работаем по всему Казахстану": { en: "we work across Kazakhstan", kk: "бүкіл Қазақстан бойынша жұмыс істейміз" },
     "Отправляем заявку…": { en: "Sending your inquiry…", kk: "Өтінім жіберілуде…" },
     "Спасибо! Заявка отправлена. Мы свяжемся с вами.": { en: "Thank you! Your inquiry has been sent. We will be in touch.", kk: "Рақмет! Өтінім жіберілді. Сізбен хабарласамыз." },
     "Форма пока не подключена. Добавьте endpoint Formspree в form-config.js.": { en: "The form is not connected yet. Add the Formspree endpoint in form-config.js.", kk: "Форма әлі қосылмаған. form-config.js файлына Formspree endpoint мекенжайын қосыңыз." },
@@ -352,6 +513,48 @@
     });
   });
 
+  // Languages in switcher order: code, label shown in the corner, native name.
+  const LANGUAGES = [['ru', 'RU', 'Русский'], ['kk', 'KZ', 'Қазақша'], ['en', 'EN', 'English']];
+  const CODES = LANGUAGES.map(([code]) => code);
+  const HTML_LANG = { ru: 'ru', kk: 'kk', en: 'en' };
+
+  // Build the dropdown after the page texts were collected, so native names are never translated.
+  const switcher = document.querySelector('[data-lang-switcher]');
+  const switcherButton = switcher?.querySelector('.lang-current');
+  const switcherMenu = switcher?.querySelector('.lang-menu');
+  if (switcherMenu) {
+    const CHECK = '<svg class="lang-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+    switcherMenu.setAttribute('role', 'menu');
+    switcherMenu.innerHTML = LANGUAGES.map(([code, label, name]) =>
+      `<button type="button" role="menuitemradio" data-language="${code}" lang="${HTML_LANG[code]}" aria-pressed="false" tabindex="-1"><span class="lang-item-name">${name}</span><span class="lang-item-code">${label}</span>${CHECK}</button>`).join('');
+    const items = [...switcherMenu.querySelectorAll('[data-language]')];
+    const setOpen = (open, focusItem = false) => {
+      switcherMenu.hidden = !open;
+      switcherButton.setAttribute('aria-expanded', String(open));
+      switcher.classList.toggle('open', open);
+      if (open && focusItem) (items.find((item) => item.getAttribute('aria-pressed') === 'true') || items[0]).focus();
+    };
+    switcherButton.addEventListener('click', (event) => { event.stopPropagation(); setOpen(switcherMenu.hidden, event.detail === 0); });
+    switcherButton.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); setOpen(true, true); }
+    });
+    switcherMenu.addEventListener('keydown', (event) => {
+      const i = items.indexOf(document.activeElement);
+      if (event.key === 'ArrowDown') { event.preventDefault(); items[(i + 1) % items.length].focus(); }
+      if (event.key === 'ArrowUp') { event.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
+      if (event.key === 'Home') { event.preventDefault(); items[0].focus(); }
+      if (event.key === 'End') { event.preventDefault(); items[items.length - 1].focus(); }
+      if (event.key === 'Tab') setOpen(false);
+    });
+    document.addEventListener('click', (event) => { if (!switcher.contains(event.target)) setOpen(false); });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !switcherMenu.hidden) { setOpen(false); switcherButton.focus(); }
+    });
+    switcherMenu.addEventListener('click', (event) => {
+      if (event.target.closest('[data-language]')) { setOpen(false); switcherButton.focus({ preventScroll: true }); }
+    });
+  }
+
   let currentLanguage = 'ru';
   const buttons = [...document.querySelectorAll('[data-language]')];
 
@@ -368,20 +571,29 @@
   }
 
   function applyLanguage(language) {
-    if (!['ru', 'en', 'kk'].includes(language)) language = 'ru';
+    if (!CODES.includes(language)) language = 'ru';
     currentLanguage = language;
-    document.documentElement.lang = language;
+    document.documentElement.lang = HTML_LANG[language];
     document.title = translated(sourceTitle, language);
     sourceTextNodes.forEach((binding) => { binding.node.nodeValue = replaceText(sourceFor(binding, language), language, binding.node); });
     sourceAttributes.forEach(({ element, attribute, source }) => {
       element.setAttribute(attribute, translated(source, language));
     });
-    buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.language === language)));
-    try { localStorage.setItem('open-consulting-language', language); } catch (_) { /* Storage may be unavailable. */ }
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.language === language));
+      if (button.getAttribute('role') === 'menuitemradio') button.setAttribute('aria-checked', String(button.dataset.language === language));
+    });
+    const code = switcher?.querySelector('.lang-code');
+    if (code) code.textContent = LANGUAGES.find(([c]) => c === language)[1];
     document.dispatchEvent(new CustomEvent('site-language-change', { detail: { language } }));
   }
 
-  buttons.forEach((button) => button.addEventListener('click', () => applyLanguage(button.dataset.language)));
+  // A language the visitor picks by hand is remembered and always wins over the country guess.
+  const CHOICE_KEY = 'gyg-language-choice';
+  buttons.forEach((button) => button.addEventListener('click', () => {
+    try { localStorage.setItem(CHOICE_KEY, button.dataset.language); } catch (_) { /* Storage may be unavailable. */ }
+    applyLanguage(button.dataset.language);
+  }));
   document.querySelectorAll('#contact-form .form-status').forEach((status) => {
     document.addEventListener('site-language-change', () => {
       if (status.dataset.sourceMessage) status.textContent = translated(status.dataset.sourceMessage);
@@ -412,11 +624,42 @@
     refreshNode
   };
 
-  // A shared link can pick the language: ?lang=en, ?lang=kk (or kz), ?lang=ru.
-  const urlLanguage = { ru: 'ru', en: 'en', kk: 'kk', kz: 'kk' }[new URLSearchParams(location.search).get('lang')?.toLowerCase()];
-  let savedLanguage = 'ru';
-  try { savedLanguage = localStorage.getItem('open-consulting-language') || 'ru'; } catch (_) { /* Storage may be unavailable. */ }
-  applyLanguage(urlLanguage || savedLanguage);
+  // A shared link can pick the language: ?lang=en, kk (kz), ru.
+  const URL_CODES = { ru: 'ru', en: 'en', kk: 'kk', kz: 'kk' };
+  const urlLanguage = URL_CODES[new URLSearchParams(location.search).get('lang')?.toLowerCase()];
+  let savedLanguage = null;
+  try { savedLanguage = localStorage.getItem(CHOICE_KEY); } catch (_) { /* Storage may be unavailable. */ }
+  applyLanguage(urlLanguage || savedLanguage || 'ru');
+
+  // First visit without a choice: pick the language by the visitor's country.
+  // Kazakhstan, Russia, Central Asia and other Russian-speaking countries get Russian; everyone else gets English.
+  const BY_COUNTRY = { KZ: 'ru', RU: 'ru', BY: 'ru', UA: 'ru', AM: 'ru', AZ: 'ru', GE: 'ru', MD: 'ru', TM: 'ru',
+                       UZ: 'ru', KG: 'ru', TJ: 'ru' };
+  function languageForCountry(country) { return BY_COUNTRY[country] || 'en'; }
+  if (!urlLanguage && !savedLanguage) {
+    let cached = null;
+    try { cached = sessionStorage.getItem('gyg-country'); } catch (_) { /* Storage may be unavailable. */ }
+    const useCountry = (country) => {
+      if (!country) return;
+      try { localStorage.getItem(CHOICE_KEY) || applyLanguage(languageForCountry(country)); } catch (_) { applyLanguage(languageForCountry(country)); }
+    };
+    if (cached) {
+      useCountry(cached);
+    } else if (window.fetch) {
+      const controller = window.AbortController ? new AbortController() : null;
+      const timer = setTimeout(() => controller?.abort(), 3500);
+      fetch('https://get.geojs.io/v1/ip/country.json', { signal: controller?.signal, credentials: 'omit', referrerPolicy: 'no-referrer' })
+        .then((response) => (response.ok ? response.json() : null))
+        .then((data) => {
+          const country = String(data?.country || '').toUpperCase();
+          if (!/^[A-Z]{2}$/.test(country)) return;
+          try { sessionStorage.setItem('gyg-country', country); } catch (_) { /* Storage may be unavailable. */ }
+          useCountry(country);
+        })
+        .catch(() => { /* No network or blocked: stay on Russian. */ })
+        .finally(() => clearTimeout(timer));
+    }
+  }
 
   // Keep ?lang= in the address in step with the switcher, so a copied link opens in the same language.
   document.addEventListener('site-language-change', ({ detail }) => {
