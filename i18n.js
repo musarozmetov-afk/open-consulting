@@ -472,6 +472,7 @@
     "Компания для иностранного инвестора": { en: "Company for a foreign investor", kk: "Шетелдік инвесторға арналған компания" },
     "Готовим компанию для иностранного инвестора под ключ — от регистрации и счёта в банке до учёта и налогов.": { en: "We set up a turnkey company for foreign investors — from registration and a bank account to accounting and tax.", kk: "Шетелдік инвесторға компанияны толық дайындаймыз — тіркеу мен банк шотынан бастап есеп пен салыққа дейін." },
     "Да. Документы принимаем онлайн, а при необходимости встречаемся в наших офисах: г. Шымкент и г. Сарыагаш.": { en: "Yes. We accept documents online and, if needed, meet at our offices in Shymkent and Saryagash.", kk: "Иә. Құжаттарды онлайн қабылдаймыз, қажет болса кеңселерімізде кездесеміз: Шымкент қ. және Сарыағаш қ." },
+    "Площадь Ордабасы в Шымкенте": { en: "Ordabasy Square in Shymkent", kk: "Шымкенттегі Ордабасы алаңы" },
     "Отправляем заявку…": { en: "Sending your inquiry…", kk: "Өтінім жіберілуде…" },
     "Спасибо! Заявка отправлена. Мы свяжемся с вами.": { en: "Thank you! Your inquiry has been sent. We will be in touch.", kk: "Рақмет! Өтінім жіберілді. Сізбен хабарласамыз." },
     "Форма пока не подключена. Добавьте endpoint Formspree в form-config.js.": { en: "The form is not connected yet. Add the Formspree endpoint in form-config.js.", kk: "Форма әлі қосылмаған. form-config.js файлына Formspree endpoint мекенжайын қосыңыз." },
