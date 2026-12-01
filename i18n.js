@@ -481,6 +481,8 @@
     "под единым контролем": { en: "under one point of control", kk: "бір бақылауда" },
     "Напишите нам в WhatsApp — уточним детали и предложим оптимальное решение.": { en: "Message us on WhatsApp — we will clarify the details and propose the best solution.", kk: "Бізге WhatsApp-қа жазыңыз — мәліметтерді нақтылап, оңтайлы шешім ұсынамыз." },
     "КАЗАХСТАН": { en: "KAZAKHSTAN", kk: "ҚАЗАҚСТАН" },
+    "г. Шымкент, ул. Жолдасбекова, 51": { en: "51 Zholdasbekov St., Shymkent", kk: "Шымкент қ., Жолдасбеков к-сі, 51" },
+    "г. Сарыагаш, ул. Толе би, 25": { en: "25 Tole Bi St., Saryagash", kk: "Сарыағаш қ., Төле би к-сі, 25" },
     "Отправляем заявку…": { en: "Sending your inquiry…", kk: "Өтінім жіберілуде…" },
     "Спасибо! Заявка отправлена. Мы свяжемся с вами.": { en: "Thank you! Your inquiry has been sent. We will be in touch.", kk: "Рақмет! Өтінім жіберілді. Сізбен хабарласамыз." },
     "Форма пока не подключена. Добавьте endpoint Formspree в form-config.js.": { en: "The form is not connected yet. Add the Formspree endpoint in form-config.js.", kk: "Форма әлі қосылмаған. form-config.js файлына Formspree endpoint мекенжайын қосыңыз." },
