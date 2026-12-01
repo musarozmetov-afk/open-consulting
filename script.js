@@ -538,3 +538,25 @@ officeTabs.forEach((tab, i) => {
     next.focus();
   });
 });
+
+// Header: when the menu links do not fit on one line (long Kazakh labels, mid-size screens),
+// fold them into the ☰ button instead of letting them wrap or overlap.
+const navWrap = document.querySelector('.nav-wrap');
+const fitNavigation = () => {
+  if (!navWrap) return;
+  header.classList.remove('nav-compact');
+  if (getComputedStyle(menuButton).display !== 'none') return; // phone layout already uses the button
+  const gap = parseFloat(getComputedStyle(navWrap).columnGap) || 0;
+  const items = [...navWrap.children].filter((item) => item.offsetWidth);
+  const needed = items.reduce((sum, item) => sum + item.scrollWidth, 0) + gap * (items.length - 1);
+  const compact = needed > navWrap.clientWidth;
+  header.classList.toggle('nav-compact', compact);
+  if (!compact) {
+    navigation.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }
+};
+fitNavigation();
+window.addEventListener('resize', fitNavigation);
+document.addEventListener('site-language-change', fitNavigation);
+if (document.fonts) document.fonts.ready.then(fitNavigation);

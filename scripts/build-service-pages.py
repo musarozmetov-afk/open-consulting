@@ -430,10 +430,7 @@ def page(service, others, v):
         <a class="nav-contact-link" href="../index.html#contact">Контакты <span>↗</span></a>
       </nav>
       <a class="nav-cta" data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer" data-wa-text="Здравствуйте! Хочу получить консультацию по услуге:" data-wa-topic="{e(name)}">Оставить заявку <span>↗</span></a>
-      <div class="language-switcher" data-lang-switcher>
-        <button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-menu" aria-label="Язык сайта"><svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lang-code">RU</span><svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="lang-menu" id="lang-menu" hidden></div>
-      </div>
+      <div class="language-switcher lang-seg" data-lang-switcher role="group" aria-label="Язык · Тіл · Language"><button type="button" data-language="ru" lang="ru" aria-pressed="true" aria-label="Русский (RU)" title="Русский">RU</button><button type="button" data-language="kk" lang="kk" aria-pressed="false" aria-label="Қазақша (KZ)" title="Қазақша">KZ</button><button type="button" data-language="en" lang="en" aria-pressed="false" aria-label="English (EN)" title="English">EN</button></div>
     </div>
   </header>
 

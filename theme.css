@@ -1320,3 +1320,26 @@ strong, b { font-weight: 600; }
 /* Contacts: plain dark panel — no decorative glow. */
 .contact-info { background: var(--blue-900); }
 .contact-info::before { content: none; }
+
+/* ===== Language switcher: one segmented control RU | KZ | EN, always visible, no dropdown ===== */
+.language-switcher.lang-seg { position: relative; display: inline-flex; flex: 0 0 auto; align-items: center; gap: 2px; height: 44px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+.language-switcher.lang-seg button { display: inline-grid; min-width: 40px; height: 34px; place-items: center; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; font: 700 13px/1 var(--font); letter-spacing: .06em; transition: background .2s, color .2s; }
+.language-switcher.lang-seg button:hover:not([aria-pressed="true"]) { background: var(--blue-soft); color: var(--blue-900); }
+.language-switcher.lang-seg button[aria-pressed="true"] { background: var(--blue-900); color: #fff; }
+.language-switcher.lang-seg button:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+@media (max-width: 420px) {
+  .language-switcher.lang-seg { height: 40px; padding: 3px; }
+  .language-switcher.lang-seg button { min-width: 34px; height: 32px; padding: 0 7px; font-size: 12px; }
+}
+
+/* Header links never wrap; when they do not fit, script.js adds .nav-compact and they fold into the ☰ menu. */
+.header .nav a { white-space: nowrap; }
+.header.nav-compact .menu-toggle { display: flex; order: 11; width: 44px; height: 44px; flex: 0 0 auto; align-items: center; justify-content: center; flex-direction: column; gap: 6px; border: 1px solid var(--line); border-radius: 12px; background: #fff; cursor: pointer; }
+.header.nav-compact .menu-toggle span { width: 19px; height: 1.5px; background: var(--ink); transition: transform .2s; }
+.header.nav-compact .menu-toggle[aria-expanded=true] span:first-child { transform: translateY(3.8px) rotate(45deg); }
+.header.nav-compact .menu-toggle[aria-expanded=true] span:last-child { transform: translateY(-3.8px) rotate(-45deg); }
+.header.nav-compact .nav { position: absolute; top: calc(var(--header-h) - 1px); left: 0; right: 0; display: none; padding: 8px max(24px, calc((100% - 1180px) / 2)) 20px; flex-direction: column; align-items: stretch; gap: 0; border-bottom: 1px solid var(--line); background: #fff; box-shadow: 0 24px 40px -20px rgba(10, 31, 68, .35); }
+.header.nav-compact .nav.open { display: flex; }
+.header.nav-compact .nav a { padding: 15px 4px; border-bottom: 1px solid var(--line); font-size: 17px; }
+.header.nav-compact .nav a::after { display: none; }
+.header.nav-compact .language-switcher { margin-left: auto; }
