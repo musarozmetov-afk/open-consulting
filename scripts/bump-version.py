@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Set a fresh ?v= cache-busting version on the site's CSS and JS links in index.html.
+"""Set a fresh ?v= cache-busting version on the site's CSS and JS links in index.html, the service pages and privacy.html.
 
 Browsers cache theme.css, i18n.js and script.js; without a new ?v= value
 visitors can keep seeing the old design after a release.
@@ -27,6 +27,15 @@ def main():
             return 1
         total += count
     INDEX.write_text(html, encoding="utf-8")
+    # The other pages (service pages, privacy) link the same files, sometimes as ../theme.css:
+    # give them the same version, otherwise they keep serving a cached old stylesheet.
+    for page in [INDEX.parent / "privacy.html", *sorted((INDEX.parent / "services").glob("*.html"))]:
+        text = page.read_text(encoding="utf-8")
+        for asset in ASSETS:
+            text, count = re.subn(rf'(["\'](?:\.\./)?){re.escape(asset)}(\?v=[^"\']*)?(["\'])',
+                                  rf"\g<1>{asset}?v={version}\g<3>", text)
+            total += count
+        page.write_text(text, encoding="utf-8")
     print(f"Версия файлов обновлена: ?v={version} ({total} ссылки)")
     return 0
 

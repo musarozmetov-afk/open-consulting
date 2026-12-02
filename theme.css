@@ -1362,3 +1362,7 @@ strong, b { font-weight: 600; }
 }
 /* Narrow laptops: the menu links come first; WhatsApp stays one tap away in the round button. */
 @media (min-width: 861px) and (max-width: 1060px) { .header .nav-cta { display: none; } .header .nav a { padding: 8px 6px; } }
+
+/* Long words in headings (e.g. «конфиденциальности») break instead of widening the page on phones. */
+h1, h2, h3 { overflow-wrap: break-word; }
+@media (max-width: 480px) { .policy h1 { font-size: clamp(26px, 8vw, 36px) !important; } }
