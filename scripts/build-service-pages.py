@@ -369,7 +369,7 @@ def shared_chrome():
     index = (ROOT / "index.html").read_text(encoding="utf-8")
     fonts = re.search(r'<link href="https://fonts\.googleapis\.com/css2[^"]+" rel="stylesheet">', index).group(0)
     footer = re.search(r'<footer class="footer">.*?</footer>', index, re.S).group(0)
-    fab = re.search(r'<div class="contact-fab">.*?</button></div>', index, re.S).group(0)
+    fab = ''  # the floating contact popup was removed from the site
     mobile = re.search(r'<nav class="mobile-bar".*?</nav>', index, re.S).group(0)
     # Links that point into the home page need the ../index.html prefix.
     footer = re.sub(r'href="#(contact|about|services|why-us|advantages|process|faq)"', r'href="../index.html#\1"', footer)
