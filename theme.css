@@ -1683,3 +1683,6 @@ html { scroll-behavior: auto !important; }
 .svc-cta-inner .svc-contacts a:hover { color: #fff !important; }
 /* Only the «Контакты» heading stays bold; the phone numbers, email, WhatsApp and addresses are regular weight. */
 .svc-cta-inner .svc-contacts a { font-weight: 400 !important; }
+/* Contact links white; only the «Контакты» heading stays yellow. Hover turns them yellow. */
+.svc-cta-inner .svc-contacts a { color: #fff !important; }
+.svc-cta-inner .svc-contacts a:hover { color: var(--yellow) !important; }
