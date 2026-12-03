@@ -1411,5 +1411,12 @@ h1, h2, h3 { overflow-wrap: break-word; }
   background-position: center top;
 }
 
-/* «О компании»: clean white background without the ornament, so the long paragraphs read easily. */
-#about { background-color: #fff; background-image: none; }
+/* «О компании»: the text sits on a dark blue panel; the section background stays as it was. */
+#about .intro-content { padding: 44px 48px; border-radius: 24px; background: var(--blue-900); box-shadow: 0 30px 60px -40px rgba(10, 31, 68, .6); }
+#about .intro-content h2 { color: #fff; }
+#about .intro-content h2 span { background: none; color: var(--yellow); }
+#about .intro-content p { color: rgba(255, 255, 255, .86); }
+#about .intro-content p strong { color: #fff; }
+#about .intro-content .text-link { color: var(--yellow); }
+#about .intro-content .text-link:hover { color: #fff; }
+@media (max-width: 860px) { #about .intro-content { padding: 28px 22px; border-radius: 20px; } }
