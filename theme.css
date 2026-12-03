@@ -1671,3 +1671,6 @@ h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !impo
 
 /* Menu links jump straight to their section — no scrolling animation. */
 html { scroll-behavior: auto !important; }
+
+/* The sky-blue-to-dark-blue gradient is back on every dark panel (it had been replaced by solid dark blue). */
+#about .intro-grid, .svc-card, #advantages, .advantages, #process, .process, .contact-info, .footer, .svc-cta-inner { background: var(--sky-to-navy) !important; }
