@@ -584,3 +584,31 @@ const keepDashWithWord = () => {
 };
 document.addEventListener('site-language-change', keepDashWithWord);
 keepDashWithWord();
+
+// Unslop pass: section labels in sentence case, one spelling of the company name ("GYG Academy", as in the logo),
+// and arrows only on links that leave the page (WhatsApp, 2ГИС). Runs after every translation pass.
+(() => {
+  const LABELS = '.section-label span, .eyebrow, .offer-card > span, .contact-row-text small, .office-address small, .office-tab small, .footer-title, .tile-text small, .office-body small';
+  const KEEP = [[/gyg academy/gi, 'GYG Academy'], [/\bfaq\b/gi, 'FAQ'], [/whatsapp/gi, 'WhatsApp'], [/2гис/gi, '2ГИС'], [/2gis/gi, '2GIS']];
+  const sentence = (text) => {
+    let t = text.toLocaleLowerCase();
+    KEEP.forEach(([re, word]) => { t = t.replace(re, word); });
+    return t.replace(/^(\s*\P{L}*)(\p{L})/u, (m, pre, ch) => pre + ch.toLocaleUpperCase());
+  };
+  const fixLabels = () => document.querySelectorAll(LABELS).forEach((el) => {
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) if (n.nodeValue.trim()) n.nodeValue = sentence(n.nodeValue);
+  });
+  const brandCase = () => {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) if (/GYG ACADEMY/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/GYG ACADEMY/g, 'GYG Academy');
+  };
+  const trimArrows = () => document.querySelectorAll('a span').forEach((span) => {
+    if (!/^[↗→↓]$/.test(span.textContent.trim())) return;
+    const link = span.closest('a');
+    span.style.display = (link.hasAttribute('data-whatsapp-link') || link.target === '_blank') ? '' : 'none';
+  });
+  const run = () => { fixLabels(); brandCase(); trimArrows(); };
+  document.addEventListener('site-language-change', () => setTimeout(run, 0));
+  run();
+})();

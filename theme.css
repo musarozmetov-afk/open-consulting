@@ -1505,3 +1505,31 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .language-switcher.lang-seg button[aria-pressed="true"] { color: var(--blue-900); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
 .language-switcher.lang-seg button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
 @media (max-width: 420px) { .language-switcher.lang-seg button { padding: 4px 7px; font-size: 12px; } }
+
+/* ===== Unslop pass (from the approved draft) ===== */
+
+/* Colour: one solid dark blue for panels (no hue gradient), quiet shadows. */
+#about .intro-grid, .svc-card, #advantages, .advantages, #process, .process, .contact-info, .footer, .svc-cta-inner { background: var(--blue-900) !important; }
+.svc-card, .adv-card, .offer-card, .contact-card, .step { box-shadow: 0 12px 28px -22px rgba(10, 31, 68, .45) !important; }
+.svc-card:hover, .adv-card:hover, .offer-card:hover { box-shadow: 0 16px 34px -22px rgba(10, 31, 68, .6) !important; }
+
+/* Labels: sentence case (unslop.js), no yellow pill, the ою rosette as the one signature mark. */
+.section-label, .eyebrow { display: inline-flex !important; align-items: center; gap: 10px !important; padding: 0 !important; border-radius: 0 !important; background: none !important; box-shadow: none !important; color: var(--blue-900) !important; font-size: 14px !important; font-weight: 600 !important; letter-spacing: 0 !important; text-transform: none !important; }
+.section-label::before, .eyebrow::before { content: ""; flex: 0 0 auto; width: 18px; height: 18px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-40 -40 80 80'%3E%3Cg fill='none' stroke='%23E0A800' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg id='h'%3E%3Cpath d='M0 -9 V-20 C0 -31 -11 -37 -18 -32 C-24 -28 -22 -19 -15 -19'/%3E%3Cpath d='M0 -20 C0 -31 11 -37 18 -32 C24 -28 22 -19 15 -19'/%3E%3C/g%3E%3Cuse href='%23h' transform='rotate(90)'/%3E%3Cuse href='%23h' transform='rotate(180)'/%3E%3Cuse href='%23h' transform='rotate(270)'/%3E%3Cpath d='M0 -9 L9 0 L0 9 L-9 0 Z'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; }
+.eyebrow-dot, .section-label .label-line { display: none !important; }
+.eyebrow-divider { opacity: .6; }
+.hero .eyebrow, #about .section-label, .advantages .section-label, .process .section-label, .contact-info .section-label, .svc-cta-inner .section-label { color: #fff !important; }
+.offer-card > span, .contact-row-text small, .office-address small, .office-tab small, .footer-title, .tile-text small, .office-body small { font-size: 13px !important; font-weight: 600 !important; letter-spacing: 0 !important; text-transform: none !important; }
+
+/* Type: weight 600 for headings, accent colour only where it carries meaning. */
+h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !important; }
+.section:not(.advantages):not(.process):not(.contact) h2 span:not([class]) { color: var(--blue) !important; }
+.hero h1::after { content: none !important; }
+
+/* Components: controls 12px corners instead of pills; numbers on the reason cards removed; quiet icon tiles. */
+.button, .nav-cta, .contact-wa-button, .mobile-bar a { border-radius: 12px !important; }
+.adv-card::after { content: none !important; }
+.adv-icon { background: var(--blue-soft) !important; color: var(--blue-900) !important; }
+
+/* Motion: the hero photos change without the slow zoom. */
+.js .hero-slide.is-active, .js .hero-slide:nth-child(even).is-active { animation: none !important; transform: none !important; }
