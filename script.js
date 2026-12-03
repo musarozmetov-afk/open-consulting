@@ -572,3 +572,15 @@ const setPrivacyLinks = (language) => document.querySelectorAll('a[href*="privac
 });
 document.addEventListener('site-language-change', ({ detail }) => setPrivacyLinks(detail.language));
 setPrivacyLinks(document.documentElement.lang || 'ru'); // the first language was applied before this script ran
+
+// Typography: a dash never starts a new line — the space before " — " becomes a non-breaking space
+// (in every language, after each translation pass). Words are not changed.
+const keepDashWithWord = () => {
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    if (node.parentElement.closest('script, style')) continue;
+    if (/ [—–]/.test(node.nodeValue)) node.nodeValue = node.nodeValue.replace(/ ([—–])/g, ' $1');
+  }
+};
+document.addEventListener('site-language-change', keepDashWithWord);
+keepDashWithWord();

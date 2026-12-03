@@ -1411,15 +1411,27 @@ h1, h2, h3 { overflow-wrap: break-word; }
   background-position: center top;
 }
 
-/* «О компании»: the text sits on a dark blue panel; the section background stays as it was. */
-#about .intro-content { padding: 44px 48px; border-radius: 24px; background: var(--blue-900); box-shadow: 0 30px 60px -40px rgba(10, 31, 68, .6); }
-#about .intro-content h2 { color: #fff; }
+/* «О компании»: the whole block (label, text, GYG mark) sits on one wide dark blue panel;
+   the section background around it stays as it was. Label on top, text wide on the left, mark on the right. */
+#about .intro-grid { grid-template-columns: minmax(0, 1fr) 240px; column-gap: 56px; row-gap: 22px; align-items: end; padding: 48px 56px; border-radius: 24px; background: var(--blue-900); box-shadow: 0 30px 60px -40px rgba(10, 31, 68, .6); }
+#about .intro-grid > .section-label { grid-column: 1 / -1; }
+#about .intro-content { grid-column: 1; }
+#about .intro-content h2 { margin-top: 0; color: #fff; }
 #about .intro-content h2 span { background: none; color: var(--yellow); }
-#about .intro-content p { color: rgba(255, 255, 255, .86); }
-#about .intro-content p strong { color: #fff; }
+#about .intro-content > p { max-width: 860px; color: rgba(255, 255, 255, .86); }
+#about .intro-content > p strong { color: #fff; }
 #about .intro-content .text-link { color: var(--yellow); }
+#about .intro-content .text-link span { color: var(--yellow); }
 #about .intro-content .text-link:hover { color: #fff; }
-@media (max-width: 860px) { #about .intro-content { padding: 28px 22px; border-radius: 20px; } }
+#about .intro-aside { grid-column: 2; align-self: end; display: block; margin: 0; padding: 0 0 6px 24px; border: 0; border-left: 4px solid var(--yellow); }
+#about .stat-mark, #about .stat-mark .stat-mark-sub { color: #fff; }
+#about .intro-aside p { margin: 12px 0 0; color: rgba(255, 255, 255, .72); }
+@media (max-width: 1100px) {
+  #about .intro-grid { grid-template-columns: minmax(0, 1fr); padding: 40px 40px; }
+  #about .intro-aside { grid-column: 1; display: flex; align-items: center; gap: 16px; padding: 18px 0 0; border-left: 0; border-top: 1px solid rgba(255, 255, 255, .16); }
+  #about .intro-aside p { margin: 0; }
+}
+@media (max-width: 860px) { #about .intro-grid { row-gap: 16px; padding: 28px 22px; border-radius: 20px; } }
 
 /* Services carousel: dark blue cards with light text; wider cards and the full description (no "…"). The section background is unchanged. */
 .svc-card { flex-basis: clamp(300px, 34vw, 440px); border-color: transparent; background: var(--blue-900); color: #fff; }
