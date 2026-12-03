@@ -560,3 +560,11 @@ fitNavigation();
 window.addEventListener('resize', fitNavigation);
 document.addEventListener('site-language-change', fitNavigation);
 if (document.fonts) document.fonts.ready.then(fitNavigation);
+
+// Links to the privacy policy open it in the language the visitor is reading.
+const setPrivacyLinks = (language) => document.querySelectorAll('a[href*="privacy.html"]').forEach((link) => {
+  const base = link.getAttribute('href').split('?')[0];
+  link.setAttribute('href', language === 'ru' ? base : `${base}?lang=${language}`);
+});
+document.addEventListener('site-language-change', ({ detail }) => setPrivacyLinks(detail.language));
+setPrivacyLinks(document.documentElement.lang || 'ru'); // the first language was applied before this script ran

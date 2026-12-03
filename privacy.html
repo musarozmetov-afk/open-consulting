@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="theme.css?v=20261202-2238">
+  <link rel="stylesheet" href="theme.css?v=20261203-1042">
   <style>
     .policy { padding: 64px 0 96px; background: var(--paper); }
     .policy-body { max-width: 760px; }
@@ -19,11 +19,12 @@
     .policy h2 { margin: 38px 0 10px; font-size: 26px; }
     .policy p, .policy li { color: var(--text); font-size: 16px; line-height: 1.75; }
     .policy ul { padding-left: 20px; }
-    .policy a { color: var(--accent-dark); text-decoration: underline; }
-    .policy-summary { margin-top: 28px; padding: 18px 20px; border-radius: var(--radius); background: var(--gray-soft); }
-    .policy-summary p { margin: 0 0 8px; font-size: 14px; }
-    .policy-summary p:last-child { margin: 0; }
-    .policy-back { display: inline-block; margin-top: 36px; }
+    .policy a:not(.button) { color: var(--accent-dark); text-decoration: underline; }
+    .policy-lang[hidden] { display: none; }
+    .policy .policy-back { display: inline-flex; margin-top: 40px; background: var(--yellow); color: var(--blue-900); text-decoration: none; }
+    .policy .policy-back:hover { background: var(--yellow-2); color: var(--blue-900); }
+    .header .policy-cta { display: inline-flex; margin-left: auto; }
+    @media (max-width: 560px) { .header .policy-cta { display: none; } .header .language-switcher { margin-left: auto; } }
   </style>
 </head>
 <body>
@@ -32,51 +33,123 @@
       <a class="brand" href="./" aria-label="GYG ACADEMY — на главную">
         <img class="brand-logo-icon" src="assets/gyg-academy-symbol.png" alt="" width="38" height="38" style="object-fit:contain"><span class="brand-name"><span class="brand-open">GYG Academy</span></span>
       </a>
-      <a class="nav-cta" href="./#contact" style="display:inline-block;margin-left:auto">Оставить заявку</a>
+      <a class="nav-cta policy-cta" href="./#contact">Оставить заявку</a>
+      <div class="language-switcher lang-seg" role="group" aria-label="Язык · Тіл · Language"><button type="button" data-policy-set="ru" lang="ru" aria-pressed="true" aria-label="Русский (RU)" title="Русский">RU</button><button type="button" data-policy-set="kk" lang="kk" aria-pressed="false" aria-label="Қазақша (KZ)" title="Қазақша">KZ</button><button type="button" data-policy-set="en" lang="en" aria-pressed="false" aria-label="English (EN)" title="English">EN</button></div>
     </div>
   </header>
 
   <main class="policy">
     <div class="container policy-body">
+      <article class="policy-lang" lang="ru" data-policy-lang="ru">
       <div class="section-label"><span>ДОКУМЕНТЫ</span><span class="label-line"></span></div>
       <h1>Политика конфиденциальности</h1>
       <p class="updated">Действует с 1 декабря 2026 года</p>
-
       <p>Эта политика объясняет, какие сведения ИП «GYG ACADEMY» (далее — «мы») получает через этот сайт, зачем они нужны и как с ними обращаются. Адреса: г. Шымкент, ул. Жолдасбекова, 51; г. Сарыагаш, ул. Толе би, 25. Электронная почта: <a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a>. Обработка ведётся в соответствии с Законом Республики Казахстан от 21 мая 2013 года № 94-V «О персональных данных и их защите».</p>
-
       <h2>1. Какие данные мы получаем</h2>
       <p>На сайте нет форм для ввода данных. Вы связываетесь с нами напрямую — через WhatsApp, по телефону или по электронной почте.</p>
       <p>Когда вы пишете нам в WhatsApp, звоните или отправляете письмо, мы видим ваш номер телефона или адрес почты и содержание переписки или разговора.</p>
-
       <h2>2. Зачем мы их используем</h2>
       <p>Чтобы ответить на ваше обращение: связаться с вами, уточнить задачу и обсудить возможный формат работы. Мы не используем эти данные для рассылок и не передаём их для рекламы.</p>
-
       <h2>3. Кто ещё участвует в обработке</h2>
       <ul>
         <li><strong>WhatsApp</strong> — если вы выбираете связь через мессенджер, переписка ведётся на условиях WhatsApp.</li>
-        <li>Сайт загружает шрифты с Google Fonts и изображения с Unsplash. Эти сервисы, как и любой сайт, видят технические данные запроса браузера (например, IP-адрес).</li>
+        <li>Сайт загружает шрифты с Google Fonts, изображения с Unsplash и Pexels и карты OpenStreetMap. Эти сервисы, как и любой сайт, видят технические данные запроса браузера (например, IP-адрес).</li>
       </ul>
-
       <h2>4. Файлы в браузере</h2>
       <p>Сайт не использует рекламные и аналитические cookie. В памяти вашего браузера сохраняется только выбранный язык сайта, чтобы при следующем визите он открылся на нём же. Эту запись можно удалить в настройках браузера.</p>
       <p>Чтобы при первом посещении показать сайт на подходящем языке, браузер один раз запрашивает у сервиса GeoJS (get.geojs.io) код страны по вашему IP-адресу. Мы не получаем и не храним IP-адрес; код страны хранится только в вашем браузере до закрытия вкладки. Если вы выберете язык вручную, сайт запомнит ваш выбор.</p>
-
       <h2>5. Сколько мы храним данные</h2>
       <p>Столько, сколько нужно, чтобы ответить на обращение и, если мы договоримся о сотрудничестве, — на время сотрудничества и в сроки, которых требует законодательство. После этого данные удаляются.</p>
-
       <h2>6. Ваши права</h2>
       <p>Вы можете узнать, какие ваши данные у нас есть, попросить исправить или удалить их, а также отозвать согласие на обработку. Для этого позвоните нам по номерам <a href="tel:+77075885577">+7 (707) 588-55-77</a>, <a href="tel:+77778666050">+7 (777) 866-60-50</a> или напишите на <a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a>.</p>
-
       <h2>7. Изменения политики</h2>
       <p>Если политика изменится, новая редакция появится на этой странице с новой датой.</p>
-
-      <div class="policy-summary">
-        <p lang="en"><strong>English.</strong> The site has no forms: you contact us directly via WhatsApp, phone or e-mail, and we use these details only to answer your inquiry. The site keeps only your language choice in your browser. On the first visit the browser asks GeoJS for your country code (by IP address) to pick the site language; we do not receive or store your IP address. Operator: sole proprietor GYG ACADEMY, 51 Zholdasbekov St., Shymkent; 25 Tole Bi St., Saryagash. To access or delete your data, call +7 (707) 588-55-77 or e-mail info.gygacademy@gmail.com.</p>
-        <p lang="kk"><strong>Қазақша.</strong> Сайтта деректер енгізуге арналған форма жоқ: бізбен WhatsApp, телефон немесе пошта арқылы тікелей байланысасыз, ал бұл деректерді тек өтінішіңізге жауап беру үшін қолданамыз; алғашқы кіруде сайт тілін таңдау үшін браузер GeoJS сервисінен IP-мекенжай бойынша ел кодын сұрайды, біз IP-мекенжайды алмаймыз және сақтамаймыз; браузерде тек таңдалған тіл сақталады. Оператор: ЖК «GYG ACADEMY», Шымкент қ., Жолдасбеков к-сі, 51; Сарыағаш қ., Төле би к-сі, 25. Деректеріңізді көру немесе жою үшін +7 (707) 588-55-77 нөміріне хабарласыңыз немесе info.gygacademy@gmail.com поштасына жазыңыз.</p>
-      </div>
-
-      <a class="button button-primary policy-back" href="./">На главную <span>↗</span></a>
+      <a class="button button-primary policy-back" href="./">На главную</a>
+      </article>
+      <article class="policy-lang" lang="kk" data-policy-lang="kk" hidden>
+      <div class="section-label"><span>ҚҰЖАТТАР</span><span class="label-line"></span></div>
+      <h1>Құпиялылық саясаты</h1>
+      <p class="updated">2026 жылғы 1 желтоқсаннан бастап күшіне енді</p>
+      <p>Бұл саясат ЖК «GYG ACADEMY» (бұдан әрі — «біз») осы сайт арқылы қандай мәліметтер алатынын, олардың не үшін қажет екенін және олармен қалай жұмыс істейтінін түсіндіреді. Мекенжайлар: Шымкент қ., Жолдасбеков к-сі, 51; Сарыағаш қ., Төле би к-сі, 25. Электрондық пошта: <a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a>. Деректерді өңдеу «Дербес деректер және оларды қорғау туралы» Қазақстан Республикасының 2013 жылғы 21 мамырдағы № 94-V Заңына сәйкес жүргізіледі.</p>
+      <h2>1. Біз қандай деректер аламыз</h2>
+      <p>Сайтта деректер енгізуге арналған форма жоқ. Сіз бізбен тікелей — WhatsApp, телефон немесе электрондық пошта арқылы байланысасыз.</p>
+      <p>Сіз бізге WhatsApp-қа жазғанда, қоңырау шалғанда немесе хат жібергенде, біз сіздің телефон нөміріңізді немесе пошта мекенжайыңызды және хат алмасудың не әңгіменің мазмұнын көреміз.</p>
+      <h2>2. Біз оларды не үшін пайдаланамыз</h2>
+      <p>Өтінішіңізге жауап беру үшін: сізбен байланысу, міндетті нақтылау және жұмыс форматын талқылау. Біз бұл деректерді таратылымдарға пайдаланбаймыз және жарнама үшін бермейміз.</p>
+      <h2>3. Өңдеуге тағы кім қатысады</h2>
+      <ul>
+        <li><strong>WhatsApp</strong> — мессенджер арқылы байланысты таңдасаңыз, хат алмасу WhatsApp шарттарымен жүргізіледі.</li>
+        <li>Сайт қаріптерді Google Fonts-тан, суреттерді Unsplash пен Pexels-тен, карталарды OpenStreetMap-тан жүктейді. Бұл сервистер, кез келген сайт сияқты, браузер сұрауының техникалық деректерін (мысалы, IP-мекенжайды) көреді.</li>
+      </ul>
+      <h2>4. Браузердегі файлдар</h2>
+      <p>Сайт жарнамалық және аналитикалық cookie файлдарын пайдаланбайды. Браузеріңіздің жадында келесі кіргенде сайт сол тілде ашылуы үшін тек таңдалған тіл сақталады. Бұл жазбаны браузер параметрлерінде өшіруге болады.</p>
+      <p>Алғаш кіргенде сайтты қолайлы тілде көрсету үшін браузер GeoJS сервисінен (get.geojs.io) IP-мекенжайыңыз бойынша ел кодын бір рет сұрайды. Біз IP-мекенжайды алмаймыз және сақтамаймыз; ел коды тек браузеріңізде бет жабылғанға дейін сақталады. Тілді өзіңіз таңдасаңыз, сайт таңдауыңызды есте сақтайды.</p>
+      <h2>5. Деректерді қанша уақыт сақтаймыз</h2>
+      <p>Өтінішке жауап беруге қажетті уақыт бойы, ал ынтымақтастық туралы келіссек — ынтымақтастық кезінде және заңнама талап ететін мерзімдерде. Одан кейін деректер жойылады.</p>
+      <h2>6. Сіздің құқықтарыңыз</h2>
+      <p>Сіз біздегі деректеріңізді білуге, оларды түзетуді немесе жоюды сұрауға, сондай-ақ өңдеуге берген келісіміңізді кері қайтарып алуға құқылысыз. Ол үшін бізге <a href="tel:+77075885577">+7 (707) 588-55-77</a>, <a href="tel:+77778666050">+7 (777) 866-60-50</a> нөмірлері бойынша қоңырау шалыңыз немесе <a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a> поштасына жазыңыз.</p>
+      <h2>7. Саясаттың өзгеруі</h2>
+      <p>Саясат өзгерсе, жаңа редакциясы осы бетте жаңа күнімен жарияланады.</p>
+      <a class="button button-primary policy-back" href="./?lang=kk">Басты бетке</a>
+      </article>
+      <article class="policy-lang" lang="en" data-policy-lang="en" hidden>
+      <div class="section-label"><span>DOCUMENTS</span><span class="label-line"></span></div>
+      <h1>Privacy policy</h1>
+      <p class="updated">Effective from 1 December 2026</p>
+      <p>This policy explains what information sole proprietor GYG ACADEMY (“we”) receives through this website, why it is needed and how it is handled. Addresses: 51 Zholdasbekov St., Shymkent; 25 Tole Bi St., Saryagash. E-mail: <a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a>. Processing is carried out in accordance with Law of the Republic of Kazakhstan No. 94-V of 21 May 2013 “On Personal Data and Their Protection”.</p>
+      <h2>1. What data we receive</h2>
+      <p>The website has no forms for entering data. You contact us directly — via WhatsApp, by phone or by e-mail.</p>
+      <p>When you message us on WhatsApp, call us or send an e-mail, we see your phone number or e-mail address and the content of the conversation.</p>
+      <h2>2. Why we use it</h2>
+      <p>To answer your inquiry: to get in touch, clarify your task and discuss a possible way of working together. We do not use this data for mailings and do not share it for advertising.</p>
+      <h2>3. Who else takes part in processing</h2>
+      <ul>
+        <li><strong>WhatsApp</strong> — if you choose to contact us through the messenger, the conversation is subject to WhatsApp’s terms.</li>
+        <li>The website loads fonts from Google Fonts, images from Unsplash and Pexels, and maps from OpenStreetMap. Like any website, these services see the technical data of the browser request (for example, the IP address).</li>
+      </ul>
+      <h2>4. Files in your browser</h2>
+      <p>The website does not use advertising or analytics cookies. Your browser stores only the language you chose, so that the site opens in it on your next visit. You can delete this record in your browser settings.</p>
+      <p>To show the site in a suitable language on your first visit, the browser asks the GeoJS service (get.geojs.io) once for your country code based on your IP address. We do not receive or store your IP address; the country code is kept only in your browser until the tab is closed. If you choose a language yourself, the site remembers your choice.</p>
+      <h2>5. How long we keep data</h2>
+      <p>As long as needed to answer your inquiry and, if we agree to work together, for the duration of our cooperation and the periods required by law. After that the data is deleted.</p>
+      <h2>6. Your rights</h2>
+      <p>You can find out what data we hold about you, ask us to correct or delete it, and withdraw your consent to processing. To do so, call us at <a href="tel:+77075885577">+7 (707) 588-55-77</a>, <a href="tel:+77778666050">+7 (777) 866-60-50</a> or write to <a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a>.</p>
+      <h2>7. Changes to this policy</h2>
+      <p>If the policy changes, the new version will appear on this page with a new date.</p>
+      <a class="button button-primary policy-back" href="./?lang=en">Back to home</a>
+      </article>
     </div>
   </main>
+  <script>
+    (() => {
+      const LANGS = ['ru', 'kk', 'en'];
+      const CTA = { ru: 'Оставить заявку', kk: 'Өтінім қалдыру', en: 'Send an inquiry' };
+      const TITLE = { ru: 'Политика конфиденциальности — GYG ACADEMY', kk: 'Құпиялылық саясаты — GYG ACADEMY', en: 'Privacy policy — GYG ACADEMY' };
+      const HOME = { ru: './', kk: './?lang=kk', en: './?lang=en' };
+      const RU_COUNTRIES = ['KZ', 'RU', 'BY', 'UA', 'AM', 'AZ', 'GE', 'MD', 'TM', 'UZ', 'KG', 'TJ'];
+      const read = (store, key) => { try { return store.getItem(key); } catch (_) { return null; } };
+      const show = (lang) => {
+        document.documentElement.lang = lang;
+        document.title = TITLE[lang];
+        document.querySelectorAll('[data-policy-lang]').forEach((el) => { el.hidden = el.dataset.policyLang !== lang; });
+        document.querySelectorAll('[data-policy-set]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.policySet === lang)));
+        const cta = document.querySelector('.policy-cta');
+        cta.textContent = CTA[lang];
+        cta.href = HOME[lang] + (lang === 'ru' ? '#contact' : '#contact');
+        document.querySelector('.header .brand').href = HOME[lang];
+        const url = new URL(location.href);
+        if (lang === 'ru') url.searchParams.delete('lang'); else url.searchParams.set('lang', lang);
+        history.replaceState(null, '', url);
+      };
+      const asked = new URLSearchParams(location.search).get('lang');
+      const country = read(sessionStorage, 'gyg-country');
+      const lang = [asked, read(localStorage, 'gyg-language-choice'), country && (RU_COUNTRIES.includes(country) ? 'ru' : 'en')].find((l) => LANGS.includes(l)) || 'ru';
+      document.querySelectorAll('[data-policy-set]').forEach((b) => b.addEventListener('click', () => {
+        try { localStorage.setItem('gyg-language-choice', b.dataset.policySet); } catch (_) { /* storage may be unavailable */ }
+        show(b.dataset.policySet);
+      }));
+      show(lang);
+    })();
+  </script>
 </body>
 </html>
