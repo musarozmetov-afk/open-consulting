@@ -1575,3 +1575,38 @@ h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !impo
 @media (min-width: 1101px) { #advantages > .container { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: 64px; } }
 #advantages .section-heading > p { width: auto !important; max-width: 440px !important; flex: none !important; }
 #advantages .section-heading h2 { font-size: clamp(32px, 3.1vw, 44px); line-height: 1.12; }
+
+/* ===== Contacts, new design (like Stripe's contact page): heading, three plain cards — one per way to reach us,
+   each with one action — then both offices side by side, each with its own map. Light, hairline borders, no dark panel. ===== */
+.ct-head { max-width: 720px; }
+.ct-head h2 { margin: 18px 0 14px; color: var(--blue-900); }
+.ct-head p { margin: 0; color: var(--text); font-size: 17px; line-height: 1.7; }
+.ct-head p strong { color: var(--blue-900); }
+.ct-ways { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
+.ct-way { display: flex; flex-direction: column; padding: 28px; border: 1px solid rgba(10, 31, 68, .1); border-radius: 16px; background: #fff; }
+.ct-icon { display: grid; width: 44px; height: 44px; place-items: center; border-radius: 12px; background: var(--blue-soft); color: var(--blue-900); }
+.ct-icon svg { width: 21px; height: 21px; }
+.ct-icon-wa { background: #E7F8EE; color: #1FA855; }
+.ct-way h3 { margin: 20px 0 8px; color: var(--blue-900); font-size: 20px; }
+.ct-way p { flex: 1; margin: 0 0 22px; color: var(--text); font-size: 15px; line-height: 1.6; }
+.ct-action { align-self: flex-start; }
+.ct-values { display: grid; gap: 6px; }
+.ct-values a { color: var(--blue-900); font-size: 18px; font-weight: 600; overflow-wrap: anywhere; }
+.ct-values a:hover { color: var(--blue); }
+.ct-offices-title { margin: 56px 0 18px; color: var(--blue-900); font-size: 22px; }
+.ct-offices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.ct-office { overflow: hidden; border: 1px solid rgba(10, 31, 68, .1); border-radius: 16px; background: #fff; }
+.ct-map iframe { display: block; width: 100%; height: 240px; border: 0; }
+.ct-office-body { display: flex; align-items: flex-start; gap: 14px; padding: 20px 22px 22px; }
+.ct-icon-small { flex: 0 0 auto; width: 40px; height: 40px; }
+.ct-office-body small { display: block; color: var(--muted); font-size: 13px; font-weight: 600; }
+.ct-office-body address { margin: 2px 0 8px; color: var(--blue-900); font-size: 17px; font-style: normal; font-weight: 600; }
+.ct-link { color: var(--blue); font-size: 14px; font-weight: 600; }
+.ct-link:hover { color: var(--blue-900); }
+@media (max-width: 960px) { .ct-ways { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) {
+  .ct-offices { grid-template-columns: minmax(0, 1fr); }
+  .ct-way { padding: 22px; }
+  .ct-map iframe { height: 200px; }
+  .ct-offices-title { margin-top: 40px; }
+}
