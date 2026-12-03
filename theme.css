@@ -1633,3 +1633,9 @@ h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !impo
 .header .nav-cta { display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 18px 0 6px; border-radius: 12px; background: var(--yellow); color: var(--blue-900); font-size: 14px; font-weight: 600; box-shadow: none; }
 .header .nav-cta:hover { background: var(--yellow-2); color: var(--blue-900); }
 .header .nav-cta .nav-cta-icon { box-sizing: content-box; width: 18px; height: 18px; padding: 7px; border-radius: 9px; background: #fff; color: #1FA855; }
+
+/* Header WhatsApp button, new look: WhatsApp's own green, white logo and white text, no yellow, no square. */
+.header .nav-cta { gap: 8px; height: 42px; padding: 0 18px 0 14px; border: 0; border-radius: 10px; background: #128C7E; color: #fff; font-size: 14px; font-weight: 600; letter-spacing: 0; }
+.header .nav-cta:hover, .header .nav-cta:focus-visible { background: #0E7468; color: #fff; }
+.header .nav-cta .nav-cta-icon { width: 20px; height: 20px; padding: 0; border-radius: 0; background: none; color: #fff; }
+.header .nav-cta:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
