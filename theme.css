@@ -1479,3 +1479,19 @@ h1, h2, h3 { overflow-wrap: break-word; }
 
 /* Footer column titles («Навигация», «Контакты») in the site's yellow. */
 .footer .footer-title { color: var(--yellow); }
+
+/* ===== Motion, new version =====
+   No yellow lines appear anywhere: the underline drawn under heading words, the line drawn over the steps and the
+   yellow strip on card hover are gone. Instead every block softly fades in and settles from 98% size;
+   cards on hover only get a deeper shadow. */
+.section h2 span::after, .visible h2 span::after, h2.visible span::after { content: none !important; }
+.steps::before, .steps.drawn::before { content: none !important; }
+.svc-card:hover, .svc-card:focus-visible, .adv-card:hover, .offer-card:hover, .benefit-card:hover, .service-card:hover {
+  transform: none !important; box-shadow: 0 26px 54px -28px rgba(10, 31, 68, .55) !important;
+}
+.service-card::before { content: none !important; }
+.js .reveal { opacity: 0; transform: scale(.98); transition: opacity .7s ease-out, transform .7s ease-out !important; }
+.js .reveal.visible { opacity: 1; transform: none; transition-delay: calc(var(--i, 0) * 80ms); }
+@media (prefers-reduced-motion: reduce) { .js .reveal, .js .reveal.visible { opacity: 1; transform: none; transition: none !important; } }
+/* Cards inside a sideways-scrolling row are visible straight away (they may never enter the screen vertically). */
+@media (max-width: 860px) { .js .offer-grid .reveal { opacity: 1; transform: none; } }
