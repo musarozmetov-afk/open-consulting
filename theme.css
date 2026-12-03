@@ -1410,3 +1410,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
   background-repeat: repeat;
   background-position: center top;
 }
+
+/* «О компании»: clean white background without the ornament, so the long paragraphs read easily. */
+#about { background-color: #fff; background-image: none; }
