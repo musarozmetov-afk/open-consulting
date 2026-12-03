@@ -1495,3 +1495,13 @@ h1, h2, h3 { overflow-wrap: break-word; }
 @media (prefers-reduced-motion: reduce) { .js .reveal, .js .reveal.visible { opacity: 1; transform: none; transition: none !important; } }
 /* Cards inside a sideways-scrolling row are visible straight away (they may never enter the screen vertically). */
 @media (max-width: 860px) { .js .offer-grid .reveal { opacity: 1; transform: none; } }
+
+/* Language switcher, plain: three text links «RU | KZ | EN» with thin dividers; the current one is dark and underlined.
+   No pill, no filled button. */
+.language-switcher.lang-seg { height: auto; gap: 0; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.language-switcher.lang-seg button { min-width: 0; height: auto; padding: 4px 10px; border: 0; border-radius: 0; background: none !important; color: var(--muted); font: 600 13px/1.2 var(--font); letter-spacing: .04em; text-decoration: none; }
+.language-switcher.lang-seg button + button { border-left: 1px solid var(--line); }
+.language-switcher.lang-seg button:hover:not([aria-pressed="true"]) { color: var(--blue-900); background: none; }
+.language-switcher.lang-seg button[aria-pressed="true"] { color: var(--blue-900); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.language-switcher.lang-seg button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+@media (max-width: 420px) { .language-switcher.lang-seg button { padding: 4px 7px; font-size: 12px; } }
