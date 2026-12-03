@@ -611,3 +611,13 @@ keepDashWithWord();
   document.addEventListener('site-language-change', () => setTimeout(run, 0));
   run();
 })();
+
+// Contacts: pick an office — its address (left) and its map (right) switch together.
+(() => {
+  const tabs = [...document.querySelectorAll('.cx-tab')];
+  const show = (index) => {
+    tabs.forEach((tab) => tab.setAttribute('aria-pressed', String(tab.dataset.office === index)));
+    document.querySelectorAll('[data-office-panel]').forEach((panel) => { panel.hidden = panel.dataset.officePanel !== index; });
+  };
+  tabs.forEach((tab) => tab.addEventListener('click', () => show(tab.dataset.office)));
+})();

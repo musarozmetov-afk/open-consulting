@@ -556,6 +556,7 @@
     "Обсудить формат": { en: "Discuss this format", kk: "Форматты талқылау" },
     "Что входит": { en: "What is included", kk: "Құрамына кіреді" },
     "Всё в одном договоре": { en: "All in one contract", kk: "Барлығы бір шартта" },
+    "Маршрут в 2ГИС": { en: "Route in 2GIS", kk: "2ГИС-те бағыт" },
     "Отправляем заявку…": { en: "Sending your inquiry…", kk: "Өтінім жіберілуде…" },
     "Спасибо! Заявка отправлена. Мы свяжемся с вами.": { en: "Thank you! Your inquiry has been sent. We will be in touch.", kk: "Рақмет! Өтінім жіберілді. Сізбен хабарласамыз." },
     "Форма пока не подключена. Добавьте endpoint Formspree в form-config.js.": { en: "The form is not connected yet. Add the Formspree endpoint in form-config.js.", kk: "Форма әлі қосылмаған. form-config.js файлына Formspree endpoint мекенжайын қосыңыз." },
