@@ -1773,3 +1773,14 @@ html { scroll-behavior: auto !important; }
   .plans .plan { padding: 24px 20px 26px; }
   .plans .plan h3 { font-size: 21px; }
 }
+
+/* «Обсудить формат»: symmetric padding (an old link style added 14px on top only, pushing the text down). */
+.plans .plan .button { height: 52px; margin: 0; padding: 0 24px; border-top-width: 1.5px; line-height: 1; }
+.plans .plan .button.button-primary { border: 0; }
+/* Desktop: the three formats share row lines, so titles, «Подходит, если…», buttons and lists line up across columns. */
+@media (min-width: 981px) {
+  .offer-grid.plans { grid-template-rows: repeat(7, auto); row-gap: 0; }
+  .plans .plan { display: grid; grid-template-rows: subgrid; grid-row: span 7; align-content: start; }
+  .plans .plan .plan-fit { align-self: stretch; }
+  .plans .plan .button { align-self: start; }
+}
