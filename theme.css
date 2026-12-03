@@ -1877,3 +1877,6 @@ html { scroll-behavior: auto !important; }
 .ct2-office-map .cx-map { position: static; inset: auto; }
 .ct2-office-map .cx-map[hidden] { display: none; }
 .ct2-office-map .cx-map iframe { min-height: 0; }
+/* «Или свяжитесь напрямую»: a larger heading; phones, email and WhatsApp in regular weight. */
+.ct2-side-title { font-size: 18px; }
+.ct2-line strong { font-weight: 400; }
