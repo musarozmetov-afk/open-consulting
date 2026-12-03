@@ -348,8 +348,16 @@ SERVICES = [
     },
 ]
 
-TITLE_SUFFIX = " — GYG ACADEMY"
-MARK = ('<img class="brand-logo-icon" src="../assets/gyg-academy-symbol.png" alt="" width="38" height="38" style="object-fit:contain"><span class="brand-name"><span class="brand-open">GYG Academy</span></span>')
+TITLE_SUFFIX = " — GYG Academy"
+# Where the service is offered, added to the page title (ru, en, kk); licence and foreign-investor work is nationwide.
+PLACE = {"default": (" в Шымкенте", " in Shymkent", " Шымкентте"),
+         "mfo-license": (" в Казахстане", " in Kazakhstan", " Қазақстанда"),
+         "foreign-investor": (" в Казахстане", " in Kazakhstan", " Қазақстанда")}
+SITE = "https://musarozmetov-afk.github.io/open-consulting/"
+def page_title(service, lang=0):
+    place = PLACE.get(service["slug"], PLACE["default"])[lang]
+    return service["name"][lang] + place + TITLE_SUFFIX
+MARK = ('<img class="brand-logo-icon" src="../assets/gyg-academy-symbol-76.png" alt="" width="38" height="38" style="object-fit:contain"><span class="brand-name"><span class="brand-open">GYG Academy</span></span>')
 
 
 def e(value):
@@ -407,12 +415,14 @@ def page(service, others, v):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F2FAFF">
   <meta name="description" content="{e(lead)}">
-  <meta property="og:title" content="{e(name + TITLE_SUFFIX)}">
+  <meta property="og:title" content="{e(page_title(service))}">
   <meta property="og:description" content="{e(lead)}">
   <meta property="og:type" content="website">
   <meta property="og:image" content="{PHOTO.format(photo, 1200, 630)}">
-  <title>{e(name + TITLE_SUFFIX)}</title>
-  <link rel="icon" href="../assets/gyg-academy-symbol.png" type="image/png">
+  <title>{e(page_title(service))}</title>
+  <link rel="canonical" href="{SITE}services/{slug}.html">
+  <link rel="icon" href="../assets/gyg-academy-symbol-76.png" type="image/png">
+  <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": name, "description": lead, "url": SITE + "services/" + slug + ".html", "provider": {"@id": SITE + "#organization"}, "areaServed": {"@type": "Country", "name": "Kazakhstan"}}, ensure_ascii=False)}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   {fonts}
@@ -511,8 +521,7 @@ def translations():
     for service in SERVICES:
         for key in ("alt", "name", "lead"):
             add(service[key])
-        ru, en, kk = service["name"]
-        add((ru + TITLE_SUFFIX, en + TITLE_SUFFIX, kk + TITLE_SUFFIX))
+        add((page_title(service, 0), page_title(service, 1), page_title(service, 2)))
         for group in ("about", "tasks", "benefits", "included"):
             for item in service[group]:
                 add(item)

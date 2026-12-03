@@ -1,5 +1,9 @@
 (() => {
   const translations = {
+    "Бухгалтерский и налоговый учёт для ТОО и ИП": { en: "Accounting and tax for LLPs and sole proprietors", kk: "ЖШС мен ЖК-ға арналған бухгалтерлік және салықтық есеп" },
+    "Консалтинговая компания из Шымкента": { en: "A consulting company from Shymkent", kk: "Шымкенттегі консалтингтік компания" },
+    "Что вы получаете": { en: "What you get", kk: "Сіз не аласыз" },
+    "Наверх": { en: "Back to top", kk: "Жоғарыға" },
     "GYG ACADEMY — решения для бизнеса в Казахстане": { en: "GYG ACADEMY — business solutions in Kazakhstan", kk: "GYG ACADEMY — Қазақстандағы бизнес шешімдері" },
     "GYG ACADEMY — профессиональные решения для бизнеса": { en: "GYG ACADEMY — professional business solutions", kk: "GYG ACADEMY — бизнеске арналған кәсіби шешімдер" },
     "Профессиональные решения для бизнеса": { en: "Professional business solutions", kk: "Бизнеске арналған кәсіби шешімдер" },
@@ -349,7 +353,7 @@
     "Всегда на связи": { en: "Always in touch", kk: "Әрқашан байланыста" },
     "WhatsApp, телефон и почта. Общаемся на русском и казахском языках.": { en: "WhatsApp, phone and e-mail. We speak Russian and Kazakh.", kk: "WhatsApp, телефон және пошта. Орыс және қазақ тілдерінде сөйлесеміз." },
     "GYG ACADEMY — бухгалтерский и налоговый учёт, кадровое делопроизводство, финансовая отчётность и бизнес-консалтинг для компаний и ИП в Казахстане.": { en: "GYG ACADEMY — accounting and tax, HR administration, financial reporting and business consulting for companies and sole proprietors in Kazakhstan.", kk: "GYG ACADEMY — Қазақстандағы компаниялар мен ЖК үшін бухгалтерлік және салықтық есеп, кадрлық іс жүргізу, қаржылық есептілік және бизнес-консалтинг." },
-    "GYG ACADEMY — учёт, налоги и отчётность для бизнеса": { en: "GYG ACADEMY — accounting, tax and reporting for business", kk: "GYG ACADEMY — бизнеске арналған есеп, салық және есептілік" },
+    "GYG Academy — учёт, налоги и отчётность для бизнеса": { en: "GYG Academy — accounting, tax and reporting for business", kk: "GYG Academy — бизнеске арналған есеп, салық және есептілік" },
     "Ведём учёт, налоги, кадры и финансовую отчётность компаний и ИП в Казахстане — точно и в срок.": { en: "We handle accounting, tax, HR and financial reporting for companies and sole proprietors in Kazakhstan — accurately and on time.", kk: "Қазақстандағы компаниялар мен ЖК-ның есебін, салығын, кадрларын және қаржылық есептілігін жүргіземіз — нақты әрі уақытында." },
     "GYG ACADEMY — бухгалтерия и налоги для бизнеса в Казахстане": { en: "GYG ACADEMY — accounting and tax for business in Kazakhstan", kk: "GYG ACADEMY — Қазақстандағы бизнеске арналған бухгалтерия және салық" },
     "Финансовый порядок": { en: "Financial clarity", kk: "Қаржылық тәртіп —" },
@@ -560,6 +564,7 @@
     "Выберите тему — откроется WhatsApp с готовым сообщением.": { en: "Pick a topic and WhatsApp opens with a ready message.", kk: "Тақырыпты таңдаңыз — WhatsApp дайын хабарламамен ашылады." },
     "Другой вопрос": { en: "Another question", kk: "Басқа сұрақ" },
     "Или свяжитесь напрямую": { en: "Or contact us directly", kk: "Немесе тікелей хабарласыңыз" },
+    "Бухгалтерия и налоги для ТОО и ИП в Шымкенте — GYG Academy": { en: "Accounting and tax for LLPs and sole proprietors in Shymkent — GYG Academy", kk: "Шымкенттегі ЖШС мен ЖК-ға бухгалтерия және салық — GYG Academy" },
     "Отправляем заявку…": { en: "Sending your inquiry…", kk: "Өтінім жіберілуде…" },
     "Спасибо! Заявка отправлена. Мы свяжемся с вами.": { en: "Thank you! Your inquiry has been sent. We will be in touch.", kk: "Рақмет! Өтінім жіберілді. Сізбен хабарласамыз." },
     "Форма пока не подключена. Добавьте endpoint Formspree в form-config.js.": { en: "The form is not connected yet. Add the Formspree endpoint in form-config.js.", kk: "Форма әлі қосылмаған. form-config.js файлына Formspree endpoint мекенжайын қосыңыз." },
