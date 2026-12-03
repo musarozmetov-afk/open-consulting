@@ -1686,3 +1686,25 @@ html { scroll-behavior: auto !important; }
 /* Contact links white; only the «Контакты» heading stays yellow. Hover turns them yellow. */
 .svc-cta-inner .svc-contacts a { color: #fff !important; }
 .svc-cta-inner .svc-contacts a:hover { color: var(--yellow) !important; }
+
+/* ===== «Почему именно мы» as a comparison: left — how it usually goes (grey, ✕), right — how it is with GYG Academy
+   (white, yellow icon, bold). One row per reason, so the difference reads at a glance. ===== */
+#advantages .adv-cols-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 0; margin: 0 0 10px; padding: 0 4px; }
+#advantages .adv-cols-head span { color: rgba(255, 255, 255, .75); font-size: 14px; font-weight: 600; }
+#advantages .adv-cols-head span:last-child { padding-left: 28px; color: var(--yellow); }
+#advantages .adv-grid { display: grid; grid-template-columns: minmax(0, 1fr) !important; gap: 10px; }
+#advantages .adv-card { display: grid !important; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: stretch; padding: 0 !important; overflow: hidden; border-radius: 14px; background: #fff !important; }
+#advantages .adv-before { display: flex; align-items: center; gap: 12px; margin: 0; padding: 22px 24px; background: #EEF2F8; color: #5B6B85 !important; font-size: 16px !important; line-height: 1.45 !important; }
+#advantages .adv-x { display: grid; flex: 0 0 auto; width: 26px; height: 26px; place-items: center; border-radius: 50%; background: #DDE3EE; color: #7A879C; font-size: 12px; font-weight: 700; }
+#advantages .adv-after { display: grid; grid-template-columns: 44px minmax(0, 1fr); column-gap: 16px; align-items: center; padding: 20px 28px; }
+#advantages .adv-after .adv-icon { grid-row: span 2; width: 44px; height: 44px; margin: 0; }
+#advantages .adv-after h3 { margin: 0 0 4px; font-size: 19px; }
+#advantages .adv-after p { margin: 0; font-size: 15px; }
+@media (max-width: 760px) {
+  #advantages .adv-cols-head { display: none; }
+  #advantages .adv-card { grid-template-columns: minmax(0, 1fr); }
+  #advantages .adv-before { padding: 12px 18px; font-size: 14px !important; }
+  #advantages .adv-before::before { content: none; }
+  #advantages .adv-after { padding: 16px 18px 18px; column-gap: 14px; }
+  #advantages .adv-after h3 { font-size: 17px; }
+}
