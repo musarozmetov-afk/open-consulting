@@ -516,8 +516,7 @@ form.addEventListener('submit', async (event) => {
 document.querySelectorAll('a[href="#top"]').forEach((link) => {
   link.addEventListener('click', (event) => {
     event.preventDefault();
-    const smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+    window.scrollTo({ top: 0, behavior: 'auto' }); // jump, no scrolling animation
     if (location.hash) history.replaceState(history.state, '', location.pathname + location.search);
   });
 });

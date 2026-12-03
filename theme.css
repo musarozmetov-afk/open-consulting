@@ -1668,3 +1668,6 @@ h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !impo
 @media (max-width: 1100px) { .header .nav-cta { display: none !important; } }
 /* Privacy page has no menu, so its button keeps showing on tablets. */
 @media (min-width: 561px) and (max-width: 1100px) { .header .nav-cta.policy-cta { display: inline-flex !important; } }
+
+/* Menu links jump straight to their section — no scrolling animation. */
+html { scroll-behavior: auto !important; }
