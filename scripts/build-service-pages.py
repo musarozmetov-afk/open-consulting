@@ -57,7 +57,7 @@ PHOTO = "https://images.unsplash.com/photo-{}?auto=format&fit=crop&q=80&w={}&h={
 SERVICES = [
     {
         "slug": "accounting",
-        "photo": "1772588627373-729b0f47e5bb",
+        "photo": "1554224155-6726b3ff858f",
         "alt": T("Специалист проверяет документы и расчёты на калькуляторе", "A specialist checks documents and calculations", "Маман құжаттар мен есептеулерді тексеруде"),
         "name": T("Бухгалтерский учёт", "Accounting", "Бухгалтерлік есеп"),
         "lead": T("Ведём учёт по первичным документам, закрываем периоды и сдаём отчётность без опозданий.", "We keep the books from source documents, close periods and file reports on time.", "Бастапқы құжаттар бойынша есеп жүргізіп, кезеңдерді жабамыз және есептілікті кешіктірмей тапсырамыз."),
@@ -93,7 +93,7 @@ SERVICES = [
     },
     {
         "slug": "tax",
-        "photo": "1709880945165-d2208c6ad2ec",
+        "photo": "1586486855514-8c633cc6fd38",
         "alt": T("Калькулятор и ноутбук на рабочем столе бухгалтера", "A calculator and laptop on an accountant's desk", "Бухгалтер үстеліндегі калькулятор мен ноутбук"),
         "name": T("Налоговое сопровождение", "Tax support", "Салықтық сүйемелдеу"),
         "lead": T("Рассчитываем налоги, готовим декларации и сопровождаем компанию во взаимодействии с налоговыми органами.", "We calculate taxes, prepare returns and support your company in dealings with the tax authorities.", "Салықтарды есептеп, декларациялар дайындаймыз және компанияны салық органдарымен қарым-қатынаста сүйемелдейміз."),
@@ -131,7 +131,7 @@ SERVICES = [
     },
     {
         "slug": "hr",
-        "photo": "1758520144427-ddb02ac74e9d",
+        "photo": "1521791136064-7986c2920216",
         "alt": T("Рукопожатие на встрече с сотрудником", "A handshake at a meeting with an employee", "Қызметкермен кездесудегі қол алысу"),
         "name": T("Кадровое делопроизводство", "HR administration", "Кадрлық іс жүргізу"),
         "lead": T("Оформляем приём, перевод и увольнение сотрудников и ведём кадровые документы по Трудовому кодексу РК.", "We handle hiring, transfers and dismissals and keep HR records in line with the Labour Code of Kazakhstan.", "Қызметкерлерді қабылдауды, ауыстыруды және жұмыстан босатуды рәсімдеп, кадрлық құжаттарды ҚР Еңбек кодексіне сәйкес жүргіземіз."),
@@ -314,7 +314,7 @@ SERVICES = [
     },
     {
         "slug": "foreign-investor",
-        "photo": "1556761175-5973dc0f32e7",
+        "photo": "1542744173-8e7e53415bb0",
         "alt": T("Деловая встреча с иностранным партнёром", "Business meeting with a foreign partner", "Шетелдік серіктеспен іскерлік кездесу"),
         "name": T("Компания для иностранного инвестора", "Company for a foreign investor", "Шетелдік инвесторға арналған компания"),
         "lead": T("Готовим компанию для иностранного инвестора под ключ — от регистрации и счёта в банке до учёта и налогов.", "We set up a turnkey company for foreign investors — from registration and a bank account to accounting and tax.", "Шетелдік инвесторға компанияны толық дайындаймыз — тіркеу мен банк шотынан бастап есеп пен салыққа дейін."),

@@ -1733,3 +1733,8 @@ html { scroll-behavior: auto !important; }
   .why-stat span { font-size: 17px; }
   .why-list { grid-template-columns: minmax(0, 1fr); gap: 18px; }
 }
+
+/* Header WhatsApp button, outline: no fill, a thin dark-blue frame, green WhatsApp logo, dark text. */
+.header .nav-cta { height: 42px; padding: 0 16px 0 12px; border: 1.5px solid var(--blue-900) !important; border-radius: 10px; background: transparent !important; color: var(--blue-900) !important; }
+.header .nav-cta:hover, .header .nav-cta:focus-visible { background: var(--blue-soft) !important; color: var(--blue-900) !important; }
+.header .nav-cta .nav-cta-icon { color: #1FA855 !important; }
