@@ -1610,3 +1610,21 @@ h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !impo
   .ct-map iframe { height: 200px; }
   .ct-offices-title { margin-top: 40px; }
 }
+
+/* Contacts: offices again chosen with two tabs above one map. */
+.ct-offices.ct-offices-tabs { display: block; max-width: none; }
+.ct-tabs { display: inline-grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; margin-bottom: 14px; padding: 6px; border: 1px solid rgba(10, 31, 68, .1); border-radius: 14px; background: #fff; }
+.ct-tabs .office-tab { min-width: 180px; padding: 10px 16px; border: 0; border-radius: 10px; background: transparent; color: var(--blue-900); cursor: pointer; font: inherit; text-align: left; }
+.ct-tabs .office-tab strong { display: block; font-size: 16px; font-weight: 600; }
+.ct-tabs .office-tab small { display: block; color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.ct-tabs .office-tab[aria-selected="true"] { background: var(--blue-900); color: #fff; box-shadow: none; }
+.ct-tabs .office-tab[aria-selected="true"] small { color: rgba(255, 255, 255, .8); }
+.ct-tabs .office-tab:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.ct-offices-tabs .office-pane { display: block; margin: 0; }
+.ct-offices-tabs .office-pane[hidden] { display: none; }
+.ct-offices-tabs .ct-map iframe { height: 360px; }
+@media (max-width: 760px) {
+  .ct-tabs { display: grid; width: 100%; }
+  .ct-tabs .office-tab { min-width: 0; }
+  .ct-offices-tabs .ct-map iframe { height: 260px; }
+}
