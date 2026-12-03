@@ -1402,3 +1402,11 @@ h1, h2, h3 { overflow-wrap: break-word; }
 
 /* Header menu: no yellow underline under the current item. */
 .header .nav a::after { content: none !important; }
+
+/* Light sections: white/pale background with a faint grey Kazakh ою (қошқар мүйіз) ornament. */
+#about, #services, #offers, #faq, #contact, .svc-section, .policy {
+  background-image: url("assets/oyu-pattern.svg");
+  background-size: 220px 220px;
+  background-repeat: repeat;
+  background-position: center top;
+}

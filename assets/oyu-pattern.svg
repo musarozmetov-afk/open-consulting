@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Kazakh ою: four pairs of қошқар мүйіз (ram's horns) around a diamond. Drawn for GYG Academy, light grey, tiles seamlessly. -->
+  <defs>
+    <g id="h">
+      <path d="M0 -9 V-20 C0 -31 -11 -37 -18 -32 C-24 -28 -22 -19 -15 -19 C-10 -19 -9 -25 -13 -26"/>
+      <path d="M0 -20 C0 -31 11 -37 18 -32 C24 -28 22 -19 15 -19 C10 -19 9 -25 13 -26"/>
+    </g>
+    <g id="o" fill="none" stroke="#DCE0E7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <use xlink:href="#h" href="#h"/>
+      <use xlink:href="#h" href="#h" transform="rotate(90)"/>
+      <use xlink:href="#h" href="#h" transform="rotate(180)"/>
+      <use xlink:href="#h" href="#h" transform="rotate(270)"/>
+      <path d="M0 -9 L9 0 L0 9 L-9 0 Z"/>
+      <path d="M0 -3.5 L3.5 0 L0 3.5 L-3.5 0 Z"/>
+    </g>
+    <g id="s" fill="none" stroke="#DCE0E7" stroke-width="1.5" stroke-linejoin="round">
+      <path d="M0 -6 L6 0 L0 6 L-6 0 Z"/>
+    </g>
+  </defs>
+  <use xlink:href="#o" href="#o" x="50" y="50"/>
+  <use xlink:href="#o" href="#o" x="150" y="150"/>
+  <use xlink:href="#s" href="#s" x="150" y="50"/>
+  <use xlink:href="#s" href="#s" x="50" y="150"/>
+</svg>
