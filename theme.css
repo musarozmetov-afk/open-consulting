@@ -1476,3 +1476,6 @@ h1, h2, h3 { overflow-wrap: break-word; }
 /* Panels: sky blue flowing into dark blue (same gradient everywhere). */
 :root { --sky-to-navy: linear-gradient(135deg, #2671AF 0%, #1A4F86 45%, #0A1F44 100%); }
 #about .intro-grid, .svc-card, #advantages, .advantages, #process, .process, .contact-info, .footer, .svc-cta-inner { background: var(--sky-to-navy); }
+
+/* Footer column titles («Навигация», «Контакты») in the site's yellow. */
+.footer .footer-title { color: var(--yellow); }
