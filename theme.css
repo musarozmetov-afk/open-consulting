@@ -1448,3 +1448,9 @@ h1, h2, h3 { overflow-wrap: break-word; }
 }
 .footer .footer-col .footer-cta span { color: inherit; font-weight: inherit; }
 .footer .footer-col a:hover { color: #fff; }
+
+/* One dark blue everywhere: «Почему именно мы» and «Этапы» lose their gradient and glows and use the same
+   solid #0A1F44 as «О компании», the service cards, contacts and the footer. */
+#advantages, .advantages { background: var(--blue-900); }
+.advantages::before, .advantages::after { content: none; }
+#process, .process { background: var(--blue-900); }
