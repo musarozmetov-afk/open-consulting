@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="theme.css?v=20261203-1042">
+  <link rel="stylesheet" href="theme.css?v=20261203-1050">
   <style>
     .policy { padding: 64px 0 96px; background: var(--paper); }
     .policy-body { max-width: 760px; }
@@ -33,7 +33,7 @@
       <a class="brand" href="./" aria-label="GYG ACADEMY — на главную">
         <img class="brand-logo-icon" src="assets/gyg-academy-symbol.png" alt="" width="38" height="38" style="object-fit:contain"><span class="brand-name"><span class="brand-open">GYG Academy</span></span>
       </a>
-      <a class="nav-cta policy-cta" href="./#contact">Оставить заявку</a>
+      <a class="nav-cta policy-cta" href="./#contact">Связаться с нами</a>
       <div class="language-switcher lang-seg" role="group" aria-label="Язык · Тіл · Language"><button type="button" data-policy-set="ru" lang="ru" aria-pressed="true" aria-label="Русский (RU)" title="Русский">RU</button><button type="button" data-policy-set="kk" lang="kk" aria-pressed="false" aria-label="Қазақша (KZ)" title="Қазақша">KZ</button><button type="button" data-policy-set="en" lang="en" aria-pressed="false" aria-label="English (EN)" title="English">EN</button></div>
     </div>
   </header>
@@ -123,7 +123,7 @@
   <script>
     (() => {
       const LANGS = ['ru', 'kk', 'en'];
-      const CTA = { ru: 'Оставить заявку', kk: 'Өтінім қалдыру', en: 'Send an inquiry' };
+      const CTA = { ru: 'Связаться с нами', kk: 'Бізбен байланысу', en: 'Contact us' };
       const TITLE = { ru: 'Политика конфиденциальности — GYG ACADEMY', kk: 'Құпиялылық саясаты — GYG ACADEMY', en: 'Privacy policy — GYG ACADEMY' };
       const HOME = { ru: './', kk: './?lang=kk', en: './?lang=en' };
       const RU_COUNTRIES = ['KZ', 'RU', 'BY', 'UA', 'AM', 'AZ', 'GE', 'MD', 'TM', 'UZ', 'KG', 'TJ'];
@@ -135,7 +135,7 @@
         document.querySelectorAll('[data-policy-set]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.policySet === lang)));
         const cta = document.querySelector('.policy-cta');
         cta.textContent = CTA[lang];
-        cta.href = HOME[lang] + (lang === 'ru' ? '#contact' : '#contact');
+        cta.href = `${HOME[lang]}#contact`;
         document.querySelector('.header .brand').href = HOME[lang];
         const url = new URL(location.href);
         if (lang === 'ru') url.searchParams.delete('lang'); else url.searchParams.set('lang', lang);

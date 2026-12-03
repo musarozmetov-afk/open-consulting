@@ -6,7 +6,7 @@ window.OC_EXTRA_TRANSLATIONS = {
     "Услуги": { en: "Services", kk: "Қызметтер" },
     "Все услуги": { en: "All services", kk: "Барлық қызметтер" },
     "УСЛУГА": { en: "SERVICE", kk: "ҚЫЗМЕТ" },
-    "Оставить заявку": { en: "Send an inquiry", kk: "Өтінім қалдыру" },
+    "Написать в WhatsApp": { en: "Message us on WhatsApp", kk: "WhatsApp-қа жазу" },
     "Об услуге": { en: "About the service", kk: "Қызмет туралы" },
     "Какие задачи решает": { en: "What it solves", kk: "Қандай міндеттерді шешеді" },
     "Что вы получаете": { en: "What you get", kk: "Сіз не аласыз" },

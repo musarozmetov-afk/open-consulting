@@ -346,18 +346,22 @@ if (steps) {
   }, { threshold: 0.25 }).observe(steps);
 }
 
-// Highlight the menu item of the section currently on screen.
-const navLinks = [...navigation.querySelectorAll('a[href^="#"]:not(.nav-contact-link)')];
-const sectionObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (!entry.isIntersecting) return;
-    navLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
-  });
-}, { rootMargin: '-45% 0px -50% 0px' });
-navLinks.forEach((link) => {
-  const section = document.querySelector(link.getAttribute('href'));
-  if (section) sectionObserver.observe(section);
-});
+// Highlight the menu item of the section under the upper third of the screen; sections that have
+// no menu item (formats, banner) highlight nothing, and the page bottom belongs to Contacts.
+const navLinks = [...navigation.querySelectorAll('a[href^="#"]')];
+const navSections = [...document.querySelectorAll('main > section')];
+let navTicking = false;
+const updateActiveLink = () => {
+  navTicking = false;
+  const probe = window.innerHeight * 0.35;
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+  const current = atBottom ? navSections[navSections.length - 1]
+    : navSections.find((section) => { const box = section.getBoundingClientRect(); return box.top <= probe && box.bottom > probe; });
+  const id = current && current.id ? `#${current.id}` : '';
+  navLinks.forEach((link) => link.classList.toggle('active', link.getAttribute('href') === id));
+};
+window.addEventListener('scroll', () => { if (!navTicking) { navTicking = true; requestAnimationFrame(updateActiveLink); } }, { passive: true });
+updateActiveLink();
 const yearNode = document.querySelector('#year');
 if (yearNode) yearNode.textContent = new Date().getFullYear();
 

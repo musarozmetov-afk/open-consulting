@@ -25,7 +25,7 @@ L = {
     "services": T("Услуги", "Services", "Қызметтер"),
     "all": T("Все услуги", "All services", "Барлық қызметтер"),
     "eyebrow": T("УСЛУГА", "SERVICE", "ҚЫЗМЕТ"),
-    "request": T("Оставить заявку", "Send an inquiry", "Өтінім қалдыру"),
+    "request": T("Написать в WhatsApp", "Message us on WhatsApp", "WhatsApp-қа жазу"),
     "about": T("Об услуге", "About the service", "Қызмет туралы"),
     "tasks": T("Какие задачи решает", "What it solves", "Қандай міндеттерді шешеді"),
     "benefits": T("Что вы получаете", "What you get", "Сіз не аласыз"),
@@ -429,7 +429,7 @@ def page(service, others, v):
         <a href="../index.html#about">О компании</a><a href="../index.html#services" class="active">Услуги</a><a href="../index.html#advantages">Почему мы</a><a href="../index.html#process">Этапы</a><a href="../index.html#faq">FAQ</a><a href="reporting.html">Финотчётность</a>
         <a class="nav-contact-link" href="../index.html#contact">Контакты <span>↗</span></a>
       </nav>
-      <a class="nav-cta" data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer" data-wa-text="Здравствуйте! Хочу получить консультацию по услуге:" data-wa-topic="{e(name)}">Оставить заявку <span>↗</span></a>
+      <a class="nav-cta" data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp" data-wa-text="Здравствуйте! Хочу получить консультацию по услуге:" data-wa-topic="{e(name)}">WhatsApp <span>↗</span></a>
       <div class="language-switcher lang-seg" data-lang-switcher role="group" aria-label="Язык · Тіл · Language"><button type="button" data-language="ru" lang="ru" aria-pressed="true" aria-label="Русский (RU)" title="Русский">RU</button><button type="button" data-language="kk" lang="kk" aria-pressed="false" aria-label="Қазақша (KZ)" title="Қазақша">KZ</button><button type="button" data-language="en" lang="en" aria-pressed="false" aria-label="English (EN)" title="English">EN</button></div>
     </div>
   </header>

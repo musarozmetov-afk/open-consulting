@@ -1366,3 +1366,36 @@ strong, b { font-weight: 600; }
 /* Long words in headings (e.g. «конфиденциальности») break instead of widening the page on phones. */
 h1, h2, h3 { overflow-wrap: break-word; }
 @media (max-width: 480px) { .policy h1 { font-size: clamp(26px, 8vw, 36px) !important; } }
+
+/* ===== Flow fixes ===== */
+/* One main button colour everywhere: yellow with dark text (service pages used dark blue). */
+.button-primary, .svc-cta-side .button-primary { background: var(--yellow); color: var(--blue-900); }
+.button-primary:hover, .svc-cta-side .button-primary:hover { background: var(--yellow-2); color: var(--blue-900); }
+/* "Контакты" is a normal menu item on desktop. */
+@media (min-width: 861px) {
+  .header .nav .nav-contact-link { display: inline-block; margin: 0; padding: 10px 11px; border: 0; border-radius: 0; background: none; color: inherit; font-weight: inherit; text-align: left; }
+  .header .nav .nav-contact-link span { display: none; }
+}
+@media (min-width: 861px) and (max-width: 1240px) { .header .nav .nav-contact-link { display: inline-block; padding: 8px 8px; } }
+@media (min-width: 861px) and (max-width: 1060px) { .header .nav .nav-contact-link { padding: 8px 6px; } }
+/* Phone: two quick actions (call, WhatsApp); the round chat button would only repeat them and cover text. */
+@media (max-width: 860px) {
+  .mobile-bar { grid-template-columns: repeat(2, 1fr); }
+  .mobile-bar .mobile-bar-primary { background: var(--yellow); color: var(--blue-900); border-color: transparent; }
+  .contact-fab { display: none !important; }
+  /* "Почему выбирают": compact rows instead of six tall cards. */
+  .adv-grid { gap: 10px; }
+  .adv-card { display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; align-items: start; padding: 16px; }
+  .adv-card .adv-icon { grid-row: span 2; width: 40px; height: 40px; margin: 0; border-radius: 12px; }
+  .adv-card .adv-icon .icon { width: 20px; height: 20px; }
+  .adv-card::after { content: none; }
+  .adv-card h3 { margin: 2px 0 4px; font-size: 17px; }
+  .adv-card p { font-size: 14px; line-height: 1.55; }
+}
+/* With "Контакты" in the menu: the yellow header button appears from 1101px; narrow laptops get tighter links. */
+@media (min-width: 861px) and (max-width: 1100px) { .header .nav-cta { display: none; } }
+@media (min-width: 861px) and (max-width: 940px) {
+  .nav-wrap { gap: 8px; }
+  .header .nav a, .header .nav .nav-contact-link { padding: 8px 5px; font-size: 12.5px; }
+  .brand-open { font-size: 17px; }
+}
