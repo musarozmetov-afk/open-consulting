@@ -1454,3 +1454,21 @@ h1, h2, h3 { overflow-wrap: break-word; }
 #advantages, .advantages { background: var(--blue-900); }
 .advantages::before, .advantages::after { content: none; }
 #process, .process { background: var(--blue-900); }
+
+/* Sky blue instead of dark blue for every solid dark panel (not too bright: white text 5.2:1, yellow headings 3.2:1).
+   Photo tints on the first screen and the banner stay as they are. */
+:root { --sky: #2671AF; }
+#about .intro-grid, .svc-card, #advantages, .advantages, #process, .process, .contact-info, .footer, .svc-cta-inner { background: var(--sky); }
+/* softer white text on sky blue is raised so it stays readable */
+.footer .footer-about p, .footer .footer-col a, .footer .footer-col .footer-address, .footer .footer-col .footer-cta { color: rgba(255, 255, 255, .92); }
+.footer-bottom, .footer-bottom a, .footer-bottom span { color: rgba(255, 255, 255, .88); }
+.contact-row-text small, .contact-info > p { color: rgba(255, 255, 255, .9); }
+#about .intro-content > p, #about .intro-aside p, .svc-card .svc-text, .advantages .section-heading > p, .process-heading > p, .process .step p { color: rgba(255, 255, 255, .94); }
+.contact-row { border-top-color: rgba(255, 255, 255, .22); }
+/* On sky blue: body text pure white; small yellow links become white so they stay readable (large yellow headings keep the accent). */
+#about .intro-content > p, #about .intro-aside p, .svc-card .svc-text, .advantages .section-heading > p, .process-heading > p, .process .step p, .contact-row-text small, .contact-info > p { color: #fff; }
+#about .intro-content .text-link, #about .intro-content .text-link span, .svc-card .svc-more span { color: #fff; }
+.footer .footer-title { color: #fff; }
+.footer-bottom, .footer-bottom a, .footer-bottom span, .footer-bottom button { color: #fff; }
+.svc-cta-inner p, .svc-cta-inner .section-label, .svc-cta-inner small, .svc-cta-inner .svc-cta-side a:not(.button) { color: #fff; }
+.svc-cta-inner, .svc-cta-inner p, .svc-contacts, .svc-contacts strong, .svc-contacts p { color: #fff; }
