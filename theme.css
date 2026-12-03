@@ -1834,3 +1834,46 @@ html { scroll-behavior: auto !important; }
   .cx-address { grid-template-columns: 38px minmax(0, 1fr); row-gap: 4px; }
   .cx-address .cx-route { grid-column: 2; }
 }
+
+/* ===== Contacts, new concept: «pick a topic → WhatsApp opens with a ready message».
+   Top: a dark-blue gradient band with topic chips (the eight services + «Другой вопрос») and direct contacts on the side.
+   Below: «Наши офисы» with the office picker, the address and the map. ===== */
+.ct2 { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 40px; padding: 44px 48px; border-radius: 24px; background: var(--sky-to-navy); color: #fff; }
+.ct2 .section-label { color: #fff !important; }
+.ct2 h2 { margin: 16px 0 10px; color: #fff; font-size: clamp(32px, 3.4vw, 46px); }
+.ct2-lead { margin: 0 0 24px; color: rgba(255, 255, 255, .9); font-size: 17px; }
+.ct2-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.ct2-chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 1.5px solid rgba(255, 255, 255, .35); border-radius: 12px; color: #fff; font-size: 15px; font-weight: 600; transition: background-color .15s ease-out, border-color .15s ease-out, color .15s ease-out; }
+.ct2-chip:hover, .ct2-chip:focus-visible { border-color: var(--yellow); background: var(--yellow); color: var(--blue-900); }
+.ct2-chip-other { border-style: dashed; }
+.ct2-side { align-self: end; padding-left: 32px; border-left: 1px solid rgba(255, 255, 255, .2); }
+.ct2-side-title { margin: 0 0 12px; color: var(--yellow); font-size: 14px; font-weight: 700; }
+.ct2-line { display: flex; align-items: center; gap: 12px; padding: 10px 0; color: #fff; }
+.ct2-line strong { font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+.ct2-line:hover strong { color: var(--yellow); }
+.ct2-ico { display: grid; flex: 0 0 auto; width: 36px; height: 36px; place-items: center; border-radius: 10px; background: rgba(255, 255, 255, .12); color: #fff; }
+.ct2-ico svg { width: 18px; height: 18px; }
+.ct2-line-wa .ct2-ico { background: #25D366; }
+
+.ct2-offices { margin-top: 28px; overflow: hidden; border: 1px solid rgba(10, 31, 68, .1); border-radius: 20px; background: #fff; }
+.ct2-offices-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 20px 24px; border-bottom: 1px solid rgba(10, 31, 68, .08); }
+.ct2-offices-head h3 { margin: 0; color: var(--blue-900); font-size: 22px; }
+.ct2-offices-head .cx-tabs { min-width: 320px; }
+.ct2-office-body { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); }
+.ct2-office-info { padding: 24px; }
+.ct2-office-info .cx-address { grid-template-columns: 38px minmax(0, 1fr); row-gap: 6px; border: 0; padding: 0; }
+.ct2-office-info .cx-route { grid-column: 2; margin: 0; }
+.ct2-office-map .cx-map iframe { display: block; width: 100%; height: 320px; border: 0; }
+@media (max-width: 960px) {
+  .ct2 { grid-template-columns: minmax(0, 1fr); gap: 26px; padding: 28px 20px; }
+  .ct2-side { padding-left: 0; padding-top: 18px; border-left: 0; border-top: 1px solid rgba(255, 255, 255, .2); }
+  .ct2-chip { min-height: 40px; padding: 0 14px; font-size: 14px; }
+  .ct2-office-body { grid-template-columns: minmax(0, 1fr); }
+  .ct2-offices-head .cx-tabs { min-width: 0; width: 100%; }
+  .ct2-office-info { padding: 18px 20px; }
+  .ct2-office-map .cx-map iframe { height: 260px; }
+}
+.ct2-office-map { position: relative; }
+.ct2-office-map .cx-map { position: static; inset: auto; }
+.ct2-office-map .cx-map[hidden] { display: none; }
+.ct2-office-map .cx-map iframe { min-height: 0; }
