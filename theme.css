@@ -1708,3 +1708,28 @@ html { scroll-behavior: auto !important; }
   #advantages .adv-after { padding: 16px 18px 18px; column-gap: 14px; }
   #advantages .adv-after h3 { font-size: 17px; }
 }
+
+/* ===== «Почему именно мы»: big facts on top, then six short reasons with yellow ticks. ===== */
+.why-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 8px 0 44px; border-top: 1px solid rgba(255, 255, 255, .2); border-bottom: 1px solid rgba(255, 255, 255, .2); }
+.why-stat { display: grid; align-content: start; gap: 2px; padding: 30px 24px 30px 0; }
+.why-stat + .why-stat { padding-left: 28px; border-left: 1px solid rgba(255, 255, 255, .2); }
+.why-stat strong { color: var(--yellow); font-size: clamp(56px, 6vw, 84px); font-weight: 700; line-height: 1; letter-spacing: -.03em; }
+.why-stat span { margin-top: 8px; color: #fff; font-size: 20px; font-weight: 600; }
+.why-stat small { color: rgba(255, 255, 255, .8); font-size: 14px; line-height: 1.45; }
+.why-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 48px; margin: 0; padding: 0; list-style: none; }
+.why-list li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 14px; align-items: start; }
+.why-check { display: grid; width: 28px; height: 28px; place-items: center; border-radius: 50%; background: var(--yellow); color: var(--blue-900); font-size: 15px; font-weight: 800; line-height: 1; }
+.why-list strong { display: block; margin: 2px 0 4px; color: #fff; font-size: 18px; font-weight: 700; }
+.why-list li span:not(.why-check) { display: block; color: rgba(255, 255, 255, .85); font-size: 15px; line-height: 1.6; }
+@media (max-width: 900px) {
+  .why-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .why-stat:nth-child(3) { padding-left: 0; border-left: 0; }
+  .why-stat:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, .2); }
+}
+@media (max-width: 680px) {
+  .why-stat { padding: 22px 12px 22px 0; }
+  .why-stat + .why-stat { padding-left: 16px; }
+  .why-stat:nth-child(3) { padding-left: 0; }
+  .why-stat span { font-size: 17px; }
+  .why-list { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+}
