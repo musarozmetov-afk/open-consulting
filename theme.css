@@ -1674,3 +1674,10 @@ html { scroll-behavior: auto !important; }
 
 /* The sky-blue-to-dark-blue gradient is back on every dark panel (it had been replaced by solid dark blue). */
 #about .intro-grid, .svc-card, #advantages, .advantages, #process, .process, .contact-info, .footer, .svc-cta-inner { background: var(--sky-to-navy) !important; }
+
+/* Service pages, «Обсудим вашу задачу»: one font size for the text and the contacts; the contacts bold and yellow. */
+.svc-cta-inner p { font-size: 16px; line-height: 1.7; }
+.svc-cta-inner .svc-contacts strong, .svc-cta-inner .svc-contacts a {
+  font-family: var(--font); font-size: 16px !important; font-weight: 700 !important; line-height: 1.6; letter-spacing: 0 !important; text-transform: none !important; color: var(--yellow) !important;
+}
+.svc-cta-inner .svc-contacts a:hover { color: #fff !important; }
