@@ -1472,3 +1472,7 @@ h1, h2, h3 { overflow-wrap: break-word; }
 .footer-bottom, .footer-bottom a, .footer-bottom span, .footer-bottom button { color: #fff; }
 .svc-cta-inner p, .svc-cta-inner .section-label, .svc-cta-inner small, .svc-cta-inner .svc-cta-side a:not(.button) { color: #fff; }
 .svc-cta-inner, .svc-cta-inner p, .svc-contacts, .svc-contacts strong, .svc-contacts p { color: #fff; }
+
+/* Panels: sky blue flowing into dark blue (same gradient everywhere). */
+:root { --sky-to-navy: linear-gradient(135deg, #2671AF 0%, #1A4F86 45%, #0A1F44 100%); }
+#about .intro-grid, .svc-card, #advantages, .advantages, #process, .process, .contact-info, .footer, .svc-cta-inner { background: var(--sky-to-navy); }
