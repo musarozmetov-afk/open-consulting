@@ -1628,3 +1628,8 @@ h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !impo
   .ct-tabs .office-tab { min-width: 0; }
   .ct-offices-tabs .ct-map iframe { height: 260px; }
 }
+
+/* Header WhatsApp button: the WhatsApp logo in a white circle plus the word, no arrow. */
+.header .nav-cta { display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 18px 0 6px; border-radius: 12px; background: var(--yellow); color: var(--blue-900); font-size: 14px; font-weight: 600; box-shadow: none; }
+.header .nav-cta:hover { background: var(--yellow-2); color: var(--blue-900); }
+.header .nav-cta .nav-cta-icon { box-sizing: content-box; width: 18px; height: 18px; padding: 7px; border-radius: 9px; background: #fff; color: #1FA855; }
