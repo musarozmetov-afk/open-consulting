@@ -1400,5 +1400,5 @@ h1, h2, h3 { overflow-wrap: break-word; }
   .brand-open { font-size: 17px; }
 }
 
-/* Top of the page: the hero photos no longer zoom; they only change from one to the next. */
-.js .hero-slide.is-active, .js .hero-slide:nth-child(even).is-active { animation: none !important; transform: none !important; }
+/* Header menu: no yellow underline under the current item. */
+.header .nav a::after { content: none !important; }
