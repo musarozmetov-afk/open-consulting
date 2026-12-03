@@ -1533,3 +1533,45 @@ h1, h2, .image-band-title, .stat-mark, .svc-h1, .svc-h2 { font-weight: 600 !impo
 
 /* Motion: the hero photos change without the slow zoom. */
 .js .hero-slide.is-active, .js .hero-slide:nth-child(even).is-active { animation: none !important; transform: none !important; }
+
+/* ===== «Почему именно мы», new layout (like Pilot / Bench): heading on the left that stays in view,
+   benefits on the right as a calm list with thin dividers — no cards. ===== */
+#advantages > .container { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 72px; align-items: start; }
+#advantages .section-heading { position: sticky; top: calc(var(--header-h, 76px) + 32px); display: block; margin: 0; }
+#advantages .section-heading > div { margin: 0; }
+#advantages .section-heading > p { max-width: 420px; margin: 18px 0 0; color: rgba(255, 255, 255, .9); font-size: 17px; line-height: 1.7; }
+#advantages .adv-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; row-gap: 0; margin: 0; }
+#advantages .adv-card { display: grid; grid-template-columns: 40px minmax(0, 1fr); column-gap: 16px; align-content: start; padding: 26px 0 28px; border: 0; border-top: 1px solid rgba(255, 255, 255, .18); border-radius: 0; background: none !important; box-shadow: none !important; }
+#advantages .adv-card:hover { box-shadow: none !important; }
+#advantages .adv-icon { grid-row: span 2; width: 40px; height: 40px; margin: 0; border: 1.5px solid var(--yellow); border-radius: 50%; background: none !important; color: var(--yellow) !important; }
+#advantages .adv-icon .icon { width: 19px; height: 19px; }
+#advantages .adv-card h3 { margin: 6px 0 8px; color: #fff; font-size: 18px; }
+#advantages .adv-card p { margin: 0; color: rgba(255, 255, 255, .88); font-size: 15px; line-height: 1.65; }
+@media (max-width: 1100px) {
+  #advantages > .container { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
+  #advantages .section-heading { position: static; }
+}
+@media (max-width: 680px) {
+  #advantages .adv-grid { grid-template-columns: minmax(0, 1fr); }
+  #advantages .adv-card { padding: 20px 0 22px; }
+}
+
+/* ===== «Этапы работы», new layout: a timeline. Numbered circles joined by one thin line, the step under each.
+   Desktop: left to right. Phone: top to bottom with the line on the left. No cards, no moving lines. ===== */
+#process .steps { position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; margin: 56px 0 0; }
+#process .steps::after { content: ""; position: absolute; z-index: 0; top: 24px; right: 10%; left: 24px; height: 1px; background: rgba(255, 255, 255, .28); }
+#process .step { position: relative; z-index: 1; display: block; padding: 0; border: 0; border-radius: 0; background: none !important; box-shadow: none !important; }
+#process .step-icon { display: none; }
+#process .step-no { display: grid; width: 48px; height: 48px; margin: 0 0 22px; place-items: center; border: 1.5px solid var(--yellow); border-radius: 50%; background: var(--blue-900); color: var(--yellow); font: 600 16px/1 var(--font); }
+#process .step h3 { margin: 0 0 8px; color: #fff; font-size: 19px; }
+#process .step p { margin: 0; color: rgba(255, 255, 255, .88); font-size: 15px; line-height: 1.6; }
+@media (max-width: 900px) {
+  #process .steps { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 32px; }
+  #process .steps::after { top: 24px; bottom: 48px; left: 24px; right: auto; width: 1px; height: auto; }
+  #process .step { display: grid; grid-template-columns: 48px minmax(0, 1fr); column-gap: 18px; padding-bottom: 26px; }
+  #process .step-no { grid-row: span 2; margin: 0; }
+  #process .step h3 { margin-top: 12px; }
+}
+@media (min-width: 1101px) { #advantages > .container { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); column-gap: 64px; } }
+#advantages .section-heading > p { width: auto !important; max-width: 440px !important; flex: none !important; }
+#advantages .section-heading h2 { font-size: clamp(32px, 3.1vw, 44px); line-height: 1.12; }
