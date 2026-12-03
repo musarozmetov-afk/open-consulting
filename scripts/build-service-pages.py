@@ -485,16 +485,6 @@ def page(service, others, v):
       </div>
     </section>
 
-    <section class="svc-cta">
-      <div class="container svc-cta-inner reveal">
-        <div><h2>{e(L["cta_title"][0])}</h2><p>{e(L["cta_text"][0])}</p></div>
-        <div class="svc-cta-side">
-          <a class="button button-primary" data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer" data-wa-text="Здравствуйте! Хочу получить консультацию по услуге:" data-wa-topic="{e(name)}">{e(L["request"][0])} <span>↗</span></a>
-          <div class="svc-contacts"><strong>{e(L["contacts"][0])}</strong><a href="tel:+77075885577">+7 (707) 588-55-77</a><a href="tel:+77778666050">+7 (777) 866-60-50</a><a href="mailto:info.gygacademy@gmail.com">info.gygacademy@gmail.com</a><a data-whatsapp-link href="https://wa.me/77075885577" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://2gis.kz/shymkent/geo/22659371324124782" target="_blank" rel="noopener noreferrer">{e(L["address"][0])}</a><a href="https://2gis.kz/geo/70030077151365355" target="_blank" rel="noopener noreferrer">{e(L["address2"][0])}</a></div>
-        </div>
-      </div>
-    </section>
-
     <section class="section svc-section">
       <div class="container">
         <div class="svc-others-head reveal"><h2 class="svc-h2">{e(L["others"][0])}</h2><a class="text-link" href="../index.html#services">{e(L["all"][0])} <span>↗</span></a></div>
